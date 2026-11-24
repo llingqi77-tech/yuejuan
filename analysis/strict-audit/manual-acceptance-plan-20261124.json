@@ -1,0 +1,96 @@
+{
+  "result": {
+    "brief": {
+      "constraints": [
+        "不将原版运行包还原冒充独立源码重写",
+        "完整保留原始程序字节与授权逻辑",
+        "不填写密钥、不付费、不提交学生成绩",
+        "仅宣称实际完成的动态对照范围"
+      ],
+      "done_when": "还原exe与源exe字节一致，内嵌成员资源一致，启动界面像素与控件树一致，外部依赖边界说明清楚。",
+      "purpose": "用户明确选择运行包还原，不要求可编辑源码；准许本机启动/关闭、窗口树与截图审核。",
+      "question": "审核上一版是否1:1，并按用户选择交付保留原版字节码与资源的原版运行包还原。",
+      "targets": [
+        "D:\\weixin\\xwechat_files\\wxid_he5vaqr4v1eh22_f5ff\\msg\\file\\2026-11\\秒阅AI阅卷V2.11.exe",
+        "C:\\Users\\admin\\Documents\\ChatGPT\\AI阅卷\\restored\\秒阅AI阅卷V2.11-原版运行包\\秒阅AI阅卷V2.11.exe"
+      ]
+    },
+    "findings": [
+      {
+        "confidence": "observed",
+        "evidence_ids": [
+          "ev_5e98f69fba94ee0f86dba994f514a72639f4420ed830a4083eef956544b2e20d",
+          "ev_4812b86dbb940570b557e961e3c19ac69a81e32287f050001d4415cb8a4517a0"
+        ],
+        "id": "fnd_1",
+        "statement": "上一版阅卷工作台独立实现不能通过完全1:1审核：原版容器声明Python3.14，旧首版容器声明Python3.15，技术架构已存在可观测差异。"
+      },
+      {
+        "confidence": "derived",
+        "evidence_ids": [
+          "ev_5e98f69fba94ee0f86dba994f514a72639f4420ed830a4083eef956544b2e20d",
+          "ev_0f3c5783b07821bfee1a6f2691df71275ea11009fb03f6682354dd99286232eb"
+        ],
+        "id": "fnd_2",
+        "statement": "最终交付按用户选择保留原始程序字节；原版与还原exe的SHA-256均为2fdab1ffbd0d38e6bc81b9ad4b4cbaf7c85f11ae48ee416019dc7c6c28b2eb7f，原字节码、资源、UI实现与依赖随相同发布文件原样保留。"
+      },
+      {
+        "confidence": "observed",
+        "evidence_ids": [
+          "ev_78d82c3e7c2d7f94cd52e86ea5c53ab21f6d7f594ac6e8a736388ca5ddf1062f",
+          "ev_daa6792ed5acaf333b22cd90c4fa9ec2f1781fbb6b6c25a3b8efefb54940e9d6",
+          "ev_1cc9ee4fae1812406bfcd39c82f203ef51f3695ecdc69ab51be34552cf1e2f5e"
+        ],
+        "id": "fnd_3",
+        "statement": "Craft分别从原版与还原exe提取5158个成员、184391003字节，均0跳过；两份提取目录的工件比较为identical，0增加、0删除、0更改、0移动。比较工具的coverage字段为unknown，不将其解释为完整运行语义覆盖。"
+      },
+      {
+        "confidence": "observed",
+        "evidence_ids": [
+          "ev_6d2871df9c4eb34cefc433585cdeb6c04a32bc6c0e29f6870413efd0d6ca90a1",
+          "ev_37137700461e6c78f08e0e37f1d536501b0644395d3fa385dd964475934da39c",
+          "ev_48fd4496098daa4f885937b8e8d7550420c1eeea925efc16458f59f84b1c6141"
+        ],
+        "id": "fnd_4",
+        "statement": "本机两次独立启动的AI设置页窗口截图均为1165×819；像素容差0时，954135个像素中差异为0，max_channel_delta为0，工具报告identical。此结论覆盖本次初始窗口快照，不冒充所有交互路径均已实测。"
+      }
+    ],
+    "handoff": "用户已明确选择运行包还原（保留字节码资源、不要求可编辑源码），并允许本机窗口对照。最终文件位于 restored/秒阅AI阅卷V2.11-原版运行包/秒阅AI阅卷V2.11.exe，是原exe未修改的字节级副本，不是上一版Python3.15独立实现。已验证SHA及逐字节一致；Craft两份5158成员完整解包0跳过，工件比较无差异；AI设置初始截图1165x819，0差异像素；两份243节点窗口树JSON完全相同（本地额外比对）。所有截图捕获进程由Craft正常关闭。上一版源码与exe保留作历史，不作为最终1:1交付。未使用密钥、未付费、未批改真实学生卷、未绕过激活；外部状态未知，不能宣称所有线上路径实测通过。工具CLI位置已记录在tools/craft_audit.py，CodexMCP注册需重载；当前使用CLI。",
+    "hypotheses": [
+      {
+        "claim": "现有首版与原版完全1:1一致",
+        "contradicting": [
+          "ev_5e98f69fba94ee0f86dba994f514a72639f4420ed830a4083eef956544b2e20d",
+          "ev_4812b86dbb940570b557e961e3c19ac69a81e32287f050001d4415cb8a4517a0"
+        ],
+        "id": "hyp_1",
+        "notes": [
+          "原版Python3.14而上一版独立实现Python3.15，已否定旧首版完全1:1。用户选择改为原版运行包还原。"
+        ],
+        "prediction": "应有同版解释器/同UI框架、同页面控件与布局、同评分协议和全部功能路径；任一冲突即可否定。",
+        "status": "refuted",
+        "supporting": []
+      }
+    ],
+    "plan": [
+      {
+        "status": "done",
+        "title": "Preserve original and build manual question-type variant",
+        "why": "Original SHA256 unchanged. Only main entry customized; 1352 other archive members unchanged."
+      },
+      {
+        "status": "done",
+        "title": "Verify local question-type behavior",
+        "why": "Two automated checks passed. CUA observed blank startup, no choices, Chinese input and final blank field. Prior subject-switch check passed."
+      },
+      {
+        "status": "done",
+        "title": "Record acceptance scope and online-test next step",
+        "why": "Saved analysis/manual-question-type/验收结果.md and delivery instructions. Online grading and platform submission remain untested."
+      }
+    ],
+    "revision": 13,
+    "stored_in": "C:\\Users\\admin\\Documents\\ChatGPT\\AI阅卷\\analysis\\strict-audit\\original.cany\\investigation",
+    "updated": "2026-11-24T01:37:03Z"
+  }
+}

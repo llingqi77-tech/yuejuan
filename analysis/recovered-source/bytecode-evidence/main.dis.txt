@@ -1,0 +1,271 @@
+
+### main/<module>
+   0            RESUME                   0
+
+   1            LOAD_CONST               0 ('\n秒阅 SnapRead — 程序入口\n直接运行此文件即可启动应用\n')
+                STORE_NAME               0 (__doc__)
+
+   6            LOAD_SMALL_INT           0
+                LOAD_CONST               1 (None)
+                IMPORT_NAME              1 (sys)
+                STORE_NAME               1 (sys)
+
+   7            LOAD_SMALL_INT           0
+                LOAD_CONST               1 (None)
+                IMPORT_NAME              2 (traceback)
+                STORE_NAME               2 (traceback)
+
+   9            NOP
+
+  10    L1:     LOAD_SMALL_INT           0
+                LOAD_CONST               1 (None)
+                IMPORT_NAME              3 (customtkinter)
+                STORE_NAME               4 (ctk)
+
+  11            LOAD_SMALL_INT           0
+                LOAD_CONST               1 (None)
+                IMPORT_NAME              5 (config)
+                STORE_NAME               5 (config)
+
+  12            LOAD_SMALL_INT           0
+                LOAD_CONST               1 (None)
+                IMPORT_NAME              6 (single_instance)
+                STORE_NAME               6 (single_instance)
+
+  13            LOAD_SMALL_INT           0
+                LOAD_CONST               2 (('MainWindow',))
+                IMPORT_NAME              7 (main_window)
+                IMPORT_FROM              8 (MainWindow)
+                STORE_NAME               8 (MainWindow)
+                POP_TOP
+
+  16            LOAD_NAME                4 (ctk)
+                LOAD_ATTR               18 (set_appearance_mode)
+                PUSH_NULL
+                LOAD_NAME                5 (config)
+                LOAD_ATTR               20 (APPEARANCE_MODE)
+                CALL                     1
+                POP_TOP
+
+  17            LOAD_NAME                4 (ctk)
+                LOAD_ATTR               22 (set_default_color_theme)
+                PUSH_NULL
+                LOAD_NAME                5 (config)
+                LOAD_ATTR               24 (COLOR_THEME)
+                CALL                     1
+                POP_TOP
+
+  20            LOAD_NAME               13 (__name__)
+                LOAD_CONST               3 ('__main__')
+                COMPARE_OP              88 (bool(==))
+                POP_JUMP_IF_FALSE       91 (to L8)
+                NOT_TAKEN
+
+  22            LOAD_NAME                6 (single_instance)
+                LOAD_ATTR               28 (check_single_instance)
+                PUSH_NULL
+                CALL                     0
+                TO_BOOL
+                POP_JUMP_IF_TRUE        19 (to L4)
+        L2:     NOT_TAKEN
+
+  23    L3:     LOAD_NAME                1 (sys)
+                LOAD_ATTR               30 (exit)
+                PUSH_NULL
+                LOAD_SMALL_INT           0
+                CALL                     1
+                POP_TOP
+
+  28    L4:     NOP
+
+  29    L5:     LOAD_SMALL_INT           0
+                LOAD_CONST               4 (('providers',))
+                IMPORT_NAME             16 (llm_ocr)
+                IMPORT_FROM             17 (providers)
+                STORE_NAME              18 (_providers)
+                POP_TOP
+
+  30            LOAD_NAME               18 (_providers)
+                LOAD_ATTR               38 (reconcile_builtin_models)
+                PUSH_NULL
+                CALL                     0
+                POP_TOP
+
+  34    L6:     LOAD_NAME                8 (MainWindow)
+                PUSH_NULL
+                CALL                     0
+                STORE_NAME              21 (app)
+
+  35            LOAD_NAME               21 (app)
+                LOAD_ATTR               45 (mainloop + NULL|self)
+                CALL                     0
+                POP_TOP
+        L7:     LOAD_CONST               1 (None)
+                RETURN_VALUE
+
+  20    L8:     LOAD_CONST               1 (None)
+                RETURN_VALUE
+
+  --    L9:     PUSH_EXC_INFO
+
+  31            LOAD_NAME               20 (Exception)
+                CHECK_EXC_MATCH
+                POP_JUMP_IF_FALSE        4 (to L11)
+                NOT_TAKEN
+                POP_TOP
+
+  32   L10:     POP_EXCEPT
+                JUMP_BACKWARD_NO_INTERRUPT 36 (to L6)
+
+  31   L11:     RERAISE                  0
+
+  --   L12:     COPY                     3
+                POP_EXCEPT
+                RERAISE                  1
+       L13:     PUSH_EXC_INFO
+
+  37            LOAD_NAME               20 (Exception)
+                CHECK_EXC_MATCH
+                POP_JUMP_IF_FALSE      181 (to L30)
+                NOT_TAKEN
+                POP_TOP
+
+  40            LOAD_NAME                2 (traceback)
+                LOAD_ATTR               46 (format_exc)
+                PUSH_NULL
+                CALL                     0
+                STORE_NAME              24 (err_msg)
+
+  41   L14:     NOP
+
+  42   L15:     LOAD_SMALL_INT           0
+                LOAD_CONST               1 (None)
+                IMPORT_NAME             25 (os)
+                STORE_NAME              25 (os)
+
+  43            LOAD_SMALL_INT           0
+                LOAD_CONST               1 (None)
+                IMPORT_NAME              5 (config)
+                STORE_NAME              26 (_cfg)
+
+  44            LOAD_NAME               26 (_cfg)
+                LOAD_ATTR               54 (get_user_data_dir)
+                PUSH_NULL
+                CALL                     0
+                STORE_NAME              28 (_log_dir)
+
+  45            LOAD_NAME               29 (open)
+                PUSH_NULL
+                LOAD_NAME               25 (os)
+                LOAD_ATTR               60 (path)
+                LOAD_ATTR               63 (join + NULL|self)
+                LOAD_NAME               28 (_log_dir)
+                LOAD_CONST               5 ('error.log')
+                CALL                     2
+                LOAD_CONST               6 ('a')
+                LOAD_CONST               7 ('utf-8')
+                LOAD_CONST               8 (('encoding',))
+                CALL_KW                  3
+                COPY                     1
+                LOAD_SPECIAL             1 (__exit__)
+                SWAP                     2
+                SWAP                     3
+                LOAD_SPECIAL             0 (__enter__)
+                CALL                     0
+       L16:     STORE_NAME              32 (f)
+
+  46            LOAD_NAME               32 (f)
+                LOAD_ATTR               67 (write + NULL|self)
+                LOAD_CONST               9 ('\n[启动失败]\n')
+                LOAD_NAME               24 (err_msg)
+                FORMAT_SIMPLE
+                BUILD_STRING             2
+                CALL                     1
+                POP_TOP
+
+  45   L17:     LOAD_CONST               1 (None)
+                LOAD_CONST               1 (None)
+                LOAD_CONST               1 (None)
+                CALL                     3
+                POP_TOP
+       L18:     JUMP_FORWARD            32 (to L28)
+       L19:     PUSH_EXC_INFO
+                WITH_EXCEPT_START
+                TO_BOOL
+                POP_JUMP_IF_TRUE         2 (to L20)
+                NOT_TAKEN
+                RERAISE                  2
+       L20:     POP_TOP
+       L21:     POP_EXCEPT
+                POP_TOP
+                POP_TOP
+                POP_TOP
+       L22:     JUMP_FORWARD            16 (to L28)
+
+  --   L23:     COPY                     3
+                POP_EXCEPT
+                RERAISE                  1
+       L24:     PUSH_EXC_INFO
+
+  47            LOAD_NAME               20 (Exception)
+                CHECK_EXC_MATCH
+                POP_JUMP_IF_FALSE        4 (to L26)
+                NOT_TAKEN
+                POP_TOP
+
+  48   L25:     POP_EXCEPT
+                JUMP_FORWARD             4 (to L28)
+
+  47   L26:     RERAISE                  0
+
+  --   L27:     COPY                     3
+                POP_EXCEPT
+                RERAISE                  1
+
+  50   L28:     LOAD_SMALL_INT           0
+                LOAD_CONST               1 (None)
+                IMPORT_NAME             34 (custom_dialog)
+                STORE_NAME              35 (mb)
+
+  51            LOAD_NAME               35 (mb)
+                LOAD_ATTR               72 (showerror)
+                PUSH_NULL
+                LOAD_CONST              10 ('启动失败')
+                LOAD_CONST              11 ('程序启动时发生错误：\n\n')
+                LOAD_NAME               24 (err_msg)
+                FORMAT_SIMPLE
+                BUILD_STRING             2
+                CALL                     2
+                POP_TOP
+       L29:     POP_EXCEPT
+                LOAD_CONST               1 (None)
+                RETURN_VALUE
+
+  37   L30:     RERAISE                  0
+
+  --   L31:     COPY                     3
+                POP_EXCEPT
+                RERAISE                  1
+ExceptionTable:
+  L1 to L2 -> L13 [0]
+  L3 to L4 -> L13 [0]
+  L5 to L6 -> L9 [0]
+  L6 to L7 -> L13 [0]
+  L9 to L10 -> L12 [1] lasti
+  L10 to L11 -> L13 [0]
+  L11 to L12 -> L12 [1] lasti
+  L12 to L13 -> L13 [0]
+  L13 to L14 -> L31 [1] lasti
+  L15 to L16 -> L24 [1]
+  L16 to L17 -> L19 [3] lasti
+  L17 to L18 -> L24 [1]
+  L18 to L19 -> L31 [1] lasti
+  L19 to L21 -> L23 [5] lasti
+  L21 to L22 -> L24 [1]
+  L22 to L23 -> L31 [1] lasti
+  L23 to L24 -> L24 [1]
+  L24 to L25 -> L27 [2] lasti
+  L25 to L26 -> L31 [1] lasti
+  L26 to L27 -> L27 [2] lasti
+  L27 to L29 -> L31 [1] lasti
+  L30 to L31 -> L31 [1] lasti

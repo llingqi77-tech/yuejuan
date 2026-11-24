@@ -1,0 +1,16 @@
+{
+  "original": "C:\\Users\\admin\\Documents\\ChatGPT\\AI阅卷\\restored\\秒阅AI阅卷V2.11-原版运行包\\秒阅AI阅卷V2.11.exe",
+  "customized": "C:\\Users\\admin\\Documents\\ChatGPT\\AI阅卷\\customized\\秒阅AI阅卷V2.11-手动题型版\\秒阅AI阅卷V2.11.exe",
+  "original_sha256": "2fdab1ffbd0d38e6bc81b9ad4b4cbaf7c85f11ae48ee416019dc7c6c28b2eb7f",
+  "customized_sha256": "6080da4b9876a9b5f22c95c2a7a70a537d0ba460390366d53beec2e0df8ca2a0",
+  "original_bytes": 66453751,
+  "customized_bytes": 66454490,
+  "python": "3.14",
+  "changed_members": [
+    "main"
+  ],
+  "unchanged_members": 1352,
+  "bootloader_prefix_identical": true,
+  "original_main_preserved_inside_bootstrap": true,
+  "behavior": "Startup question type empty; editable; no presets/history; subject changes preserve manual text."
+}

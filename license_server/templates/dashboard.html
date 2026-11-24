@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% macro csrf() %}<input type="hidden" name="csrf_token" value="{{ csrf_token }}">{% endmacro %}
+{% block content %}
+<nav><a href="#issue">发码</a><a href="#licenses">授权</a><a href="#codes">发码记录</a><a href="#plans">套餐</a><a href="#audit">审计</a><form method="post" action="/admin/logout">{{ csrf() }}<button type="submit">退出登录</button></form></nav>
+{% if error %}<p role="alert" class="error">{{ error }}</p>{% endif %}
+<section id="issue"><h2>绑定机器发码</h2><p>首次激活起算。每次阅卷及平台写入前联网验证。模型费用由买家承担。</p>
+<form method="post" action="/admin/issue">{{ csrf() }}
+<label>买家机器码<input name="machine_code" maxlength="256" required autocomplete="off"></label>
+<label>套餐<select name="plan_code" required>{% for plan in plans %}<option value="{{ plan.code }}">{{ plan.name }} · ¥{{ '%.2f'|format(plan.price_cents / 100) }} · {% if plan.months is none %}永久{% else %}{{ plan.months }} 个月{% endif %}</option>{% endfor %}</select></label>
+<label>订单备注<textarea name="order_note" maxlength="256" rows="2"></textarea></label><button type="submit">生成一次性激活码</button></form></section>
+<section id="licenses"><h2>授权与设备</h2><p>使用浏览器查找（Ctrl+F）按机器码或编号定位。换绑会撤销旧设备会话及未使用的旧码。</p><div class="scroll"><table><thead><tr><th>编号 / 机器码</th><th>套餐 / 到期时间（北京）</th><th>状态</th><th>停用 / 恢复</th><th>换绑设备</th></tr></thead><tbody>
+{% for item in licenses %}<tr><td>{{ item.id }}<br><code>{{ item.machine_code }}</code></td><td>{{ item.plan_code }}<br>{{ item.expires_at|localtime }}</td><td>{{ '已停用' if item.blocked else '正常' }}</td>
+<td><form method="post" action="/admin/licenses/{{ item.id }}/status">{{ csrf() }}<input type="hidden" name="blocked" value="{{ '0' if item.blocked else '1' }}"><label>处理原因<input name="reason" maxlength="256" required></label><button type="submit">{{ '恢复授权' if item.blocked else '停用授权' }}</button></form></td>
+<td><form method="post" action="/admin/licenses/{{ item.id }}/rebind">{{ csrf() }}<label>新机器码<input name="machine_code" maxlength="256" required></label><label>换绑原因<input name="reason" maxlength="256" required></label><button type="submit">换绑并生成新码</button></form></td></tr>
+{% else %}<tr><td colspan="5">暂无授权，买家激活后显示。</td></tr>{% endfor %}</tbody></table></div></section>
+<section id="codes"><h2>发码记录</h2><p>仅未使用的码支持补发或撤销。历史记录不保存明文码。页面刷新不会再次显示新码。</p><div class="scroll"><table><thead><tr><th>编号 / 机器码</th><th>套餐快照</th><th>状态 / 备注</th><th>创建时间（北京）</th><th>未使用码处理</th></tr></thead><tbody>
+{% for item in codes %}<tr><td>{{ item.id }}<br><code>{{ item.machine_code }}</code></td><td>{{ item.plan_code }}<br>¥{{ '%.2f'|format(item.price_cents / 100) }} · {% if item.months is none %}永久{% else %}{{ item.months }} 个月{% endif %}</td><td>{{ item.status }}<br>{{ item.order_note }}</td><td>{{ item.created_at|localtime }}</td><td>{% if item.status in ('unused', 'issued', 'pending') %}
+<form method="post" action="/admin/codes/{{ item.id }}/reissue">{{ csrf() }}<label>补发原因<input name="reason" required maxlength="256"></label><button type="submit">撤销旧码并补发</button></form>
+<form method="post" action="/admin/codes/{{ item.id }}/revoke">{{ csrf() }}<label>撤销原因<input name="reason" required maxlength="256"></label><button type="submit">撤销此码</button></form>{% else %}不支持补发或撤销{% endif %}</td></tr>{% else %}<tr><td colspan="5">暂无发码记录。</td></tr>{% endfor %}</tbody></table></div></section>
+<section id="plans"><h2>套餐及后续售价</h2><p>金额单位为分（1500 分 = 15 元），期限单位为日历月，留空表示永久。改价只影响后续新发码。</p><div class="plans">{% for plan in plans %}<form method="post" action="/admin/plans/{{ plan.code|urlencode }}">{{ csrf() }}<h3>{{ plan.name }}</h3><label>价格（分）<input type="number" name="price_cents" value="{{ plan.price_cents }}" min="0" max="100000000" step="1" required></label><label>期限（月，永久留空）<input type="number" name="months" value="{{ plan.months if plan.months is not none else '' }}" min="1" max="120" step="1"></label><button type="submit">保存后续售价与期限</button></form>{% endfor %}</div></section>
+<section id="audit"><h2>操作审计</h2><div class="scroll"><table><thead><tr><th>编号</th><th>动作</th><th>详情</th><th>时间（北京）</th></tr></thead><tbody>{% for item in audit %}<tr><td>{{ item.id }}</td><td>{{ item.action }}</td><td class="details">{{ item.details|audit_details }}</td><td>{{ item.created_at|localtime }}</td></tr>{% else %}<tr><td colspan="4">暂无操作日志。</td></tr>{% endfor %}</tbody></table></div></section>
+{% endblock %}

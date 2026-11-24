@@ -1,0 +1,12 @@
+{
+  "error": {
+    "category": "input",
+    "code": "bad_input",
+    "details": {
+      "parameter_path": "/steps/0"
+    },
+    "message": "invalid params at \"/steps/0\": invalid type: string \"-\", expected struct PlanStep",
+    "remediation": "Correct the parameter to match the tool's input schema, then call the tool again.",
+    "retryable": false
+  }
+}

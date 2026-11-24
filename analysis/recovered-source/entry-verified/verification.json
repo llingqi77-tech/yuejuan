@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "co_code": true,
+    "co_consts": true,
+    "co_names": true,
+    "co_varnames": true,
+    "co_flags": true,
+    "co_exceptiontable": true,
+    "co_linetable": true,
+    "co_firstlineno": true,
+    "co_stacksize": true,
+    "co_argcount": true,
+    "co_posonlyargcount": true,
+    "co_kwonlyargcount": true,
+    "co_nlocals": true,
+    "co_cellvars": true,
+    "co_freevars": true,
+    "co_name": true,
+    "co_qualname": true,
+    "co_filename": true
+  },
+  "all_fields_match": true,
+  "input_sha256": "fadc64a6b718f1e9ab7d2bc45eaf7bfad400226eb212e94779bc3ab69163c3dd",
+  "source_sha256": "b6ed690701cc7d568262453f054b712e0d9666eea3e0b0f448472f2d5d516e20",
+  "verification_method": "compile only; target not imported or executed"
+}

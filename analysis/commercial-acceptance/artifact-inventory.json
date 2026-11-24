@@ -1,0 +1,12 @@
+{
+  "buyer_required_independent_modules": [
+    "replica.core",
+    "replica.app",
+    "licensing.client",
+    "license_shared.protocol"
+  ],
+  "original_business_modules_present": false,
+  "server_secrets_files_present": false,
+  "python315_abi_stubs_present": true,
+  "buyer_archived_modules": 674
+}

@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}
+<section><h2>激活码已生成</h2><p>仅在本次响应显示，请立即复制并安全交付。后台不能再次查询明文码；遗失时请撤销并补发。</p>
+<label>本次激活码<input class="activation" readonly value="{{ code }}" autocomplete="off" aria-label="本次激活码"></label>
+<p>每码绑定指定机器，首次激活开始计算期限。买家自备模型 API Key。</p><a href="/admin">已复制，返回后台</a></section>
+{% endblock %}

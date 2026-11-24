@@ -1,0 +1,9 @@
+{
+  "buyer_exe_smoke_exit": 0,
+  "seller_exe_smoke_exit": 0,
+  "server_exe_http": "passed",
+  "seller_login_issue": "passed",
+  "embedded_origin_login": "passed",
+  "buyer_activate_check": "passed",
+  "revoke_blocks": "passed"
+}

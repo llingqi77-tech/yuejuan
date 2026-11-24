@@ -1,0 +1,3635 @@
+[
+  {
+    "path": "scoring/<module>",
+    "first_line": 1,
+    "arguments": [],
+    "names": [
+      "__doc__",
+      "base64",
+      "io",
+      "json",
+      "os",
+      "re",
+      "time",
+      "config",
+      "client",
+      "_get_client",
+      "extract_cached_tokens",
+      "get_model",
+      "get_active_provider",
+      "get_provider_models",
+      "get_thinking_extra_body",
+      "is_local_provider",
+      "ANSWER_SECTION_TITLE_OBJECTIVE",
+      "RUBRIC_LEAD_OBJECTIVE",
+      "RUBRIC_DISCIPLINE_OBJECTIVE",
+      "RUBRIC_DISCIPLINE_OBJECTIVE_CONCISE",
+      "RUBRIC_DISCIPLINE_PROSE",
+      "RUBRIC_DISCIPLINE_PROSE_CONCISE",
+      "ANALYSIS_SCOPE_DEFAULT",
+      "ANALYSIS_SCOPE_PROSE",
+      "ANALYSIS_SCOPE_DEFAULT_CONCISE",
+      "ANALYSIS_SCOPE_PROSE_CONCISE",
+      "SCORE_SUM_DEFAULT",
+      "SCORE_SUM_PROSE",
+      "ANSWER_SECTION_TITLE_ESSAY",
+      "RUBRIC_LEAD_ESSAY",
+      "RUBRIC_DISCIPLINE_ESSAY",
+      "RUBRIC_DISCIPLINE_ESSAY_CONCISE",
+      "SCORING_SYSTEM_PROMPT",
+      "SCORING_SYSTEM_PROMPT_CONCISE",
+      "_provider_needs_downscale",
+      "_mark_provider_needs_downscale",
+      "_encode_image",
+      "int",
+      "_DOUBAO_PNG_KEEP",
+      "_DOUBAO_TARGET",
+      "_DOUBAO_HARD",
+      "_DOUBAO_MIN_EDGE",
+      "_encode_pil_png",
+      "_encode_pil_jpeg",
+      "_encode_image_to_data_uri",
+      "_preprocess_image",
+      "_escape_latex_in_json",
+      "_extract_json_from_response",
+      "frozenset",
+      "split",
+      "_LATEX_AFTER_CTRL",
+      "_partial_json_string_value",
+      "_json_mode_rejected",
+      "Exception",
+      "_StreamAborted",
+      "compile",
+      "_REPEAT_CHAR",
+      "_REPEAT_UNIT",
+      "_RUNAWAY_OPEN_BRACES",
+      "_is_runaway_nesting",
+      "_is_degenerate",
+      "_stream_read_timeout",
+      "_create_streaming_response",
+      "_repair_llm_json",
+      "_salvage_truncated_json",
+      "_extract_fields_by_regex",
+      "DOTALL",
+      "_PLAIN_ANSWER_RE",
+      "_PLAIN_ANALYSIS_RE",
+      "_PLAIN_SCORE_EXPR_RE",
+      "_PLAIN_SCORE_NUM_RE",
+      "_normalize_extracted_score",
+      "_parse_labeled_plain_text",
+      "_extract_result_dict",
+      "_extract_score_from_thinking",
+      "str",
+      "maketrans",
+      "_FORMULA_NOISE_MAP",
+      "_c",
+      "ord",
+      "_norm_formula_preserve",
+      "_TOTAL_LINE_RE",
+      "_rewrite_total_line",
+      "_verify_score_from_expression",
+      "_extract_score_from_analysis",
+      "_tail_after_equals",
+      "_single_score_value",
+      "_strip_crossed_out",
+      "_clean_blind_crossout",
+      "_postprocess_result",
+      "_SHORT_SLOT_MAX_LEN",
+      "_SLOTWISE_SHORT_RATIO",
+      "_ANSWER_ACTION_WORDS",
+      "_BLANK_MARKS",
+      "_BRACKET_TRANS",
+      "_STD_ANSWER_MARK",
+      "_TABLE_PLACEHOLDER_RE",
+      "_POINT_HEAD_RE",
+      "_POINT_SCORE_NOISE_RE",
+      "_BOILER_CHECK_MAX_LEN",
+      "_guard_note",
+      "_WHOLE_BLANK_STRONG",
+      "_WHOLE_BLANK_WEAK",
+      "_POSITIVE_SCORE_RE",
+      "_blank_card_score",
+      "_blank_repeat_abort",
+      "_split_groups",
+      "_slot_value",
+      "_fmt_slot_value",
+      "_zero_blank_slots",
+      "_expression_terms",
+      "_self_consistent_expression_values",
+      "_reconcile_multi_score_positions",
+      "_rebuild_multi_score_shape",
+      "_zero_blank_single_box",
+      "_skeleton_all_blank",
+      "_all_blank_floor",
+      "_blind_content_ok",
+      "_parse_blind_groups",
+      "_blind_to_display",
+      "_apply_blind_guard",
+      "_multi_score_shape_ok",
+      "_multi_score_known_total",
+      "_account_extra_tokens",
+      "_reask_score_shape",
+      "_reask_if_shape_broken",
+      "_strip_phantom_blanks",
+      "_UNANSWERED_HEAD_RE",
+      "_PARTIAL_ANSWER_RE",
+      "_FORMULA_RE",
+      "_trim_formula_zeros",
+      "_REVISION_EXPR_RE",
+      "_TOTAL_FLAT_RE",
+      "_num_text",
+      "_step_floor",
+      "_is_step_multiple",
+      "_parse_max_step",
+      "_formula_terms",
+      "_scale_terms",
+      "_converge_total_text",
+      "_find_revised_total",
+      "LENGTH_GUARD_HARD_RATIO",
+      "LENGTH_GUARD_SOFT_RATIO",
+      "_LENGTH_GUARD_BAD_STATUS",
+      "_LEN_LINE_RE",
+      "_ESSAY_BAND_LINE_RE",
+      "_parse_required_length",
+      "_count_answer_length",
+      "_essay_band_caps",
+      "_force_total_line",
+      "_build_length_fact_line",
+      "_apply_length_guard",
+      "_enforce_max_score",
+      "_RUBRIC_TOTAL_RE",
+      "_RUBRIC_CLAIM_RE",
+      "_RUBRIC_SENTINEL_RE",
+      "table_shape_issue",
+      "criteria_total_mismatch",
+      "_strip_unanswered_point_notes",
+      "_score_table_answers",
+      "_point_units",
+      "rubric_has_short_atomic_answer",
+      "_SLOT_LONG_GUARD_ENABLED",
+      "_SLOT_STRUCT_MIN_POINTS",
+      "_SLOT_STRUCT_AVG_MAX_LEN",
+      "_SLOT_STRUCT_MAX_LEN",
+      "_rubric_is_slot_structured",
+      "_is_slot_discipline",
+      "_blind_pass_tier",
+      "_build_blind_transcription_prompt",
+      "_blind_transcribe",
+      "_build_blind_anchor_block",
+      "_build_enhanced_transcription_prompt",
+      "_enhanced_transcript_has_substance",
+      "_enhanced_transcribe",
+      "_build_enhanced_anchor_block",
+      "_build_multi_score_instruction",
+      "build_material_blocks",
+      "RUBRIC_PARTIAL_CREDIT_CLAUSE",
+      "_PARTIAL_CREDIT_TIER_PAT",
+      "CROSSOUT_FIELD_ON",
+      "CROSSOUT_IGNORE_TAIL",
+      "_CROSSOUT_GUIDE_BLIND_DEFAULT",
+      "_CROSSOUT_GUIDE_BLIND_IGNORE",
+      "_rubric_has_tiered_partial_credit",
+      "PROCESS_SCORING_SUBJECTS",
+      "_SHORT_ANSWER_TYPE_RE",
+      "is_process_scoring_request",
+      "SCORING_MODE_AUTO",
+      "SCORING_MODE_VERBATIM",
+      "SCORING_MODE_KEYWORD",
+      "SCORING_MODE_MEANING",
+      "SCORING_MODE_REASONING",
+      "SCORING_MODE_ALL",
+      "SCORING_MODES_SKIP_MAX_GATE",
+      "resolve_scoring_mode",
+      "_PROCESS_STRICT_RESIDUALS",
+      "RUBRIC_PROCESS_SCORING_CLAUSE",
+      "ANALYSIS_SCOPE_PROCESS_EXTRA",
+      "ANALYSIS_SCOPE_PROCESS_EXTRA_CONCISE",
+      "RUBRIC_MEANING_CLAUSE",
+      "RUBRIC_VERBATIM_CLAUSE",
+      "ANALYSIS_SCOPE_MEANING_EXTRA",
+      "ANALYSIS_SCOPE_MEANING_EXTRA_CONCISE",
+      "RUBRIC_DISCIPLINE_FREEFORM",
+      "RUBRIC_DISCIPLINE_FREEFORM_VERBATIM",
+      "RUBRIC_DISCIPLINE_FREEFORM_ESSAY",
+      "ANALYSIS_SCOPE_FREEFORM",
+      "ANALYSIS_SCOPE_FREEFORM_ESSAY",
+      "_SCORING_MODE_LABELS",
+      "_freeform_default_bands",
+      "_build_freeform_rubric_lead",
+      "build_scoring_system_prompt",
+      "score_answer"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 464,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_provider_needs_downscale",
+    "first_line": 464,
+    "arguments": [
+      "provider"
+    ],
+    "names": [
+      "",
+      "providers",
+      "bool",
+      "get_provider",
+      "get",
+      "Exception"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 481,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_mark_provider_needs_downscale",
+    "first_line": 481,
+    "arguments": [
+      "provider"
+    ],
+    "names": [
+      "",
+      "providers",
+      "is_builtin",
+      "get_provider",
+      "get",
+      "update_custom_provider",
+      "print",
+      "Exception"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 500,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_encode_image",
+    "first_line": 500,
+    "arguments": [
+      "path",
+      "provider"
+    ],
+    "names": [
+      "open",
+      "read",
+      "base64",
+      "b64encode",
+      "decode",
+      "os",
+      "path",
+      "splitext",
+      "lower",
+      "lstrip",
+      "get",
+      "_provider_needs_downscale",
+      "len",
+      "_DOUBAO_PNG_KEEP",
+      "PIL",
+      "Image",
+      "io",
+      "BytesIO",
+      "load",
+      "_encode_image_to_data_uri",
+      "Exception",
+      "print"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 539,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_encode_pil_png",
+    "first_line": 539,
+    "arguments": [
+      "image"
+    ],
+    "names": [
+      "mode",
+      "convert",
+      "io",
+      "BytesIO",
+      "save",
+      "base64",
+      "b64encode",
+      "getvalue",
+      "decode"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 548,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "int",
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_encode_pil_jpeg",
+    "first_line": 548,
+    "arguments": [
+      "image",
+      "quality"
+    ],
+    "names": [
+      "mode",
+      "convert",
+      "io",
+      "BytesIO",
+      "save",
+      "base64",
+      "b64encode",
+      "getvalue",
+      "decode"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 557,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_encode_image_to_data_uri",
+    "first_line": 557,
+    "arguments": [
+      "image",
+      "provider"
+    ],
+    "names": [
+      "_encode_pil_png",
+      "_provider_needs_downscale",
+      "len",
+      "_DOUBAO_PNG_KEEP",
+      "PIL",
+      "Image",
+      "_encode_pil_jpeg",
+      "_DOUBAO_TARGET",
+      "min",
+      "size",
+      "_DOUBAO_MIN_EDGE",
+      "max",
+      "int",
+      "resize",
+      "LANCZOS",
+      "_DOUBAO_HARD",
+      "print"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_preprocess_image",
+    "first_line": 595,
+    "arguments": [
+      "image"
+    ],
+    "names": [
+      "PIL",
+      "ImageEnhance",
+      "ImageFilter",
+      "Contrast",
+      "enhance",
+      "filter",
+      "SHARPEN"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 620,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_escape_latex_in_json",
+    "first_line": 620,
+    "arguments": [
+      "json_text"
+    ],
+    "names": [
+      "re",
+      "sub",
+      "DOTALL"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_escape_latex_in_json/_fix_math_region",
+    "first_line": 631,
+    "arguments": [
+      "match"
+    ],
+    "names": [
+      "group",
+      "len",
+      "append",
+      "join"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 663,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_extract_json_from_response",
+    "first_line": 663,
+    "arguments": [
+      "raw"
+    ],
+    "names": [
+      "strip",
+      "re",
+      "search",
+      "DOTALL",
+      "group",
+      "startswith",
+      "find",
+      "range",
+      "len"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 721,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_partial_json_string_value",
+    "first_line": 721,
+    "arguments": [
+      "raw",
+      "key"
+    ],
+    "names": [
+      "re",
+      "search",
+      "escape",
+      "end",
+      "len",
+      "isascii",
+      "isalpha",
+      "lower",
+      "_LATEX_AFTER_CTRL",
+      "append",
+      "chr",
+      "int",
+      "ValueError",
+      "join"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_StreamAborted",
+    "first_line": 782,
+    "arguments": [],
+    "names": [
+      "__name__",
+      "__module__",
+      "__qualname__",
+      "__firstlineno__",
+      "__doc__",
+      "__static_attributes__"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 800,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_is_runaway_nesting",
+    "first_line": 800,
+    "arguments": [
+      "tail"
+    ],
+    "names": [
+      "count",
+      "_RUNAWAY_OPEN_BRACES"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 804,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_is_degenerate",
+    "first_line": 804,
+    "arguments": [
+      "tail"
+    ],
+    "names": [
+      "_REPEAT_CHAR",
+      "search",
+      "_is_runaway_nesting",
+      "_REPEAT_UNIT",
+      "finditer",
+      "len",
+      "set",
+      "group"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 817,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "float"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_stream_read_timeout",
+    "first_line": 817,
+    "arguments": [],
+    "names": [
+      "is_local_provider",
+      "get_active_provider",
+      "Exception"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_create_streaming_response",
+    "first_line": 833,
+    "arguments": [
+      "client",
+      "model",
+      "messages",
+      "max_tokens",
+      "extra_body",
+      "on_partial",
+      "response_format",
+      "stop_event",
+      "ignore_crossout"
+    ],
+    "names": [
+      "types",
+      "_stream_read_timeout",
+      "httpx",
+      "Timeout",
+      "ImportError",
+      "dict",
+      "time",
+      "chat",
+      "completions",
+      "create",
+      "getattr",
+      "usage",
+      "finish_reason",
+      "append",
+      "content",
+      "reasoning_content",
+      "join",
+      "_is_degenerate",
+      "_is_runaway_nesting",
+      "is_set",
+      "Exception",
+      "str",
+      "lower",
+      "any",
+      "type",
+      "__name__",
+      "close",
+      "_StreamAborted",
+      "print",
+      "len",
+      "SimpleNamespace"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_create_streaming_response/__annotate__",
+    "first_line": 883,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_create_streaming_response/_push_preview",
+    "first_line": 883,
+    "arguments": [
+      "raw_now"
+    ],
+    "names": [
+      "_partial_json_string_value",
+      "_strip_crossed_out",
+      "Exception"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_create_streaming_response/<genexpr>",
+    "first_line": 936,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 963,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_repair_llm_json",
+    "first_line": 963,
+    "arguments": [
+      "text"
+    ],
+    "names": [
+      "strip",
+      "re",
+      "sub"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 986,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "dict"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_salvage_truncated_json",
+    "first_line": 986,
+    "arguments": [
+      "raw"
+    ],
+    "names": [
+      "max",
+      "rfind",
+      "count",
+      "json",
+      "loads",
+      "Exception",
+      "isinstance",
+      "dict"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1010,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "dict"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_extract_fields_by_regex",
+    "first_line": 1010,
+    "arguments": [
+      "raw"
+    ],
+    "names": [
+      "re",
+      "search",
+      "DOTALL",
+      "group",
+      "strip"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1061,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_normalize_extracted_score",
+    "first_line": 1061,
+    "arguments": [
+      "score_raw"
+    ],
+    "names": [
+      "replace",
+      "strip",
+      "re",
+      "split",
+      "search",
+      "append",
+      "float",
+      "group",
+      "sum",
+      "isdigit",
+      "fullmatch"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1087,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "dict"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_parse_labeled_plain_text",
+    "first_line": 1087,
+    "arguments": [
+      "raw"
+    ],
+    "names": [
+      "strip",
+      "_PLAIN_SCORE_EXPR_RE",
+      "search",
+      "_PLAIN_SCORE_NUM_RE",
+      "_normalize_extracted_score",
+      "group",
+      "_extract_score_from_thinking",
+      "_PLAIN_ANSWER_RE",
+      "_PLAIN_ANALYSIS_RE"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1116,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "dict"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_extract_result_dict",
+    "first_line": 1116,
+    "arguments": [
+      "raw"
+    ],
+    "names": [
+      "_extract_json_from_response",
+      "json",
+      "loads",
+      "_escape_latex_in_json",
+      "JSONDecodeError",
+      "ValueError",
+      "_parse_labeled_plain_text"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1130,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_extract_score_from_thinking",
+    "first_line": 1130,
+    "arguments": [
+      "thinking"
+    ],
+    "names": [
+      "strip",
+      "re",
+      "search",
+      "group",
+      "float",
+      "ValueError"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1183,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_norm_formula_preserve",
+    "first_line": 1183,
+    "arguments": [
+      "text"
+    ],
+    "names": [
+      "translate",
+      "_FORMULA_NOISE_MAP"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1193,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "list",
+      "float"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_rewrite_total_line",
+    "first_line": 1193,
+    "arguments": [
+      "thinking",
+      "terms",
+      "total"
+    ],
+    "names": [
+      "_norm_formula_preserve",
+      "list",
+      "_TOTAL_LINE_RE",
+      "finditer",
+      "span",
+      "join",
+      "_fmt_slot_value"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1209,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "tuple"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_verify_score_from_expression",
+    "first_line": 1209,
+    "arguments": [
+      "thinking",
+      "declared_score_str"
+    ],
+    "names": [
+      "strip",
+      "_norm_formula_preserve",
+      "list",
+      "re",
+      "finditer",
+      "group",
+      "float",
+      "split",
+      "enumerate",
+      "append",
+      "ValueError",
+      "sum",
+      "abs",
+      "print",
+      "int",
+      "str",
+      "rstrip",
+      "span",
+      "TypeError"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1310,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_extract_score_from_analysis",
+    "first_line": 1310,
+    "arguments": [
+      "thinking",
+      "strict"
+    ],
+    "names": [
+      "strip",
+      "list",
+      "_PLAIN_SCORE_EXPR_RE",
+      "finditer",
+      "_PLAIN_SCORE_NUM_RE",
+      "start",
+      "end",
+      "_normalize_extracted_score",
+      "group",
+      "_verify_score_from_expression",
+      "_extract_score_from_thinking"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1346,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_tail_after_equals",
+    "first_line": 1346,
+    "arguments": [
+      "s"
+    ],
+    "names": [
+      "str",
+      "replace",
+      "rsplit",
+      "strip"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1358,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_single_score_value",
+    "first_line": 1358,
+    "arguments": [
+      "score_text"
+    ],
+    "names": [
+      "str",
+      "strip",
+      "_tail_after_equals",
+      "replace",
+      "split",
+      "len",
+      "float",
+      "ValueError",
+      "re",
+      "sub",
+      "findall",
+      "append",
+      "sum",
+      "_fmt_slot_value"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1406,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_strip_crossed_out",
+    "first_line": 1406,
+    "arguments": [
+      "text"
+    ],
+    "names": [
+      "re",
+      "sub",
+      "find",
+      "strip"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1430,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_clean_blind_crossout",
+    "first_line": 1430,
+    "arguments": [
+      "skeleton"
+    ],
+    "names": [
+      "re",
+      "sub",
+      "find",
+      "split",
+      "strip",
+      "append",
+      "join"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1452,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict",
+      "int"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_postprocess_result",
+    "first_line": 1452,
+    "arguments": [
+      "result",
+      "multi_score_count"
+    ],
+    "names": [
+      "get",
+      "set",
+      "sum",
+      "any",
+      "lstrip",
+      "startswith",
+      "len",
+      "strip",
+      "re",
+      "search",
+      "group",
+      "str",
+      "replace",
+      "sub",
+      "join",
+      "split",
+      "count",
+      "_single_score_value",
+      "bool",
+      "_skeleton_all_blank",
+      "_blank_card_score",
+      "_guard_note",
+      "_extract_score_from_analysis",
+      "_verify_score_from_expression",
+      "ValueError",
+      "all",
+      "float",
+      "abs",
+      "print",
+      "_rebuild_multi_score_shape",
+      "compile",
+      "end",
+      "start",
+      "append"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_postprocess_result/<genexpr>",
+    "first_line": 1483,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/_postprocess_result/<genexpr>",
+    "first_line": 1484,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/_postprocess_result/<genexpr>",
+    "first_line": 1493,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/_postprocess_result/<genexpr>",
+    "first_line": 1516,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/_postprocess_result/<genexpr>",
+    "first_line": 1540,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "_tail_after_equals"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_postprocess_result/<genexpr>",
+    "first_line": 1604,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "strip",
+      "float"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_postprocess_result/<genexpr>",
+    "first_line": 1609,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "strip"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1684,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict",
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_guard_note",
+    "first_line": 1684,
+    "arguments": [
+      "result",
+      "note"
+    ],
+    "names": [
+      "setdefault",
+      "append"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1721,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "int",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_blank_card_score",
+    "first_line": 1721,
+    "arguments": [
+      "text",
+      "multi_score_count",
+      "strong_only",
+      "raw_transcript",
+      "clean_finish"
+    ],
+    "names": [
+      "_WHOLE_BLANK_STRONG",
+      "any",
+      "_WHOLE_BLANK_WEAK",
+      "str",
+      "strip",
+      "_skeleton_all_blank",
+      "_POSITIVE_SCORE_RE",
+      "search",
+      "join"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_blank_card_score/<genexpr>",
+    "first_line": 1740,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/_blank_card_score/<genexpr>",
+    "first_line": 1747,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1758,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "int"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_blank_repeat_abort",
+    "first_line": 1758,
+    "arguments": [
+      "raw",
+      "multi_score_count"
+    ],
+    "names": [
+      "_is_degenerate",
+      "any",
+      "_WHOLE_BLANK_STRONG",
+      "_POSITIVE_SCORE_RE",
+      "search",
+      "join"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_blank_repeat_abort/<genexpr>",
+    "first_line": 1772,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1781,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_split_groups",
+    "first_line": 1781,
+    "arguments": [
+      "raw"
+    ],
+    "names": [
+      "replace",
+      "split",
+      "strip"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1787,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_slot_value",
+    "first_line": 1787,
+    "arguments": [
+      "term"
+    ],
+    "names": [
+      "strip",
+      "float",
+      "ValueError"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1798,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "float",
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_fmt_slot_value",
+    "first_line": 1798,
+    "arguments": [
+      "v"
+    ],
+    "names": [
+      "int",
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1802,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict",
+      "int"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_zero_blank_slots",
+    "first_line": 1802,
+    "arguments": [
+      "result",
+      "multi_score_count"
+    ],
+    "names": [
+      "get",
+      "strip",
+      "str",
+      "_split_groups",
+      "_expression_terms",
+      "len",
+      "_guard_note",
+      "print",
+      "zip",
+      "_slot_value",
+      "append",
+      "_BLANK_MARKS",
+      "_fmt_slot_value",
+      "join",
+      "all",
+      "any"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_zero_blank_slots/<genexpr>",
+    "first_line": 1852,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "_BLANK_MARKS"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_zero_blank_slots/<genexpr>",
+    "first_line": 1864,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1880,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_expression_terms",
+    "first_line": 1880,
+    "arguments": [
+      "thinking"
+    ],
+    "names": [
+      "list",
+      "re",
+      "finditer",
+      "_norm_formula_preserve",
+      "group",
+      "split",
+      "strip"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1895,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_self_consistent_expression_values",
+    "first_line": 1895,
+    "arguments": [
+      "thinking"
+    ],
+    "names": [
+      "list",
+      "re",
+      "finditer",
+      "_norm_formula_preserve",
+      "group",
+      "split",
+      "strip",
+      "append",
+      "float",
+      "ValueError",
+      "abs",
+      "sum"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1923,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict",
+      "int"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_reconcile_multi_score_positions",
+    "first_line": 1923,
+    "arguments": [
+      "result",
+      "multi_score_count"
+    ],
+    "names": [
+      "str",
+      "get",
+      "strip",
+      "_split_groups",
+      "len",
+      "_slot_value",
+      "any",
+      "_expression_terms",
+      "enumerate",
+      "zip",
+      "abs",
+      "_norm_formula_preserve",
+      "list",
+      "_TOTAL_LINE_RE",
+      "finditer",
+      "float",
+      "group",
+      "ValueError",
+      "sum",
+      "_rewrite_total_line",
+      "_fmt_slot_value",
+      "_guard_note",
+      "print",
+      "_self_consistent_expression_values",
+      "join"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_reconcile_multi_score_positions/<genexpr>",
+    "first_line": 1941,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/_reconcile_multi_score_positions/<genexpr>",
+    "first_line": 1947,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/_reconcile_multi_score_positions/<genexpr>",
+    "first_line": 1979,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "_fmt_slot_value"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_reconcile_multi_score_positions/<genexpr>",
+    "first_line": 1985,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "_fmt_slot_value"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 1991,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict",
+      "int"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_rebuild_multi_score_shape",
+    "first_line": 1991,
+    "arguments": [
+      "result",
+      "multi_score_count"
+    ],
+    "names": [
+      "str",
+      "get",
+      "strip",
+      "split",
+      "len",
+      "_reconcile_multi_score_positions",
+      "append",
+      "float",
+      "ValueError",
+      "join",
+      "range",
+      "_guard_note",
+      "print",
+      "_expression_terms",
+      "abs",
+      "sum"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_rebuild_multi_score_shape/__annotate__",
+    "first_line": 2013,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "float",
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_rebuild_multi_score_shape/_fmt",
+    "first_line": 2013,
+    "arguments": [
+      "v"
+    ],
+    "names": [
+      "int",
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_rebuild_multi_score_shape/<genexpr>",
+    "first_line": 2038,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/_rebuild_multi_score_shape/<genexpr>",
+    "first_line": 2042,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "sum"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_rebuild_multi_score_shape/<genexpr>",
+    "first_line": 2073,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2079,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict",
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_zero_blank_single_box",
+    "first_line": 2079,
+    "arguments": [
+      "result",
+      "blind_trans"
+    ],
+    "names": [
+      "str",
+      "get",
+      "replace",
+      "split",
+      "len",
+      "strip",
+      "any",
+      "_expression_terms",
+      "append",
+      "float",
+      "ValueError",
+      "enumerate",
+      "_BLANK_MARKS",
+      "sum",
+      "int",
+      "_rewrite_total_line",
+      "_fmt_slot_value",
+      "_guard_note",
+      "print"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_zero_blank_single_box/<genexpr>",
+    "first_line": 2094,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2124,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_skeleton_all_blank",
+    "first_line": 2124,
+    "arguments": [
+      "trans"
+    ],
+    "names": [
+      "replace",
+      "strip",
+      "_BLANK_MARKS",
+      "re",
+      "sub"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2140,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict",
+      "str",
+      "int"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_all_blank_floor",
+    "first_line": 2140,
+    "arguments": [
+      "result",
+      "blind_trans",
+      "multi_score_count"
+    ],
+    "names": [
+      "_skeleton_all_blank",
+      "str",
+      "get",
+      "strip",
+      "join",
+      "_expression_terms",
+      "_rewrite_total_line",
+      "len",
+      "_guard_note",
+      "print",
+      "split",
+      "sum",
+      "float",
+      "re",
+      "sub",
+      "ValueError"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_all_blank_floor/<genexpr>",
+    "first_line": 2173,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "float"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_all_blank_floor/<genexpr>",
+    "first_line": 2184,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "join",
+      "len"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2200,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_blind_content_ok",
+    "first_line": 2200,
+    "arguments": [
+      "blind_trans"
+    ],
+    "names": [
+      "re",
+      "split",
+      "strip",
+      "len",
+      "_skeleton_all_blank"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2213,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_parse_blind_groups",
+    "first_line": 2213,
+    "arguments": [
+      "groups_raw"
+    ],
+    "names": [
+      "re",
+      "split",
+      "str",
+      "strip",
+      "len",
+      "any",
+      "int"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_parse_blind_groups/<genexpr>",
+    "first_line": 2220,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "isdigit"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2225,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_blind_to_display",
+    "first_line": 2225,
+    "arguments": [
+      "blind_trans",
+      "groups_raw"
+    ],
+    "names": [
+      "replace",
+      "strip",
+      "re",
+      "sub",
+      "_skeleton_all_blank",
+      "split",
+      "any",
+      "_parse_blind_groups",
+      "sum",
+      "len",
+      "enumerate",
+      "append",
+      "join"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_blind_to_display/<genexpr>",
+    "first_line": 2250,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2262,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict",
+      "str",
+      "int"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_apply_blind_guard",
+    "first_line": 2262,
+    "arguments": [
+      "result",
+      "blind_trans",
+      "multi_score_count",
+      "tier",
+      "blind_groups"
+    ],
+    "names": [
+      "_blind_content_ok",
+      "_blind_to_display",
+      "_zero_blank_slots",
+      "_zero_blank_single_box",
+      "_all_blank_floor"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2293,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "int",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_multi_score_shape_ok",
+    "first_line": 2293,
+    "arguments": [
+      "raw",
+      "multi_score_count"
+    ],
+    "names": [
+      "_split_groups",
+      "len",
+      "all"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_multi_score_shape_ok/<genexpr>",
+    "first_line": 2298,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "all"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_multi_score_shape_ok/<genexpr>/<genexpr>",
+    "first_line": 2298,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "_slot_value"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2301,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_multi_score_known_total",
+    "first_line": 2301,
+    "arguments": [
+      "result"
+    ],
+    "names": [
+      "str",
+      "get",
+      "strip",
+      "_split_groups",
+      "_slot_value",
+      "all",
+      "sum",
+      "re",
+      "search",
+      "float",
+      "group"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_multi_score_known_total/<genexpr>",
+    "first_line": 2311,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2319,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_account_extra_tokens",
+    "first_line": 2319,
+    "arguments": [
+      "result",
+      "usage"
+    ],
+    "names": [
+      "get",
+      "isinstance",
+      "dict",
+      "getattr",
+      "extract_cached_tokens"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2334,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict",
+      "int",
+      "str",
+      "float",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_reask_score_shape",
+    "first_line": 2334,
+    "arguments": [
+      "client",
+      "provider",
+      "result",
+      "multi_score_count",
+      "blind_trans",
+      "total",
+      "model"
+    ],
+    "names": [
+      "str",
+      "get",
+      "strip",
+      "_fmt_slot_value",
+      "chat",
+      "completions",
+      "create",
+      "get_model",
+      "get_thinking_extra_body",
+      "choices",
+      "message",
+      "content",
+      "Exception",
+      "print",
+      "_account_extra_tokens",
+      "getattr",
+      "re",
+      "search",
+      "_extract_json_from_response",
+      "group",
+      "_split_groups",
+      "len",
+      "_slot_value",
+      "any",
+      "append",
+      "sum",
+      "abs",
+      "join",
+      "_guard_note"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_reask_score_shape/<genexpr>",
+    "first_line": 2386,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/_reask_score_shape/<genexpr>",
+    "first_line": 2394,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "_fmt_slot_value"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2400,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict",
+      "int",
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_reask_if_shape_broken",
+    "first_line": 2400,
+    "arguments": [
+      "client",
+      "provider",
+      "result",
+      "multi_score_count",
+      "blind_trans",
+      "model"
+    ],
+    "names": [
+      "_multi_score_shape_ok",
+      "str",
+      "get",
+      "_multi_score_known_total",
+      "print",
+      "_reask_score_shape",
+      "_zero_blank_slots"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2417,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_strip_phantom_blanks",
+    "first_line": 2417,
+    "arguments": [
+      "result"
+    ],
+    "names": [
+      "get",
+      "re",
+      "sub",
+      "strip",
+      "print"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2459,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "int"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_trim_formula_zeros",
+    "first_line": 2459,
+    "arguments": [
+      "thinking",
+      "n"
+    ],
+    "names": [
+      "list",
+      "_FORMULA_RE",
+      "finditer",
+      "re",
+      "split",
+      "group",
+      "strip",
+      "abs",
+      "sum",
+      "float",
+      "ValueError",
+      "len",
+      "pop",
+      "start",
+      "join",
+      "end"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_trim_formula_zeros/<genexpr>",
+    "first_line": 2472,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "float"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_num_text",
+    "first_line": 2517,
+    "arguments": [
+      "v"
+    ],
+    "names": [
+      "round",
+      "rstrip"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_step_floor",
+    "first_line": 2523,
+    "arguments": [
+      "value",
+      "step"
+    ],
+    "names": [
+      "round",
+      "int"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_is_step_multiple",
+    "first_line": 2527,
+    "arguments": [
+      "value",
+      "step"
+    ],
+    "names": [
+      "abs",
+      "round"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_parse_max_step",
+    "first_line": 2531,
+    "arguments": [
+      "max_score",
+      "score_step"
+    ],
+    "names": [
+      "float",
+      "re",
+      "sub",
+      "str",
+      "ValueError"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_formula_terms",
+    "first_line": 2546,
+    "arguments": [
+      "lhs"
+    ],
+    "names": [
+      "re",
+      "split",
+      "strip",
+      "search",
+      "append",
+      "float",
+      "group",
+      "len"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_scale_terms",
+    "first_line": 2561,
+    "arguments": [
+      "values",
+      "target",
+      "step"
+    ],
+    "names": [
+      "sum",
+      "list",
+      "_step_floor",
+      "round",
+      "sorted",
+      "range",
+      "len"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_scale_terms/<lambda>",
+    "first_line": 2570,
+    "arguments": [
+      "i"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/_converge_total_text",
+    "first_line": 2578,
+    "arguments": [
+      "thinking",
+      "max_val",
+      "new_total",
+      "step",
+      "collapse_terms"
+    ],
+    "names": [
+      "isinstance",
+      "str",
+      "_FORMULA_RE",
+      "finditer",
+      "float",
+      "group",
+      "_formula_terms",
+      "len",
+      "append",
+      "start",
+      "end",
+      "_num_text",
+      "_scale_terms",
+      "join",
+      "round",
+      "sum",
+      "_TOTAL_FLAT_RE",
+      "sort"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_converge_total_text/<genexpr>",
+    "first_line": 2603,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "_num_text"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_find_revised_total",
+    "first_line": 2623,
+    "arguments": [
+      "thinking",
+      "after",
+      "max_val",
+      "step"
+    ],
+    "names": [
+      "_REVISION_EXPR_RE",
+      "finditer",
+      "_formula_terms",
+      "group",
+      "float",
+      "abs",
+      "sum",
+      "_is_step_multiple"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2658,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "int"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_parse_required_length",
+    "first_line": 2658,
+    "arguments": [
+      "raw",
+      "rubric"
+    ],
+    "names": [
+      "int",
+      "float",
+      "str",
+      "strip",
+      "TypeError",
+      "ValueError",
+      "splitlines",
+      "re",
+      "search",
+      "_LEN_LINE_RE",
+      "group"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2682,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool",
+      "int"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_count_answer_length",
+    "first_line": 2682,
+    "arguments": [
+      "text",
+      "english"
+    ],
+    "names": [
+      "str",
+      "replace",
+      "strip",
+      "len",
+      "re",
+      "findall",
+      "sub"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2696,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "list",
+      "tuple",
+      "float"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_essay_band_caps",
+    "first_line": 2696,
+    "arguments": [
+      "rubric",
+      "max_score",
+      "score_step"
+    ],
+    "names": [
+      "_parse_max_step",
+      "_ESSAY_BAND_LINE_RE",
+      "finditer",
+      "float",
+      "group",
+      "append",
+      "sorted",
+      "set"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_essay_band_caps/<lambda>",
+    "first_line": 2711,
+    "arguments": [
+      "t"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2714,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "float",
+      "tuple",
+      "int"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_force_total_line",
+    "first_line": 2714,
+    "arguments": [
+      "thinking",
+      "total"
+    ],
+    "names": [
+      "list",
+      "_TOTAL_LINE_RE",
+      "finditer",
+      "_norm_formula_preserve",
+      "start",
+      "_num_text",
+      "end"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2729,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "int",
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_build_length_fact_line",
+    "first_line": 2729,
+    "arguments": [
+      "required",
+      "transcript",
+      "english"
+    ],
+    "names": [
+      "_count_answer_length",
+      "int",
+      "round"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2748,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict",
+      "int",
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_apply_length_guard",
+    "first_line": 2748,
+    "arguments": [
+      "result",
+      "required",
+      "rubric",
+      "max_score",
+      "score_step",
+      "subject",
+      "transcript",
+      "api_status"
+    ],
+    "names": [
+      "startswith",
+      "_LENGTH_GUARD_BAD_STATUS",
+      "str",
+      "get",
+      "_split_groups",
+      "_slot_value",
+      "any",
+      "round",
+      "sum",
+      "_essay_band_caps",
+      "len",
+      "strip",
+      "_count_answer_length",
+      "float",
+      "LENGTH_GUARD_SOFT_RATIO",
+      "LENGTH_GUARD_HARD_RATIO",
+      "next",
+      "enumerate",
+      "min",
+      "_num_text",
+      "isinstance",
+      "_force_total_line",
+      "_guard_note",
+      "int",
+      "print"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_apply_length_guard/<genexpr>",
+    "first_line": 2770,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/_apply_length_guard/<genexpr>",
+    "first_line": 2772,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/_apply_length_guard/<genexpr>",
+    "first_line": 2785,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2804,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_enforce_max_score",
+    "first_line": 2804,
+    "arguments": [
+      "result",
+      "max_score",
+      "score_step",
+      "trust_revision"
+    ],
+    "names": [
+      "_parse_max_step",
+      "str",
+      "get",
+      "_split_groups",
+      "_slot_value",
+      "any",
+      "round",
+      "sum",
+      "isinstance",
+      "list",
+      "_FORMULA_RE",
+      "finditer",
+      "len",
+      "_find_revised_total",
+      "end",
+      "_step_floor",
+      "_scale_terms",
+      "append",
+      "join",
+      "range",
+      "_num_text",
+      "_converge_total_text",
+      "_guard_note",
+      "print"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_enforce_max_score/<genexpr>",
+    "first_line": 2814,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/_enforce_max_score/<genexpr>",
+    "first_line": 2838,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "_num_text"
+    ]
+  },
+  {
+    "path": "scoring/<module>/table_shape_issue",
+    "first_line": 2877,
+    "arguments": [
+      "rubric"
+    ],
+    "names": [
+      "translate",
+      "_BRACKET_TRANS",
+      "splitlines",
+      "find",
+      "re",
+      "search",
+      "int",
+      "group"
+    ]
+  },
+  {
+    "path": "scoring/<module>/criteria_total_mismatch",
+    "first_line": 2902,
+    "arguments": [
+      "rubric",
+      "max_score"
+    ],
+    "names": [
+      "_parse_max_step",
+      "replace",
+      "_RUBRIC_TOTAL_RE",
+      "search",
+      "group",
+      "strip",
+      "_RUBRIC_CLAIM_RE",
+      "float",
+      "start",
+      "rstrip",
+      "_formula_terms",
+      "round",
+      "sum",
+      "abs",
+      "_num_text",
+      "find",
+      "_RUBRIC_SENTINEL_RE"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2951,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_strip_unanswered_point_notes",
+    "first_line": 2951,
+    "arguments": [
+      "result"
+    ],
+    "names": [
+      "get",
+      "strip",
+      "re",
+      "sub",
+      "split",
+      "_UNANSWERED_HEAD_RE",
+      "match",
+      "_POSITIVE_SCORE_RE",
+      "search",
+      "_PARTIAL_ANSWER_RE",
+      "append",
+      "join",
+      "len",
+      "str",
+      "_trim_formula_zeros",
+      "print"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 2989,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "list"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_score_table_answers",
+    "first_line": 2989,
+    "arguments": [],
+    "names": [
+      "splitlines",
+      "translate",
+      "_BRACKET_TRANS",
+      "find",
+      "_STD_ANSWER_MARK",
+      "re",
+      "split",
+      "len",
+      "_POINT_SCORE_NOISE_RE",
+      "sub",
+      "strip",
+      "_TABLE_PLACEHOLDER_RE",
+      "match",
+      "append"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3006,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "list"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_point_units",
+    "first_line": 3006,
+    "arguments": [
+      "text"
+    ],
+    "names": [
+      "re",
+      "split",
+      "_POINT_HEAD_RE",
+      "sub",
+      "_POINT_SCORE_NOISE_RE",
+      "strip",
+      "append"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3020,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/rubric_has_short_atomic_answer",
+    "first_line": 3020,
+    "arguments": [
+      "rubric",
+      "reference_answer"
+    ],
+    "names": [
+      "strip",
+      "_score_table_answers",
+      "len",
+      "_SHORT_SLOT_MAX_LEN",
+      "_SLOTWISE_SHORT_RATIO",
+      "re",
+      "search",
+      "_point_units",
+      "_BOILER_CHECK_MAX_LEN",
+      "_ANSWER_ACTION_WORDS"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3071,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_rubric_is_slot_structured",
+    "first_line": 3071,
+    "arguments": [
+      "rubric",
+      "reference_answer"
+    ],
+    "names": [
+      "_score_table_answers",
+      "_TABLE_PLACEHOLDER_RE",
+      "match",
+      "len",
+      "_SLOT_STRUCT_MIN_POINTS",
+      "sum",
+      "_SLOT_STRUCT_AVG_MAX_LEN",
+      "max",
+      "_SLOT_STRUCT_MAX_LEN"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3091,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_is_slot_discipline",
+    "first_line": 3091,
+    "arguments": [
+      "rubric",
+      "reference_answer"
+    ],
+    "names": [
+      "rubric_has_short_atomic_answer",
+      "_rubric_is_slot_structured"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3101,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_blind_pass_tier",
+    "first_line": 3101,
+    "arguments": [
+      "rubric",
+      "reference_answer",
+      "is_essay",
+      "resolved_mode"
+    ],
+    "names": [
+      "strip",
+      "SCORING_MODE_REASONING",
+      "rubric_has_short_atomic_answer",
+      "_SLOT_LONG_GUARD_ENABLED",
+      "_rubric_is_slot_structured"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3127,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "int",
+      "bool",
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_build_blind_transcription_prompt",
+    "first_line": 3127,
+    "arguments": [
+      "multi_score_count",
+      "ignore_crossout"
+    ],
+    "names": [
+      "_CROSSOUT_GUIDE_BLIND_IGNORE",
+      "_CROSSOUT_GUIDE_BLIND_DEFAULT"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3188,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "int",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_blind_transcribe",
+    "first_line": 3188,
+    "arguments": [
+      "client",
+      "provider",
+      "data_uri",
+      "multi_score_count",
+      "ignore_crossout",
+      "model"
+    ],
+    "names": [
+      "chat",
+      "completions",
+      "create",
+      "get_model",
+      "_build_blind_transcription_prompt",
+      "get_thinking_extra_body",
+      "choices",
+      "message",
+      "content",
+      "getattr",
+      "len",
+      "_extract_json_from_response",
+      "json",
+      "loads",
+      "_escape_latex_in_json",
+      "JSONDecodeError",
+      "re",
+      "search",
+      "DOTALL",
+      "group",
+      "strip",
+      "replace",
+      "_clean_blind_crossout",
+      "str",
+      "get",
+      "Exception",
+      "print"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3235,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "int"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_build_blind_anchor_block",
+    "first_line": 3235,
+    "arguments": [
+      "blind_trans",
+      "multi_score_count"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3266,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "bool",
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_build_enhanced_transcription_prompt",
+    "first_line": 3266,
+    "arguments": [
+      "ignore_crossout",
+      "is_essay"
+    ],
+    "names": [
+      "_CROSSOUT_GUIDE_BLIND_IGNORE",
+      "_CROSSOUT_GUIDE_BLIND_DEFAULT"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3306,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_enhanced_transcript_has_substance",
+    "first_line": 3306,
+    "arguments": [
+      "text"
+    ],
+    "names": [
+      "replace",
+      "re",
+      "sub",
+      "len"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3319,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_enhanced_transcribe",
+    "first_line": 3319,
+    "arguments": [
+      "client",
+      "provider",
+      "data_uri",
+      "model",
+      "ignore_crossout",
+      "is_essay"
+    ],
+    "names": [
+      "chat",
+      "completions",
+      "create",
+      "get_model",
+      "_build_enhanced_transcription_prompt",
+      "get_thinking_extra_body",
+      "getattr",
+      "choices",
+      "print",
+      "message",
+      "content",
+      "len",
+      "_extract_json_from_response",
+      "json",
+      "loads",
+      "_escape_latex_in_json",
+      "str",
+      "get",
+      "JSONDecodeError",
+      "re",
+      "search",
+      "DOTALL",
+      "group",
+      "strip",
+      "replace",
+      "_enhanced_transcript_has_substance",
+      "Exception"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3376,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_build_enhanced_anchor_block",
+    "first_line": 3376,
+    "arguments": [
+      "transcript",
+      "is_reasoning",
+      "has_image"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3438,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "int",
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_build_multi_score_instruction",
+    "first_line": 3438,
+    "arguments": [
+      "multi_score_count",
+      "max_score",
+      "score_step",
+      "is_freeform"
+    ],
+    "names": [
+      "join"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3556,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "int",
+      "bool",
+      "tuple"
+    ]
+  },
+  {
+    "path": "scoring/<module>/build_material_blocks",
+    "first_line": 3556,
+    "arguments": [
+      "question",
+      "reference_answer",
+      "n_q_imgs",
+      "n_a_imgs",
+      "is_essay"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3659,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_rubric_has_tiered_partial_credit",
+    "first_line": 3659,
+    "arguments": [
+      "rubric"
+    ],
+    "names": [
+      "bool",
+      "_PARTIAL_CREDIT_TIER_PAT",
+      "search"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3690,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/is_process_scoring_request",
+    "first_line": 3690,
+    "arguments": [
+      "subject",
+      "question_type"
+    ],
+    "names": [
+      "strip",
+      "PROCESS_SCORING_SUBJECTS",
+      "_SHORT_ANSWER_TYPE_RE",
+      "search"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3713,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/resolve_scoring_mode",
+    "first_line": 3713,
+    "arguments": [
+      "subject",
+      "rubric",
+      "reference_answer",
+      "is_essay",
+      "explicit",
+      "question_type"
+    ],
+    "names": [
+      "SCORING_MODE_AUTO",
+      "strip",
+      "SCORING_MODE_ALL",
+      "is_process_scoring_request",
+      "SCORING_MODE_REASONING",
+      "rubric_has_short_atomic_answer",
+      "SCORING_MODE_VERBATIM",
+      "PROCESS_SCORING_SUBJECTS",
+      "SCORING_MODE_KEYWORD"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3950,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_freeform_default_bands",
+    "first_line": 3950,
+    "arguments": [
+      "max_score",
+      "score_step"
+    ],
+    "names": [
+      "float",
+      "str",
+      "strip",
+      "TypeError",
+      "ValueError",
+      "min",
+      "max",
+      "append",
+      "round",
+      "join"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_freeform_default_bands/__annotate__",
+    "first_line": 3965,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "float"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_freeform_default_bands/_down",
+    "first_line": 3965,
+    "arguments": [
+      "x"
+    ],
+    "names": [
+      "round",
+      "int"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_freeform_default_bands/__annotate__",
+    "first_line": 3968,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "float",
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_freeform_default_bands/_t",
+    "first_line": 3968,
+    "arguments": [
+      "x"
+    ],
+    "names": [
+      "abs",
+      "int",
+      "str"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_freeform_default_bands/<genexpr>",
+    "first_line": 3982,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 3985,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/_build_freeform_rubric_lead",
+    "first_line": 3985,
+    "arguments": [
+      "question_type",
+      "mode",
+      "has_rubric",
+      "has_answer",
+      "max_score",
+      "score_step"
+    ],
+    "names": [
+      "strip",
+      "append",
+      "_SCORING_MODE_LABELS",
+      "get",
+      "join",
+      "_freeform_default_bands"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 4018,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "int",
+      "bool"
+    ]
+  },
+  {
+    "path": "scoring/<module>/build_scoring_system_prompt",
+    "first_line": 4018,
+    "arguments": [
+      "grade",
+      "subject",
+      "max_score",
+      "score_step",
+      "question",
+      "reference_answer",
+      "rubric",
+      "n_q_imgs",
+      "n_a_imgs",
+      "verbose",
+      "multi_score_count",
+      "is_essay",
+      "memory_block",
+      "scoring_mode",
+      "question_type",
+      "ignore_crossout",
+      "is_freeform"
+    ],
+    "names": [
+      "build_material_blocks",
+      "SCORING_SYSTEM_PROMPT",
+      "SCORING_SYSTEM_PROMPT_CONCISE",
+      "ANALYSIS_SCOPE_DEFAULT",
+      "ANALYSIS_SCOPE_DEFAULT_CONCISE",
+      "SCORE_SUM_DEFAULT",
+      "resolve_scoring_mode",
+      "ANSWER_SECTION_TITLE_ESSAY",
+      "RUBRIC_LEAD_ESSAY",
+      "RUBRIC_DISCIPLINE_ESSAY",
+      "RUBRIC_DISCIPLINE_ESSAY_CONCISE",
+      "ANSWER_SECTION_TITLE_OBJECTIVE",
+      "RUBRIC_LEAD_OBJECTIVE",
+      "_is_slot_discipline",
+      "SCORING_MODE_REASONING",
+      "RUBRIC_DISCIPLINE_OBJECTIVE",
+      "RUBRIC_DISCIPLINE_OBJECTIVE_CONCISE",
+      "strip",
+      "SCORING_MODE_VERBATIM",
+      "RUBRIC_VERBATIM_CLAUSE",
+      "RUBRIC_DISCIPLINE_PROSE",
+      "RUBRIC_DISCIPLINE_PROSE_CONCISE",
+      "ANALYSIS_SCOPE_PROSE",
+      "ANALYSIS_SCOPE_PROSE_CONCISE",
+      "SCORE_SUM_PROSE",
+      "RUBRIC_PROCESS_SCORING_CLAUSE",
+      "format",
+      "_PROCESS_STRICT_RESIDUALS",
+      "get",
+      "ANALYSIS_SCOPE_PROCESS_EXTRA",
+      "ANALYSIS_SCOPE_PROCESS_EXTRA_CONCISE",
+      "SCORING_MODE_MEANING",
+      "RUBRIC_MEANING_CLAUSE",
+      "ANALYSIS_SCOPE_MEANING_EXTRA",
+      "ANALYSIS_SCOPE_MEANING_EXTRA_CONCISE",
+      "bool",
+      "_build_freeform_rubric_lead",
+      "RUBRIC_DISCIPLINE_FREEFORM_ESSAY",
+      "RUBRIC_DISCIPLINE_FREEFORM",
+      "RUBRIC_DISCIPLINE_FREEFORM_VERBATIM",
+      "ANALYSIS_SCOPE_FREEFORM_ESSAY",
+      "ANALYSIS_SCOPE_FREEFORM",
+      "_rubric_has_tiered_partial_credit",
+      "RUBRIC_PARTIAL_CREDIT_CLAUSE",
+      "CROSSOUT_FIELD_ON",
+      "_build_multi_score_instruction",
+      "CROSSOUT_IGNORE_TAIL"
+    ]
+  },
+  {
+    "path": "scoring/<module>/__annotate__",
+    "first_line": 4173,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "list",
+      "bool",
+      "int",
+      "dict"
+    ]
+  },
+  {
+    "path": "scoring/<module>/score_answer",
+    "first_line": 4173,
+    "arguments": [
+      "question",
+      "reference_answer",
+      "rubric",
+      "answer_image",
+      "max_score",
+      "score_step",
+      "grade",
+      "subject"
+    ],
+    "names": [
+      "time",
+      "get_active_provider",
+      "append",
+      "_encode_image",
+      "Exception",
+      "print",
+      "len",
+      "_get_client",
+      "strip",
+      "get_provider_models",
+      "get_model",
+      "build_scoring_system_prompt",
+      "config",
+      "ConfigManager",
+      "load_settings",
+      "get",
+      "_preprocess_image",
+      "_encode_image_to_data_uri",
+      "resolve_scoring_mode",
+      "_blind_pass_tier",
+      "_blind_transcribe",
+      "_enhanced_transcribe",
+      "getattr",
+      "extract_cached_tokens",
+      "get_price_band",
+      "bool",
+      "_blind_content_ok",
+      "join",
+      "_build_blind_anchor_block",
+      "SCORING_MODE_REASONING",
+      "PROCESS_SCORING_SUBJECTS",
+      "_build_enhanced_anchor_block",
+      "_parse_required_length",
+      "_build_length_fact_line",
+      "range",
+      "_create_streaming_response",
+      "get_thinking_extra_body",
+      "_json_mode_rejected",
+      "dict",
+      "chat",
+      "completions",
+      "create",
+      "_StreamAborted",
+      "str",
+      "any",
+      "_mark_provider_needs_downscale",
+      "sleep",
+      "choices",
+      "message",
+      "content",
+      "startswith",
+      "_blank_repeat_abort",
+      "_extract_result_dict",
+      "min",
+      "_extract_json_from_response",
+      "_parse_labeled_plain_text",
+      "json",
+      "JSONDecodeError",
+      "_escape_latex_in_json",
+      "loads",
+      "pos",
+      "max",
+      "_repair_llm_json",
+      "_salvage_truncated_json",
+      "_extract_fields_by_regex",
+      "int",
+      "hasattr",
+      "usage",
+      "prompt_tokens",
+      "completion_tokens",
+      "total_tokens",
+      "strftime",
+      "_strip_crossed_out",
+      "re",
+      "sub",
+      "find",
+      "_postprocess_result",
+      "_strip_phantom_blanks",
+      "_is_slot_discipline",
+      "_strip_unanswered_point_notes",
+      "_apply_blind_guard",
+      "_zero_blank_slots",
+      "_reask_if_shape_broken",
+      "_apply_length_guard",
+      "_enforce_max_score",
+      "SCORING_MODES_SKIP_MAX_GATE",
+      "_verify_score_from_expression",
+      "_extract_score_from_analysis"
+    ]
+  },
+  {
+    "path": "scoring/<module>/score_answer/<genexpr>",
+    "first_line": 4541,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "lower"
+    ]
+  },
+  {
+    "path": "scoring/<module>/score_answer/<genexpr>",
+    "first_line": 4548,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "lower"
+    ]
+  },
+  {
+    "path": "scoring/<module>/score_answer/<genexpr>",
+    "first_line": 4552,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "lower"
+    ]
+  },
+  {
+    "path": "scoring/<module>/score_answer/<genexpr>",
+    "first_line": 4556,
+    "arguments": [
+      ".0"
+    ],
+    "names": [
+      "lower"
+    ]
+  }
+]

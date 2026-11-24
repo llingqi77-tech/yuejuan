@@ -1,0 +1,51 @@
+{
+  "authority": "original-files",
+  "confidence": "derived",
+  "coverage": {
+    "status": "unknown"
+  },
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "id": "ev_1cc9ee4fae1812406bfcd39c82f203ef51f3695ecdc69ab51be34552cf1e2f5e",
+  "limitations": [],
+  "links": [],
+  "locations": [],
+  "operation": "core_archives_compare",
+  "params": {
+    "left": "inv_36a31c9b36f6b889ac3f901a4d357ec063e932a7d174b83e0ca00a80eff42360",
+    "right": "inv_36a31c9b36f6b889ac3f901a4d357ec063e932a7d174b83e0ca00a80eff42360"
+  },
+  "result": {
+    "added": [],
+    "changed": [],
+    "counts": {
+      "added": 0,
+      "changed": 0,
+      "moved": 0,
+      "removed": 0,
+      "unchanged": 5342
+    },
+    "identical": true,
+    "left": {
+      "content_id": "inv_36a31c9b36f6b889ac3f901a4d357ec063e932a7d174b83e0ca00a80eff42360",
+      "files": 5342,
+      "root": "original-payload"
+    },
+    "moved": [],
+    "removed": [],
+    "right": {
+      "content_id": "inv_36a31c9b36f6b889ac3f901a4d357ec063e932a7d174b83e0ca00a80eff42360",
+      "files": 5342,
+      "root": "restored-payload"
+    }
+  },
+  "subject": {
+    "kind": "artifact-pair",
+    "name": "original-payload vs restored-payload"
+  },
+  "summary": "original-payload → restored-payload: 0 added, 0 removed, 0 changed, 0 moved, 5342 unchanged."
+}

@@ -1,0 +1,15 @@
+{
+  "server": {
+    "name": "rea",
+    "version": "6.10.1"
+  },
+  "protocol": "2024-11-05",
+  "tool_count": 263,
+  "selected_tools": [
+    "inspect_artifact",
+    "extract_artifact",
+    "inspect_python_pyc",
+    "binary_session",
+    "open_binary"
+  ]
+}

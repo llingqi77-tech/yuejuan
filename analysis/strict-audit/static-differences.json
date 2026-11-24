@@ -1,0 +1,2201 @@
+{
+  "schema_version": "1.0",
+  "audit_title": "既有独立复刻的严格 1:1 静态差异审计",
+  "workspace": "C:/Users/admin/Documents/ChatGPT/AI阅卷",
+  "scope": {
+    "audited_replica": "此前独立编写的 replica/*.py、requirements.txt 及其 .venv 环境记录",
+    "excluded_new_restoration": "不评价父任务正在交付的原版字节相同 onefile 副本、Craft 解包 payload 或保留原字节码/资源的还原运行包；这些是不同交付物。",
+    "user_selected_delivery": "运行包还原，保留原版字节码与资源，不要求可编辑源码。",
+    "target_original": "D:\\weixin\\xwechat_files\\wxid_he5vaqr4v1eh22_f5ff\\msg\\file\\2026-11\\秒阅AI阅卷V2.11.exe",
+    "original_sha256_from_saved_evidence": "2fdab1ffbd0d38e6bc81b9ad4b4cbaf7c85f11ae48ee416019dc7c6c28b2eb7f",
+    "target_identity_limit": "目标路径与哈希来自既有 manifest/REA 证据；本侧车没有直接打开或重新计算原版 EXE。",
+    "actions_performed": [
+      "读取既有 JSON/REA 证据和复刻源码",
+      "以 apply_patch 新增本 JSON 与配套 Markdown",
+      "校验结构、引用行号及输入快照"
+    ],
+    "actions_not_performed": [
+      "未运行原版或复刻",
+      "未访问浏览器/原生应用或捕获窗口",
+      "未调用或声称调用 Craft 工具",
+      "未改写产品代码或既有报告"
+    ],
+    "handoff": "原版字节码/资源身份由父任务运行包哈希及内容等价验证另行证明；外部模型、网络、许可状态、平台和系统环境的 UI 行为由父任务运行证据另行核验。"
+  },
+  "evidence_rules": [
+    "fail 表示本表所限定的静态实现/接口/配置合同不一致，不表示已经观察到原版或复刻在运行时失败。",
+    "unknown 表示当前证据不足以判定该行为或算法等价；函数/字符串存在不能升级为功能运行通过。",
+    "pass 只覆盖该行明确限定的静态属性，不外推到技术或全部 UI 等价。",
+    "JSON line_start/line_end 是实际证据文件的 1-based 行号；original_source_first_line 来自 co_firstlineno，仅作原始位置标签，不表示已恢复 .py 源码。",
+    "analysis/code JSON 来自名称/常量提取。tools/inspect_code.py 明确禁止跨 Python 版本反汇编作为证据；本审计未使用此类反汇编或函数数量推断。",
+    "REA 仅对列出的 config/scoring/main_window 字节码静态记录提供独立佐证，未将其覆盖范围扩大到所有模块。",
+    "包含 docstring 的行为描述是程序作者留存的静态合同；在 required_next_evidence 补齐前仍未观察其实际执行。",
+    "负向查找范围限 replica/*.py 与 requirements.txt；优先以实际配置、参数、输出结构、UI 入口和调用路径交叉判断，不能只以关键字零命中证明缺失。"
+  ],
+  "rea_provenance": [
+    {
+      "path": "analysis/PYZ.pyz_config.pyc.evidence.json",
+      "id": "ev_fcaacc00fc73b9d446098812b51594de55ce6d80aaf5d540047c550c498e15f8",
+      "limitations": [
+        "Bytecode is retained as length and SHA-256 only; this workflow does not decompile, disassemble, or recover source.",
+        "The selected file is not executed and CPython is not invoked.",
+        "source_mtime and source_size are header fields; they do not prove a matching .py is present.",
+        "python_version is the pinned CPython magic table for this header, not a runtime interpreter."
+      ],
+      "version_line": 39,
+      "limitation": "版本是 pyc magic 映射，选中文件未执行；bytecode 仅留存长度/哈希，不是反编译。"
+    },
+    {
+      "path": "analysis/PYZ.pyz_llm_ocr_scoring.pyc.evidence.json",
+      "id": "ev_7444888b2e10c273469df2e179884eec533b7892bda3e1c636a6b623a20a4183",
+      "limitations": [
+        "Bytecode is retained as length and SHA-256 only; this workflow does not decompile, disassemble, or recover source.",
+        "The selected file is not executed and CPython is not invoked.",
+        "source_mtime and source_size are header fields; they do not prove a matching .py is present.",
+        "python_version is the pinned CPython magic table for this header, not a runtime interpreter."
+      ],
+      "version_line": 39,
+      "limitation": "版本是 pyc magic 映射，选中文件未执行；bytecode 仅留存长度/哈希，不是反编译。"
+    },
+    {
+      "path": "analysis/PYZ.pyz_main_window.pyc.evidence.json",
+      "id": "ev_fa1f90cf7ba56b3e8a386714f7653ef1519b47dc8081c31219738e4548a6ac71",
+      "limitations": [
+        "Bytecode is retained as length and SHA-256 only; this workflow does not decompile, disassemble, or recover source.",
+        "The selected file is not executed and CPython is not invoked.",
+        "source_mtime and source_size are header fields; they do not prove a matching .py is present.",
+        "python_version is the pinned CPython magic table for this header, not a runtime interpreter."
+      ],
+      "version_line": 39,
+      "limitation": "版本是 pyc magic 映射，选中文件未执行；bytecode 仅留存长度/哈希，不是反编译。"
+    }
+  ],
+  "artifact_provenance": {
+    "path": "analysis/rea-artifact.evidence.json",
+    "line": 1,
+    "json_pointer": "/records",
+    "evidence_ids": [
+      "ev_67ce6ad434aff798d7dcd9d65373c71ffae1e480b07366df616fad5e1f0b79f7",
+      "ev_cfa61191a47cb1372e49faedbc68ab23f2f29abf6b7fa62614e75803e8d97d66"
+    ],
+    "limitation": "既有文件为单行大 JSON，以 Evidence ID/JSON pointer 定位，不将容器盘点视为运行观察。"
+  },
+  "summary": {
+    "rows": 40,
+    "pass": 1,
+    "fail": 32,
+    "unknown": 7,
+    "verdict": "此前独立复刻不满足严格技术架构 1:1；全部 UI 可用性未获本次静态审计验证。此结论不适用于新还原运行包。"
+  },
+  "input_sha256": {
+    "analysis\\code\\config.json": "22874068a138fd330da91042337b4af5afad08699eb9e238c123c5a0a44b9e31",
+    "analysis\\code\\main.json": "297bd1d52622e2705e109512c284902d057af6494e2ced55e8128f170da04a54",
+    "analysis\\code\\main_window.json": "57a3ff60cc55f6c875c5baecfbc0e0c9dfd5fed65ad63596b5c7bacb5ee12756",
+    "analysis\\code\\llm_ocr.client.json": "b8a660fd4e0107b2a658ca7b533b9c5a165a7045196a464056280573eb0b5d57",
+    "analysis\\code\\llm_ocr.scoring.json": "f941b5664fe58d5fe90a481c774a2ff8d2c17a7eaed9497b360580e1960b244d",
+    "analysis\\code\\llm_ocr.scoring_memory.json": "7df725865a8cfb0f807fa11420848eb845a751a69f62be91741a5ef08c21f1ac",
+    "analysis\\code\\llm_ocr.grading_records.json": "600723d8498d1abd497db90a4ef684d271d123fa384f3dc4310f0244adc8527d",
+    "analysis\\code\\llm_ocr.analysis.json": "ade46d1f5320762fa5aeeea86552dd9df20ed37a2a50fd698d9166b2328618b2",
+    "analysis\\code\\llm_ocr.providers.json": "5bc0e0076a715b59627a336a0c6ea5d20c349f2c74ece26082b3fc8c1f593c23",
+    "analysis\\code\\criteria_chat_dialog.json": "d558c6ade64225d9815906d725b7b2c4eb9a155ce8770b6e8abe687a99c707b0",
+    "analysis\\code\\enhanced_recog_dialog.json": "1913ba6cf67edc8508e35042e56357054a5b0fcf20a5f821537974bb577e4d91",
+    "analysis\\code\\global_hotkeys.json": "019803d1d38641c745780512c7013390612132248e395577c55dff044a9d860e",
+    "analysis\\code\\input_automation.json": "bd5d6996c8bdcc937eb7762920aa6871882f11a97960b14a1bfb34b5d744976a",
+    "analysis\\code\\title_bar.json": "b3bc12918e88558421865988b5fdefbb0476e5d399923116014ed271560801b8",
+    "analysis\\code\\rich_textbox.json": "6794e5a02b076c2b87eba80a353d7f2b77f568dce7ddb09a9f8128b0e0b36ddc",
+    "analysis\\code\\latex_renderer.json": "ff725fc341361f8c73236bac870ea15724fccfc9269ee78032390c4d172a63d9",
+    "analysis\\code\\single_instance.json": "ac1b3fc7400aacb654a55dc2eddf46724ae75b6a77f400b0dd4ed72d3bb67bd8",
+    "analysis\\code\\updater.json": "b786efe2d79dc59ab2304ea7a8849c2e480d66789597b92f7af0fa510f8d30e1",
+    "analysis\\code\\activation_dialog.json": "efa9840f0d049aef78f8c7d4562167c8c1e72077f34b33c3d6e0bad9ade96f18",
+    "replica/app.py": "2e7ead9fcedc51e2c6ebbe203c336f82607b141bcedf63743ff01ad538a4ead3",
+    "replica/core.py": "30c2ac51713626dddbfdb13159b680e56554457d47a55825fd301547e7d2c6bd",
+    "replica/workflow.py": "f8f55fead746c5615d59768ecc735cf5e3254529fdc6e7e8437d224cb9d89b94",
+    "replica/platform.py": "2484088729df1a552259bd6b5e76e1a9a7a8f1bc4609eccb8e148b8f423cee89",
+    "replica/__init__.py": "de4c983eb4840b968a138343e34fd963bd9665cef8b387adbe3bb44692834c08",
+    "requirements.txt": "1972c4d9db7af04b14c94062cab8600658eb9ed291e5795ea37bdf609a969a7c",
+    "README.md": "97bfbda604a264226a3dd9db4e6dedb5353876495ad6108621b901dd196330c5",
+    ".venv/pyvenv.cfg": "09122f11f7b2db7ad546b505f24aef96efa31d3f45ca88dfe0e1ac799636df83",
+    "analysis/manifest.json": "31191b3a51424baf5578bee06eee905c31116a790dca656ecc2df70bef4fbdc8",
+    "analysis/软件流程拆解.md": "a5629bcc87b596508739c1d97165be07c6dc4d4898ff710e7c283e3bd0ba2031",
+    "tools/inspect_code.py": "e6ba5f7ac1e78e523c69599f5ef2113ebef828d96ff35029cb0dec0ed7da2853",
+    "analysis/PYZ.pyz_config.pyc.evidence.json": "f635652ecb2b6d52bd270b11cb48940ed6fd309fba235a2c29c46f978cc5d62c",
+    "analysis/PYZ.pyz_llm_ocr_scoring.pyc.evidence.json": "2e5ff8c510b8ed1c7cbbde3a05db2d416a4088f214500223b59e662c610db133",
+    "analysis/PYZ.pyz_main_window.pyc.evidence.json": "a8b9632909649f56d5d31b34761dcd67e703055c0693fb9f696f7c092ba58803"
+  },
+  "differences": [
+    {
+      "id": "SA-01",
+      "dimension": "运行环境：Python 3.14 与 3.15",
+      "original_evidence": [
+        {
+          "path": "analysis/manifest.json",
+          "line_start": 2,
+          "line_end": 6,
+          "evidence_type": "原版既有 manifest/REA 静态记录；非本次运行观察",
+          "fact": "目标路径及 SHA-256 已留存，python=314，library=python314.dll。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/manifest.json"
+        },
+        {
+          "path": "analysis/PYZ.pyz_config.pyc.evidence.json",
+          "line_start": 38,
+          "line_end": 39,
+          "evidence_type": "原版既有 manifest/REA 静态记录；非本次运行观察",
+          "fact": "REA 字节码头 magic=3627，版本表映射为 3.14；不是启动解释器观察。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/PYZ.pyz_config.pyc.evidence.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": ".venv/pyvenv.cfg",
+          "line_start": 1,
+          "line_end": 5,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "本地复刻虚拟环境 version=3.15.0，解释器路径为 Python315。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/.venv/pyvenv.cfg"
+        },
+        {
+          "path": "README.md",
+          "line_start": 7,
+          "line_end": 10,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "源码启动说明使用该 .venv 的 python.exe。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/README.md"
+        }
+      ],
+      "status": "fail",
+      "reason": "已记录的原版打包 ABI 与复刻开发启动环境不一致。此项不把 .venv 版本当成 dist 中实际运行时版本。",
+      "required_next_evidence": [
+        "父任务提取复刻 dist 的 PyInstaller 清单和 python DLL，确认交付二进制运行时。"
+      ]
+    },
+    {
+      "id": "SA-02",
+      "dimension": "UI 技术栈：CustomTkinter 与 Tk/ttk",
+      "original_evidence": [
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 3,
+          "line_end": 117,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "names 含 customtkinter/ctk/CTk；MainWindow 的基类依赖为 CTk。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        },
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 7346,
+          "line_end": 7429,
+          "code_object": "MainWindow._create_widgets",
+          "original_source_first_line": 4203,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "names 含 CTkFrame、CTkTabview、CTkLabel。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 14,
+          "line_end": 16,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "导入 tkinter、ttk、ScrolledText。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "replica/app.py",
+          "line_start": 159,
+          "line_end": 181,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "ttk.Style，theme_use('clam')；由 ttk 组件实现。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "requirements.txt",
+          "line_start": 1,
+          "line_end": 2,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "只声明 Pillow 和 requests。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/requirements.txt"
+        }
+      ],
+      "status": "fail",
+      "reason": "组件库和主题系统不同，已足以否定技术架构严格相同；不据此推断按钮是否可用。",
+      "required_next_evidence": [
+        "原版/复刻控件树和同 DPI 截图用于量化控件呈现差异。"
+      ]
+    },
+    {
+      "id": "SA-03",
+      "dimension": "模型客户端：OpenAI SDK 与 requests",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.client.json",
+          "line_start": 713,
+          "line_end": 742,
+          "code_object": "_get_client",
+          "original_source_first_line": 354,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "names 含 openai.OpenAI、_clients、_clients_lock，文档称按服务商缓存兼容客户端单例。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.client.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/core.py",
+          "line_start": 27,
+          "line_end": 28,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "使用 requests。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 514,
+          "line_end": 530,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "每次 _chat 内创建 requests.Session 并 post；无 SDK 客户端层。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "requirements.txt",
+          "line_start": 1,
+          "line_end": 2,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "无 OpenAI SDK 依赖声明。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/requirements.txt"
+        }
+      ],
+      "status": "fail",
+      "reason": "已有实际源码路径证明客户端抽象、会话生命周期和依赖不同；原版的真实网络行为仍待采样。",
+      "required_next_evidence": [
+        "同一服务商请求的 URL、参数、超时及客户端重用记录。"
+      ]
+    },
+    {
+      "id": "SA-04",
+      "dimension": "应用模块分层形状",
+      "original_evidence": [
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 3,
+          "line_end": 117,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "依赖 config、activation、updater、title_bar、input_automation 等独立层。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        },
+        {
+          "path": "analysis/code/llm_ocr.scoring.json",
+          "line_start": 3,
+          "line_end": 362,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "独立 scoring 层。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.scoring.json"
+        },
+        {
+          "path": "analysis/code/llm_ocr.scoring_memory.json",
+          "line_start": 3,
+          "line_end": 215,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "独立记忆存储与注入层。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.scoring_memory.json"
+        },
+        {
+          "path": "analysis/code/llm_ocr.analysis.json",
+          "line_start": 3,
+          "line_end": 97,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "独立分析报告层。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.analysis.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 19,
+          "line_end": 21,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "App 依赖 core 的 AppStore、GradingService。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 245,
+          "line_end": 250,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "配置、记录等集中在 AppStore。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 488,
+          "line_end": 492,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "GradingService 与存储同处 core.py。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/workflow.py",
+          "line_start": 7,
+          "line_end": 7,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "workflow 直接依赖 platform 适配器。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/workflow.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "可核对的依赖边和职责分配不同。此结论基于模块/调用层关系，不以函数数量判定功能缺失。",
+      "required_next_evidence": [
+        "父任务对原版真实导入和主要调用链作动态归属核对。"
+      ]
+    },
+    {
+      "id": "SA-05",
+      "dimension": "流式接收与增量预览",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.scoring.json",
+          "line_start": 996,
+          "line_end": 1086,
+          "code_object": "_create_streaming_response",
+          "original_source_first_line": 833,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档和 names 明确 stream、stream_options/include_usage、delta.content/reasoning_content、200ms 预览回调。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.scoring.json"
+        },
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 21916,
+          "line_end": 21940,
+          "code_object": "MainWindow._on_scoring_preview",
+          "original_source_first_line": 14179,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "存在评分预览入口。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/core.py",
+          "line_start": 514,
+          "line_end": 518,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "payload 显式 stream=False。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 552,
+          "line_end": 580,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "读取完整 response.text 后才取 message.content。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/app.py",
+          "line_start": 674,
+          "line_end": 686,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "收到完整 grade 事件才显示记录。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "原版留存的流式实现合同与复刻整块响应路径不相同；未声称原版每次调用都会启用流式。",
+      "required_next_evidence": [
+        "原版实际评分请求是否 stream=true，以及首块/中间块/结束块对应界面录像。"
+      ]
+    },
+    {
+      "id": "SA-06",
+      "dimension": "费用计算、缓存命中及峰谷账本",
+      "original_evidence": [
+        {
+          "path": "analysis/code/config.json",
+          "line_start": 894,
+          "line_end": 923,
+          "code_object": "calc_model_cost",
+          "original_source_first_line": 509,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档列出输入、命中缓存、输出三段计费和 peak/offpeak；names 含 get_effective_prices。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/config.json"
+        },
+        {
+          "path": "analysis/code/config.json",
+          "line_start": 3,
+          "line_end": 327,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "常量含 MODEL_PRICING、USER_PRICING_KEY、ai_model_pricing 和定价字段。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/config.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 367,
+          "line_end": 370,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "指标初始文案为“暂无评分 · 不估算费用”。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 562,
+          "line_end": 576,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "提取 token 和 cached_tokens，没有对应价格表和费用计算。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 659,
+          "line_end": 664,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "结果带 usage/elapsed_ms/model，没有费用字段。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "复刻保留用量，但没有对应三段费率、峰谷分桶及费用计算路径。静态合同差异已成立，原版账单显示准确性未观察。",
+      "required_next_evidence": [
+        "原版两趟模型/缓存/峰谷费率设置和一份实际费用对账样例。"
+      ]
+    },
+    {
+      "id": "SA-07",
+      "dimension": "判分 system prompt 构建",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.scoring.json",
+          "line_start": 5734,
+          "line_end": 5815,
+          "code_object": "build_scoring_system_prompt",
+          "original_source_first_line": 4018,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "names 包含客观题/作文/自由口径的不同纪律块、模式解析、记忆块、多框指令；文档规定拼接顺序。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.scoring.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/core.py",
+          "line_start": 430,
+          "line_end": 434,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "独立 _DATA_RULE。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 635,
+          "line_end": 647,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "固定 JSON score/student_answer/analysis 指令与 _MODES 拼接。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "可见模板常量、构建参数及输出约定不同，不能把相似提示用途视为逐字或架构相同。",
+      "required_next_evidence": [
+        "父任务捕获相同题目配置下原版最终 messages，与复刻逐字段和逐字节比对。"
+      ]
+    },
+    {
+      "id": "SA-08",
+      "dimension": "自动给分模式解析",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.scoring.json",
+          "line_start": 5480,
+          "line_end": 5507,
+          "code_object": "resolve_scoring_mode",
+          "original_source_first_line": 3713,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档按显式模式、过程题、判分表形态与学科解析；作文返回自动口径。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.scoring.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/core.py",
+          "line_start": 93,
+          "line_end": 99,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "auto 只是让模型自行选择的自然语言指令。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 635,
+          "line_end": 638,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "直接索引 _MODES，不执行本地题型/判分表形态解析。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "模式标签相似，但本地解析层与交给模型选择的设计不同；具体得分差异需同题验证。",
+      "required_next_evidence": [
+        "覆盖逐空、长要点、理科过程题、作文的模式解析及最终请求样本。"
+      ]
+    },
+    {
+      "id": "SA-09",
+      "dimension": "题目图片与参考答案图片材料通道",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.scoring.json",
+          "line_start": 5861,
+          "line_end": 6147,
+          "code_object": "score_answer",
+          "original_source_first_line": 4173,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "参数及文档含 question_image_paths、answer_image_paths，作为题目和参考材料输入。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.scoring.json"
+        },
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 19153,
+          "line_end": 19238,
+          "code_object": "MainWindow._open_criteria_chat",
+          "original_source_first_line": 11890,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "ctx 有 q_imgs/a_imgs，区分两类材料。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 293,
+          "line_end": 307,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "评分标准页三项均为文本框。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 591,
+          "line_end": 593,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "_materials 仅含 grade/subject/question_type/question/reference_answer/rubric。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 605,
+          "line_end": 615,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "grade 仅接收学生 image_path 和 student_text。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "复刻学生答案图片入口不能替代原版题目/参考答案图片两个独立材料通道。",
+      "required_next_evidence": [
+        "原版两类图片上传、持久化、请求附件以及纯图片题目样例。"
+      ]
+    },
+    {
+      "id": "SA-10",
+      "dimension": "保存范例到后续判分记忆注入",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.scoring_memory.json",
+          "line_start": 3931,
+          "line_end": 3955,
+          "code_object": "build_injection",
+          "original_source_first_line": 1531,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档产出教师口径和范例文本，以及实际使用条目 ID。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.scoring_memory.json"
+        },
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 18921,
+          "line_end": 18959,
+          "code_object": "MainWindow._build_memory_block",
+          "original_source_first_line": 11712,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "names 指向 build_injection，再传入判分上下文。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/core.py",
+          "line_start": 343,
+          "line_end": 351,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "save_example 只在 records.json 记录上设置 is_example 和时间。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 635,
+          "line_end": 647,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "下一次判分构造请求不读取范例。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "README.md",
+          "line_start": 30,
+          "line_end": 30,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "既有报告明确范例标记不会自动改变后续评分规则。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/README.md"
+        }
+      ],
+      "status": "fail",
+      "reason": "范例按钮可写标记不等于判分记忆；复刻现有请求路径没有使用范例。原版真实注入是否触发仍需观察。",
+      "required_next_evidence": [
+        "同题保存范例前后最终 messages 差异，以及条目使用/续期记录。"
+      ]
+    },
+    {
+      "id": "SA-11",
+      "dimension": "教师补充规则、分桶与清理层",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.scoring_memory.json",
+          "line_start": 2670,
+          "line_end": 2724,
+          "code_object": "add_rule",
+          "original_source_first_line": 1006,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "存在规则增补、冲突判别相关独立层。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.scoring_memory.json"
+        },
+        {
+          "path": "analysis/code/llm_ocr.scoring_memory.json",
+          "line_start": 3,
+          "line_end": 215,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "模块文档描述规则与范例不同桶键、题面相似度、90 天滑动清理。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.scoring_memory.json"
+        },
+        {
+          "path": "analysis/code/llm_ocr.scoring_memory.json",
+          "line_start": 4323,
+          "line_end": 4359,
+          "code_object": "cleanup_old_memory",
+          "original_source_first_line": 1741,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "清理记忆入口。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.scoring_memory.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/core.py",
+          "line_start": 31,
+          "line_end": 47,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "DEFAULTS 无独立教师规则/分桶配置。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 343,
+          "line_end": 351,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "唯一范例写入为记录标记。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 591,
+          "line_end": 603,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "材料与生成细则路径无规则桶读取。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "独立规则和记忆生命周期层的静态合同未在复刻找到对应；不是按原版函数较多作出的判断。",
+      "required_next_evidence": [
+        "原版规则增删改、冲突提示、同题/异题过滤和到期清理文件样例。"
+      ]
+    },
+    {
+      "id": "SA-12",
+      "dimension": "评分要求多轮聊天修订",
+      "original_evidence": [
+        {
+          "path": "analysis/code/criteria_chat_dialog.json",
+          "line_start": 3,
+          "line_end": 71,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档规定完整稿多轮修订、草稿预览、应用这一版才写回③。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/criteria_chat_dialog.json"
+        },
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 19153,
+          "line_end": 19238,
+          "code_object": "MainWindow._open_criteria_chat",
+          "original_source_first_line": 11890,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "入口带当前要求、材料、模型及 on_apply。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 293,
+          "line_end": 307,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "只有 AI 生成评分要求与保存按钮。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 595,
+          "line_end": 603,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "generate_criteria 单次调用，不接收聊天历史或当前稿修订版本。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/app.py",
+          "line_start": 671,
+          "line_end": 673,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "生成结果直接替换 rubric。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "单次生成不能覆盖聊天历史、版本草稿、明确应用的交互合同；此项是实现范围差异，非原版运行验收结论。",
+      "required_next_evidence": [
+        "父任务录制原版提问、修改、预览、拒绝应用和应用版本的全过程。"
+      ]
+    },
+    {
+      "id": "SA-13",
+      "dimension": "多打分框输出和逐框填分",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.scoring.json",
+          "line_start": 2671,
+          "line_end": 2725,
+          "code_object": "_rebuild_multi_score_shape",
+          "original_source_first_line": 1991,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档明确按打分框数重建 | 分组，并校验位置和逐框上限。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.scoring.json"
+        },
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 22881,
+          "line_end": 22981,
+          "code_object": "MainWindow._auto_fill_multi_scores_and_submit",
+          "original_source_first_line": 14864,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "有多框填分分支。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/platform.py",
+          "line_start": 34,
+          "line_end": 40,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "PlatformConfig 只有一个 score_point。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/platform.py"
+        },
+        {
+          "path": "replica/platform.py",
+          "line_start": 139,
+          "line_end": 150,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "float(score) 转单个数并填入单个坐标。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/platform.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 653,
+          "line_end": 659,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "validate_score 接受单个数值。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "单点、单数字的数据类型已排除原版留存的多框合同；未以多框函数名数量推断缺失。",
+      "required_next_evidence": [
+        "2 框/7 框、题号数与框数不同、空框归零及异常形状的原版请求和填分轨迹。"
+      ]
+    },
+    {
+      "id": "SA-14",
+      "dimension": "按分值按钮点击的填分方式",
+      "original_evidence": [
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 23018,
+          "line_end": 23080,
+          "code_object": "MainWindow._click_score_button_and_submit",
+          "original_source_first_line": 15002,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "names/函数入口对应按目标分值选择已标记按钮的路径。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        },
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 6779,
+          "line_end": 6932,
+          "code_object": "MainWindow.__init__",
+          "original_source_first_line": 3597,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "包含 _score_btn_keys、_score_btn_saved_positions 和评分模式状态。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/platform.py",
+          "line_start": 34,
+          "line_end": 40,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "配置无分值到按钮坐标映射。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/platform.py"
+        },
+        {
+          "path": "replica/platform.py",
+          "line_start": 145,
+          "line_end": 156,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "始终点击输入位置、清空、输入文本，再 click/enter 提交。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/platform.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "可见自动化数据模型和分支只实现输入框写分，不包含原版分值按钮映射架构；原版按钮模式成功率未知。",
+      "required_next_evidence": [
+        "原版按钮布局设置、保存映射及非整数分值按钮点击轨迹。"
+      ]
+    },
+    {
+      "id": "SA-15",
+      "dimension": "增强识别两趟独立模型与原图开关",
+      "original_evidence": [
+        {
+          "path": "analysis/code/enhanced_recog_dialog.json",
+          "line_start": 3,
+          "line_end": 44,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档含识别模型、判分模型、判分是否仍附原图三项设置。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/enhanced_recog_dialog.json"
+        },
+        {
+          "path": "analysis/code/llm_ocr.scoring.json",
+          "line_start": 5861,
+          "line_end": 6147,
+          "code_object": "score_answer",
+          "original_source_first_line": 4173,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "有 recog_model、scoring_model、enhanced_recog_with_image 参数。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.scoring.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/core.py",
+          "line_start": 517,
+          "line_end": 518,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "两趟 _chat 都用同一 self.config.model。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 621,
+          "line_end": 645,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "增强转录有结果后，判分不再附图；没有对应原图开关。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/app.py",
+          "line_start": 287,
+          "line_end": 290,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "只提供增强识别布尔勾选。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "复刻实现了两趟，但独立模型配置及保留原图策略与原版静态合同不同。",
+      "required_next_evidence": [
+        "原版设置三项排列组合后的两趟 payload、模型名及图像附件。"
+      ]
+    },
+    {
+      "id": "SA-16",
+      "dimension": "逐空盲识别与增强识别互斥",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.scoring.json",
+          "line_start": 4819,
+          "line_end": 4843,
+          "code_object": "_blind_pass_tier",
+          "original_source_first_line": 3101,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "存在按题型/材料形态决定盲识别层的解析入口。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.scoring.json"
+        },
+        {
+          "path": "analysis/code/enhanced_recog_dialog.json",
+          "line_start": 3,
+          "line_end": 44,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档说明严格口径下逐空识别与增强识别互斥，自由口径另行处理。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/enhanced_recog_dialog.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/core.py",
+          "line_start": 621,
+          "line_end": 634,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "只按 image && enhanced_recog 决定是否转录，无逐空题型裁决。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "复刻源码可见的识别分支条件不同；原版每类题实际触发结果仍未观察。",
+      "required_next_evidence": [
+        "填空、默写、简答和自由口径的实际模型调用趟数与分支记录。"
+      ]
+    },
+    {
+      "id": "SA-17",
+      "dimension": "作文档区、要求字数与程序篇幅护栏",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.scoring.json",
+          "line_start": 4223,
+          "line_end": 4293,
+          "code_object": "_apply_length_guard",
+          "original_source_first_line": 2748,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档按作文档次表下压档区上限，要求转录完整且同步修改得分和评析末行。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.scoring.json"
+        },
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 467,
+          "line_end": 556,
+          "code_object": "build_criteria_system_prompt",
+          "original_source_first_line": 188,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档/常量包含作文与等级赋分的独立八模块口径。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 279,
+          "line_end": 290,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "可选作文，但参数没有要求字数、档次表或作文专用配置。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 635,
+          "line_end": 664,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "只使用一般提示和范围/步长验证，没有程序字数封顶逻辑。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "可选择“作文”不等于实现作文专用参数和后处理合同；不能据此直接判断所有作文评分错误。",
+      "required_next_evidence": [
+        "足字数/不足字数/截断转录三类原版出分、档界与护栏日志。"
+      ]
+    },
+    {
+      "id": "SA-18",
+      "dimension": "服务商深度思考参数",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.client.json",
+          "line_start": 1406,
+          "line_end": 1436,
+          "code_object": "get_thinking_extra_body",
+          "original_source_first_line": 640,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档区分 Qwen enable_thinking、Doubao/DeepSeek thinking.type。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.client.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/core.py",
+          "line_start": 31,
+          "line_end": 47,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "无 deep_thinking 配置。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 514,
+          "line_end": 523,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "payload 只有通用 model/messages/stream/temperature 及可选 response_format。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "缺少原版留存的服务商差异化思考参数层。实际服务端默认思考行为不能由静态推定。",
+      "required_next_evidence": [
+        "原版各服务商开/关思考时的请求差异与 reasoning_content 返回。"
+      ]
+    },
+    {
+      "id": "SA-19",
+      "dimension": "记录字段、ID 与得分类型",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.grading_records.json",
+          "line_start": 78,
+          "line_end": 99,
+          "code_object": "save_record",
+          "original_source_first_line": 43,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "docstring 给出自动递增 id、scoring_model、字符串 score/max_score/score_step、tokens.prompt/completion/total。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.grading_records.json"
+        },
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 21644,
+          "line_end": 21718,
+          "code_object": "MainWindow._save_grading_record",
+          "original_source_first_line": 14043,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "常量还含 paper_no、image_hash、materials、guard_notes、submit_attempts。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/core.py",
+          "line_start": 220,
+          "line_end": 240,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "记录验证将 score 转浮点；id 必须非空字符串。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 310,
+          "line_end": 322,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "默认 id=uuid.uuid4().hex，timestamp 为 ISO 时间。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 659,
+          "line_end": 664,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "结果字段为 model/usage/scoring_mode/source 等。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "可见序列化合同与字段类型不同，不能直接认为两版记录可互读；原版实际落盘样本仍需补充。",
+      "required_next_evidence": [
+        "原版和复刻各一条首次评分/纠分/多框记录，逐字段及类型比较。"
+      ]
+    },
+    {
+      "id": "SA-20",
+      "dimension": "用户目录与文件布局",
+      "original_evidence": [
+        {
+          "path": "analysis/code/config.json",
+          "line_start": 439,
+          "line_end": 469,
+          "code_object": "get_user_data_dir",
+          "original_source_first_line": 70,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "docstring 声明冻结后 APPDATA/SnapRead、开发时项目根目录。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/config.json"
+        },
+        {
+          "path": "analysis/code/config.json",
+          "line_start": 972,
+          "line_end": 1004,
+          "code_object": "ConfigManager.save_settings",
+          "original_source_first_line": 624,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "settings.json 常量。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/config.json"
+        },
+        {
+          "path": "analysis/code/llm_ocr.grading_records.json",
+          "line_start": 3,
+          "line_end": 61,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "grading_records.json 常量。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.grading_records.json"
+        },
+        {
+          "path": "analysis/code/llm_ocr.analysis.json",
+          "line_start": 3,
+          "line_end": 97,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "analysis_reports.json 常量。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.analysis.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/core.py",
+          "line_start": 248,
+          "line_end": 253,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "默认 LOCALAPPDATA/AIGradingReplica，config.json 和 records.json。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/app.py",
+          "line_start": 133,
+          "line_end": 134,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "captures 放在 LOCALAPPDATA/AIGradingReplica/captures。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "路径计算和文件名的静态合同明确不同；本次没有读取任一用户真实配置内容。",
+      "required_next_evidence": [
+        "父任务记录原版冻结进程真实展开目录、创建文件和升级后重启路径。"
+      ]
+    },
+    {
+      "id": "SA-21",
+      "dimension": "密钥加密方案与兼容性",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.client.json",
+          "line_start": 640,
+          "line_end": 656,
+          "code_object": "_get_api_key",
+          "original_source_first_line": 338,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "读取 ai_api_key_<provider> 设置键。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.client.json"
+        },
+        {
+          "path": "analysis/code/llm_ocr.client.json",
+          "line_start": 674,
+          "line_end": 695,
+          "code_object": "_set_api_key",
+          "original_source_first_line": 344,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "写同名服务商键并使客户端缓存失效。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.client.json"
+        },
+        {
+          "path": "analysis/code/config.json",
+          "line_start": 972,
+          "line_end": 1004,
+          "code_object": "ConfigManager.save_settings",
+          "original_source_first_line": 624,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "names 含 json.dump，但不足证明传入字典中密钥是明文或密文。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/config.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/core.py",
+          "line_start": 120,
+          "line_end": 151,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "显式调用 Windows DPAPI CryptProtectData/CryptUnprotectData。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 270,
+          "line_end": 294,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "密钥保存在 api_key_dpapi，内容经 base64；拒绝非空明文 api_key。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        }
+      ],
+      "status": "unknown",
+      "reason": "复刻算法与格式明确，原版静态 names/字符串不足证明是否存在前后置加密。禁止据 json.dump 推断原版明文，也不能宣称两版加密相同。",
+      "required_next_evidence": [
+        "父任务使用专用测试密钥，观察原版保存/读取链及配置形态；报告只保留算法和脱敏结构。"
+      ]
+    },
+    {
+      "id": "SA-22",
+      "dimension": "快捷键默认值、编辑和注册",
+      "original_evidence": [
+        {
+          "path": "analysis/code/config.json",
+          "line_start": 3,
+          "line_end": 327,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "DEFAULT_SHORTCUTS 常量出现 Alt 与 Q/W/E/S，动作 trial/batch/records/pause。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/config.json"
+        },
+        {
+          "path": "analysis/code/config.json",
+          "line_start": 1149,
+          "line_end": 1167,
+          "code_object": "ConfigManager.load_shortcuts",
+          "original_source_first_line": 671,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "读 shortcuts，并按默认值补齐。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/config.json"
+        },
+        {
+          "path": "analysis/code/global_hotkeys.json",
+          "line_start": 3,
+          "line_end": 48,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档为 RegisterHotKey/UnregisterHotKey、后台 PeekMessageW、主线程 after 回调。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/global_hotkeys.json"
+        },
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 8302,
+          "line_end": 8331,
+          "code_object": "MainWindow._bind_shortcuts",
+          "original_source_first_line": 4883,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "本地与全局快捷键绑定入口。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 150,
+          "line_end": 151,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "根窗口仅显式绑定 Escape 停止。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "replica/platform.py",
+          "line_start": 16,
+          "line_end": 31,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "连续模式用 GetAsyncKeyState 轮询固定 F8。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/platform.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "可配置动作注册体系与固定按键轮询不同；原版快捷键是否冲突、是否触发成功尚未观察。",
+      "required_next_evidence": [
+        "原版默认与自定义快捷键在前台/后台的注册结果、冲突提示、动作录像。"
+      ]
+    },
+    {
+      "id": "SA-23",
+      "dimension": "主窗口几何尺寸和布局策略",
+      "original_evidence": [
+        {
+          "path": "analysis/code/config.json",
+          "line_start": 3,
+          "line_end": 327,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "MAIN_WINDOW_SIZE 相关常量中保留 780x490。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/config.json"
+        },
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 6779,
+          "line_end": 6932,
+          "code_object": "MainWindow.__init__",
+          "original_source_first_line": 3597,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "names 从 MAIN_WINDOW_SIZE 计算几何，另含许可条高度与 workarea 居中。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 143,
+          "line_end": 148,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "标题自定义，初始尺寸按 1040x760 乘 DPI 并受屏幕裁剪；最小尺寸按 920x680。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "replica/app.py",
+          "line_start": 221,
+          "line_end": 237,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "额外页头、引导行与 ttk notebook。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "基准尺寸和构建公式不同，已不满足严格静态 UI 参数相同；不把常量尺寸当作所有 DPI 下实际像素。",
+      "required_next_evidence": [
+        "两版同显示器、同 DPI、同缩放、同许可状态的窗口矩形和截图。"
+      ]
+    },
+    {
+      "id": "SA-24",
+      "dimension": "标题栏、图标与窗口层级封装",
+      "original_evidence": [
+        {
+          "path": "analysis/code/title_bar.json",
+          "line_start": 3,
+          "line_end": 85,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "模块文档声明 Windows 原生标题栏+DWM 染色，snapread.ico，统一尺寸/层级控制；不是旧版自绘标题栏。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/title_bar.json"
+        },
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 6779,
+          "line_end": 6932,
+          "code_object": "MainWindow.__init__",
+          "original_source_first_line": 3597,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "调用 adopt_native_titlebar、apply_native_title_style、style_and_place_window 等。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 143,
+          "line_end": 150,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "Tk 原生 title/geometry/configure；未走原版 DWM 封装。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "replica/app.py",
+          "line_start": 54,
+          "line_end": 57,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "截图选区另用 overrideredirect/topmost。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "主窗口标题栏包装、图标及层级管理实现不同。原版保留原生标题栏，不应误报为 CustomTitleBarMixin 自绘。",
+      "required_next_evidence": [
+        "原版 DWM 属性、图标和模态窗口 owner/z-order 实测。"
+      ]
+    },
+    {
+      "id": "SA-25",
+      "dimension": "主题预设与颜色体系",
+      "original_evidence": [
+        {
+          "path": "analysis/code/config.json",
+          "line_start": 3,
+          "line_end": 327,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "THEME_PRESETS 名称与常量含深蓝、灰、红、橙、黑、绿、青、粉、紫及对应 title_bar/tab_selected 等颜色键。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/config.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 27,
+          "line_end": 28,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "固定 BLUE=#2563eb、BG=#f3f6fc。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "replica/app.py",
+          "line_start": 159,
+          "line_end": 181,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "固定 clam 样式颜色，无预设选择持久化。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "可见颜色表和主题数据结构不同；原版主题入口是否可交互尚待运行记录。",
+      "required_next_evidence": [
+        "父任务确认原版主题选择入口、保存重启效果及相应截图。"
+      ]
+    },
+    {
+      "id": "SA-26",
+      "dimension": "分析报告生成和会话组织",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.analysis.json",
+          "line_start": 3,
+          "line_end": 97,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档含按题目/参考答案/连续性分组、分层抽样、LLM 结构化教学分析及报告存储。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.analysis.json"
+        },
+        {
+          "path": "analysis/code/llm_ocr.analysis.json",
+          "line_start": 1422,
+          "line_end": 1445,
+          "code_object": "run_analysis",
+          "original_source_first_line": 711,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "独立分析调用入口。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.analysis.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/core.py",
+          "line_start": 379,
+          "line_end": 427,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "本地统计和 report_html 生成 HTML。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/app.py",
+          "line_start": 795,
+          "line_end": 796,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "导出 CSV/HTML 报告。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "复刻报告是本地统计导出，与原版文档化的分组、样本选择和独立 LLM 教学分析层不同。",
+      "required_next_evidence": [
+        "原版同一批次的分组结果、分析请求、报告 JSON 和历史报告记录。"
+      ]
+    },
+    {
+      "id": "SA-27",
+      "dimension": "Word 公式导出",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.analysis.json",
+          "line_start": 2823,
+          "line_end": 2973,
+          "code_object": "export_to_word",
+          "original_source_first_line": 1628,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "存在 docx/公式插入的导出入口，模块文档规定公式转图片嵌入。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.analysis.json"
+        },
+        {
+          "path": "analysis/code/latex_renderer.json",
+          "line_start": 3,
+          "line_end": 30,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档为 matplotlib mathtext 转 PIL Image。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/latex_renderer.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 817,
+          "line_end": 825,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "导出只选择 CSV 或 HTML 分支。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "requirements.txt",
+          "line_start": 1,
+          "line_end": 2,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "未声明 python-docx/matplotlib。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/requirements.txt"
+        }
+      ],
+      "status": "fail",
+      "reason": "现有导出入口及依赖不能覆盖原版留存的 Word 公式导出合同。原版实际 DOCX 版式未观察。",
+      "required_next_evidence": [
+        "原版导出包含分数/根号/上下标的 DOCX，核对公式资源和可打开性。"
+      ]
+    },
+    {
+      "id": "SA-28",
+      "dimension": "结果公式富文本呈现",
+      "original_evidence": [
+        {
+          "path": "analysis/code/rich_textbox.json",
+          "line_start": 3,
+          "line_end": 44,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档规定只读框将 $...$/$$...$$ 渲染为图片，可编辑框保留标记，渲染失败降级。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/rich_textbox.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 194,
+          "line_end": 207,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "text_box 和 put 只构建 ScrolledText 并插入普通字符串。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "replica/app.py",
+          "line_start": 377,
+          "line_end": 382,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "学生答案和评分理由都使用该文本框。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "普通文本插入与公式图片渲染不是相同呈现路径；需实测原版渲染是否触发及降级情况。",
+      "required_next_evidence": [
+        "同一含 LaTeX 结果的两版截图，以及原版缺依赖降级输出。"
+      ]
+    },
+    {
+      "id": "SA-29",
+      "dimension": "记录分页、删除与保留周期",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.grading_records.json",
+          "line_start": 3,
+          "line_end": 61,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "模块文档声明分页、一键清空；有 PAGE_SIZE 和清理入口。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.grading_records.json"
+        },
+        {
+          "path": "analysis/code/llm_ocr.grading_records.json",
+          "line_start": 286,
+          "line_end": 306,
+          "code_object": "delete_records_batch",
+          "original_source_first_line": 161,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "批删代码对象存在。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.grading_records.json"
+        },
+        {
+          "path": "analysis/code/llm_ocr.grading_records.json",
+          "line_start": 338,
+          "line_end": 367,
+          "code_object": "cleanup_old_records",
+          "original_source_first_line": 176,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "旧记录清理代码对象存在。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.grading_records.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 782,
+          "line_end": 809,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "Treeview 列表，无分页/删除/清空入口。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 296,
+          "line_end": 323,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "一次读取整个记录数组，现有公开路径为列出及新增。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "窗口交互集合和存储访问模型不同；未把删除函数存在当作删除成功。",
+      "required_next_evidence": [
+        "原版超过一页记录时的分页、删除确认、清空、保留周期边界记录。"
+      ]
+    },
+    {
+      "id": "SA-30",
+      "dimension": "响应格式修复、截断与重试策略",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.scoring.json",
+          "line_start": 1153,
+          "line_end": 1174,
+          "code_object": "_repair_llm_json",
+          "original_source_first_line": 963,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档包含未转义换行、双引号、尾逗号修复。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.scoring.json"
+        },
+        {
+          "path": "analysis/code/llm_ocr.scoring.json",
+          "line_start": 5861,
+          "line_end": 6147,
+          "code_object": "score_answer",
+          "original_source_first_line": 4173,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "names 包含截断补救、正则提取、重试 range、max_tokens_used 和格式回退相关调用。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.scoring.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/core.py",
+          "line_start": 442,
+          "line_end": 455,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "仅剥离完整代码围栏，再严格解析 JSON；无效则直接错误。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 556,
+          "line_end": 558,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "length/content_filter 直接拒绝。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 646,
+          "line_end": 655,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "单次结果校验失败直接抛错。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "可核对的异常恢复入口与严格拒绝路径不同；原版具体重试次数/触发顺序仍不能仅凭 names 确定。",
+      "required_next_evidence": [
+        "父任务控制返回尾逗号、截断、非 JSON 和重复片段，记录原版请求次数及最终状态。"
+      ]
+    },
+    {
+      "id": "SA-31",
+      "dimension": "生成细则/报告的任务专用模型选择",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.client.json",
+          "line_start": 1077,
+          "line_end": 1098,
+          "code_object": "get_task_model",
+          "original_source_first_line": 517,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档描述内置服务商按 report_model 选任务模型，自定义服务商跟随所选模型。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.client.json"
+        },
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 19153,
+          "line_end": 19238,
+          "code_object": "MainWindow._open_criteria_chat",
+          "original_source_first_line": 11890,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "调用 get_task_model。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/core.py",
+          "line_start": 595,
+          "line_end": 602,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "生成细则调用统一 _chat。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 517,
+          "line_end": 518,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "_chat 始终使用 self.config.model。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "没有任务模型/评分模型分离选择层。是否产生实际模型差异要结合原版配置。",
+      "required_next_evidence": [
+        "同一原版配置下评分、一键生成、聊天改稿、报告四类请求 model 字段。"
+      ]
+    },
+    {
+      "id": "SA-32",
+      "dimension": "停止在途模型请求",
+      "original_evidence": [
+        {
+          "path": "analysis/code/llm_ocr.scoring.json",
+          "line_start": 996,
+          "line_end": 1086,
+          "code_object": "_create_streaming_response",
+          "original_source_first_line": 833,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档规定 stop_event 中止流；names 包含 is_set、close、_StreamAborted。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.scoring.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/core.py",
+          "line_start": 525,
+          "line_end": 530,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "阻塞 post，timeout=(10,90)。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 537,
+          "line_end": 538,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "请求返回后才重新检查停止标志。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/app.py",
+          "line_start": 950,
+          "line_end": 965,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "退出时说明等待当前请求返回。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "在途取消机制不同；复刻能阻止后续处理不代表能即时结束网络接收。原版实际取消延迟未知。",
+      "required_next_evidence": [
+        "慢速流/首块静默/网络阻塞时两版停止操作到连接关闭的时间。"
+      ]
+    },
+    {
+      "id": "SA-33",
+      "dimension": "密钥/服务商配置模型",
+      "original_evidence": [
+        {
+          "path": "analysis/code/config.json",
+          "line_start": 3,
+          "line_end": 327,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "AI_PROVIDERS 内置 qwen、doubao、deepseek，含 models/default_model/report_model 等字段。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/config.json"
+        },
+        {
+          "path": "analysis/code/llm_ocr.providers.json",
+          "line_start": 3,
+          "line_end": 73,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档有 ai_custom_providers、稳定 custom_N id、服务商独立密钥/模型、追加模型列表。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/llm_ocr.providers.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/core.py",
+          "line_start": 31,
+          "line_end": 47,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "只有一个 provider/base_url/model/api_key 的扁平配置。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        },
+        {
+          "path": "replica/app.py",
+          "line_start": 258,
+          "line_end": 261,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "provider 下拉仅 OpenAI 和自定义兼容服务；模型为单个字段。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 285,
+          "line_end": 294,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "保存同一份扁平配置。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        }
+      ],
+      "status": "fail",
+      "reason": "单连接配置与多服务商稳定身份/独立模型清单的数据模型不同。",
+      "required_next_evidence": [
+        "原版新增/改名/切换服务商后的脱敏配置差异及模型列表。"
+      ]
+    },
+    {
+      "id": "SA-34",
+      "dimension": "激活与许可的真实行为",
+      "original_evidence": [
+        {
+          "path": "analysis/code/activation_dialog.json",
+          "line_start": 3,
+          "line_end": 61,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "激活窗口、机器码和激活码文档/依赖存在。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/activation_dialog.json"
+        },
+        {
+          "path": "analysis/manifest.json",
+          "line_start": 7841,
+          "line_end": 7841,
+          "evidence_type": "原版既有 manifest/REA 静态记录；非本次运行观察",
+          "fact": "原版清单包含 activation.cp314-win_amd64.pyd。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/manifest.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 984,
+          "line_end": 999,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "启动直接建 Tk 和 App。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "replica/core.py",
+          "line_start": 31,
+          "line_end": 47,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "配置无许可字段。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/core.py"
+        }
+      ],
+      "status": "unknown",
+      "reason": "复刻未见对应激活入口，但仅凭静态模块/文案无法确认原版当前许可状态、强制程度与可用范围；不推断算法或绕过能力。",
+      "required_next_evidence": [
+        "父任务保留原版许可状态、入口/拦截动作及合法激活流程记录。"
+      ]
+    },
+    {
+      "id": "SA-35",
+      "dimension": "版本检查与更新",
+      "original_evidence": [
+        {
+          "path": "analysis/code/updater.json",
+          "line_start": 3,
+          "line_end": 59,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "文档及常量包含 Gitee version/changelog 检查与下载链接。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/updater.json"
+        },
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 3,
+          "line_end": 117,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "导入 check_for_update/check_for_update_manual。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 984,
+          "line_end": 999,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "启动路径无版本检查调用。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "requirements.txt",
+          "line_start": 1,
+          "line_end": 2,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "仅通用依赖，未声明更新模块。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/requirements.txt"
+        }
+      ],
+      "status": "unknown",
+      "reason": "存在更新组件不等于已成功访问服务端、弹窗或下载。本次只记录复刻搜索范围未见对应入口，原版端到端行为未核验。",
+      "required_next_evidence": [
+        "原版自动/手动检查实际请求、版本比较与更新提示；不凭字符串访问外链。"
+      ]
+    },
+    {
+      "id": "SA-36",
+      "dimension": "单实例与二次启动",
+      "original_evidence": [
+        {
+          "path": "analysis/code/single_instance.json",
+          "line_start": 3,
+          "line_end": 29,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "原版留存 single_instance 模块。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/single_instance.json"
+        },
+        {
+          "path": "analysis/code/main.json",
+          "line_start": 3,
+          "line_end": 62,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "启动代码对象可用于后续追踪。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 984,
+          "line_end": 999,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "现有入口直接创建 Tk，无实例互斥检查。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "launch.pyw",
+          "line_start": 6,
+          "line_end": 10,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "启动器直接调用 replica.app.main。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/launch.pyw"
+        }
+      ],
+      "status": "unknown",
+      "reason": "模块名不能证明单实例成功或解释二次启动行为；复刻源码未见对应互斥层，仍需原版实际启动证据。",
+      "required_next_evidence": [
+        "父任务记录同用户二次启动时的进程数、互斥对象/IPC 及前台唤醒效果。"
+      ]
+    },
+    {
+      "id": "SA-37",
+      "dimension": "页面推进、稳定性与收分确认",
+      "original_evidence": [
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 20897,
+          "line_end": 20936,
+          "code_object": "MainWindow._wait_for_page_stable",
+          "original_source_first_line": 13545,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "存在页面稳定等待入口。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        },
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 20953,
+          "line_end": 20988,
+          "code_object": "MainWindow._confirm_page_advanced",
+          "original_source_first_line": 13667,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "存在推进确认入口。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/platform.py",
+          "line_start": 60,
+          "line_end": 84,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "128x128 灰度 SHA-256；要求不同于旧图且连续三个采样稳定。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/platform.py"
+        },
+        {
+          "path": "replica/workflow.py",
+          "line_start": 39,
+          "line_end": 47,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "先保存、再核对旧画面、提交、等待变化；文案承认页面变化不等于收分。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/workflow.py"
+        }
+      ],
+      "status": "unknown",
+      "reason": "复刻稳定性算法可读，但原版 names 尚不能确定阈值、重试和平台收分语义；不能宣称等价，也不能仅因函数名不同判缺失。",
+      "required_next_evidence": [
+        "原版同一页面动画/空白/加载/提交失败场景的采样、阈值和状态转移。"
+      ]
+    },
+    {
+      "id": "SA-38",
+      "dimension": "DPI、物理坐标与多显示器",
+      "original_evidence": [
+        {
+          "path": "analysis/code/input_automation.json",
+          "line_start": 100,
+          "line_end": 115,
+          "code_object": "canvas_center_to_physical",
+          "original_source_first_line": 58,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "存在 Canvas 到物理坐标转换入口。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/input_automation.json"
+        },
+        {
+          "path": "analysis/code/input_automation.json",
+          "line_start": 3,
+          "line_end": 46,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "模块常量/名称含虚拟屏幕边界与 DPI 缓存。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/input_automation.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 31,
+          "line_end": 43,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "设置 DPI awareness。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "replica/app.py",
+          "line_start": 83,
+          "line_end": 98,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "选区把画布坐标映射到屏幕原点。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        },
+        {
+          "path": "replica/platform.py",
+          "line_start": 54,
+          "line_end": 57,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "ImageGrab all_screens=True。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/platform.py"
+        }
+      ],
+      "status": "unknown",
+      "reason": "两版都有坐标适配线索，不能由 API 名称判定不同缩放、多屏负坐标下等价或失效。",
+      "required_next_evidence": [
+        "100%/150% 混合 DPI、负原点双屏的选区、填分点击像素误差。"
+      ]
+    },
+    {
+      "id": "SA-39",
+      "dimension": "五标签页名称及顺序（仅静态标签）",
+      "original_evidence": [
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 7346,
+          "line_end": 7429,
+          "code_object": "MainWindow._create_widgets",
+          "original_source_first_line": 4203,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "常量依次列出 AI设置、改卷参数、评分标准、阅卷平台、评分过程。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "replica/app.py",
+          "line_start": 231,
+          "line_end": 237,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "for 循环按相同顺序添加五个页签。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        }
+      ],
+      "status": "pass",
+      "reason": "仅五个静态标签名称/顺序相符；不外推为布局、交互或业务通过。",
+      "required_next_evidence": [
+        "逐标签实际入口与控件操作仍须纳入 SA-40 运行验收。"
+      ]
+    },
+    {
+      "id": "SA-40",
+      "dimension": "全部 UI 交互功能性与严格 1:1 总验收",
+      "original_evidence": [
+        {
+          "path": "analysis/code/main_window.json",
+          "line_start": 3,
+          "line_end": 117,
+          "code_object": "<module>",
+          "original_source_first_line": 1,
+          "evidence_type": "原版代码对象名称/常量/文档字符串；非源码反编译，非运行观察",
+          "fact": "现有原版材料是代码对象/常量及 REA 静态证据，不是全量交互见证。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/analysis/code/main_window.json"
+        }
+      ],
+      "replica_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 26,
+          "line_end": 30,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "既有说明承认单元/启动检查不能证明原版等价；真实平台和多项能力未验证。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/README.md"
+        },
+        {
+          "path": "replica/app.py",
+          "line_start": 1000,
+          "line_end": 1019,
+          "evidence_type": "复刻源码/本地配置静态读取；非运行观察",
+          "fact": "smoke 只切换五页并打开记录窗口；不联网、不截图。",
+          "absolute_path": "C:/Users/admin/Documents/ChatGPT/AI阅卷/replica/app.py"
+        }
+      ],
+      "status": "unknown",
+      "reason": "本次没有运行任何目标或操作 UI。按钮存在、函数存在、测试通过均不足以证明全部交互有效；且已确认的架构差异使“严格相同”总要求不能通过。",
+      "required_next_evidence": [
+        "父任务以原版为基准建立控件-动作-输入-状态变化-持久化-网络-平台结果矩阵，逐项保留两版运行证据。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "result": {
+    "hypothesis": {
+      "claim": "现有首版与原版完全1:1一致",
+      "contradicting": [
+        "ev_5e98f69fba94ee0f86dba994f514a72639f4420ed830a4083eef956544b2e20d",
+        "ev_4812b86dbb940570b557e961e3c19ac69a81e32287f050001d4415cb8a4517a0"
+      ],
+      "id": "hyp_1",
+      "notes": [
+        "原版Python3.14而上一版独立实现Python3.15，已否定旧首版完全1:1。用户选择改为原版运行包还原。"
+      ],
+      "prediction": "应有同版解释器/同UI框架、同页面控件与布局、同评分协议和全部功能路径；任一冲突即可否定。",
+      "status": "refuted",
+      "supporting": []
+    },
+    "revision": 6
+  }
+}

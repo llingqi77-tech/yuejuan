@@ -1,0 +1,2687 @@
+{
+  "nodes": [
+    {
+      "class": "TkTopLevel",
+      "depth": 0,
+      "frame": {
+        "h": 832,
+        "w": 1192,
+        "x": 364,
+        "y": 148
+      },
+      "role": "Window",
+      "title": "秒阅AI阅卷 V2.11"
+    },
+    {
+      "class": "TkChild",
+      "depth": 1,
+      "frame": {
+        "h": 776,
+        "w": 1170,
+        "x": 375,
+        "y": 193
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 2,
+      "frame": {
+        "h": 735,
+        "w": 1170,
+        "x": 375,
+        "y": 234
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 3,
+      "frame": {
+        "h": 735,
+        "w": 1170,
+        "x": 375,
+        "y": 234
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 4,
+      "frame": {
+        "h": 57,
+        "w": 516,
+        "x": 1014,
+        "y": 240
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 5,
+      "frame": {
+        "h": 57,
+        "w": 60,
+        "x": 1470,
+        "y": 240
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 6,
+      "frame": {
+        "h": 33,
+        "w": 26,
+        "x": 1487,
+        "y": 251
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 6,
+      "frame": {
+        "h": 57,
+        "w": 60,
+        "x": 1470,
+        "y": 240
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 5,
+      "frame": {
+        "h": 57,
+        "w": 210,
+        "x": 1242,
+        "y": 240
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 6,
+      "frame": {
+        "h": 32,
+        "w": 90,
+        "x": 1302,
+        "y": 252
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 6,
+      "frame": {
+        "h": 57,
+        "w": 210,
+        "x": 1242,
+        "y": 240
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 5,
+      "frame": {
+        "h": 57,
+        "w": 210,
+        "x": 1014,
+        "y": 240
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 6,
+      "frame": {
+        "h": 32,
+        "w": 90,
+        "x": 1074,
+        "y": 252
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 6,
+      "frame": {
+        "h": 57,
+        "w": 210,
+        "x": 1014,
+        "y": 240
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 5,
+      "frame": {
+        "h": 57,
+        "w": 516,
+        "x": 1014,
+        "y": 240
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 4,
+      "frame": {
+        "h": 654,
+        "w": 1142,
+        "x": 389,
+        "y": 301
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 5,
+      "frame": {
+        "h": 627,
+        "w": 1126,
+        "x": 397,
+        "y": 313
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 6,
+      "frame": {
+        "h": 627,
+        "w": 1126,
+        "x": 397,
+        "y": 313
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 7,
+      "frame": {
+        "h": 393,
+        "w": 1096,
+        "x": 412,
+        "y": 538
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 90,
+        "w": 408,
+        "x": 1100,
+        "y": 841
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 42,
+        "w": 390,
+        "x": 1109,
+        "y": 887
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 10,
+      "frame": {
+        "h": 24,
+        "w": 234,
+        "x": 1187,
+        "y": 896
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 42,
+        "w": 390,
+        "x": 1109,
+        "y": 887
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 42,
+        "w": 390,
+        "x": 1109,
+        "y": 845
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 10,
+      "frame": {
+        "h": 25,
+        "w": 72,
+        "x": 1268,
+        "y": 853
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 42,
+        "w": 390,
+        "x": 1109,
+        "y": 845
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 90,
+        "w": 408,
+        "x": 1100,
+        "y": 841
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 90,
+        "w": 515,
+        "x": 585,
+        "y": 841
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 39,
+        "w": 461,
+        "x": 630,
+        "y": 889
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 39,
+        "w": 45,
+        "x": 889,
+        "y": 889
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 25,
+        "w": 45,
+        "x": 889,
+        "y": 896
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 39,
+        "w": 45,
+        "x": 889,
+        "y": 889
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 39,
+        "w": 141,
+        "x": 748,
+        "y": 889
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 24,
+        "w": 141,
+        "x": 748,
+        "y": 896
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 39,
+        "w": 141,
+        "x": 748,
+        "y": 889
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 39,
+        "w": 118,
+        "x": 630,
+        "y": 889
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 25,
+        "w": 118,
+        "x": 630,
+        "y": 896
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 39,
+        "w": 118,
+        "x": 630,
+        "y": 889
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 39,
+        "w": 461,
+        "x": 630,
+        "y": 889
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 39,
+        "w": 461,
+        "x": 630,
+        "y": 844
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 39,
+        "w": 56,
+        "x": 903,
+        "y": 844
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 25,
+        "w": 56,
+        "x": 903,
+        "y": 851
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 39,
+        "w": 56,
+        "x": 903,
+        "y": 844
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 39,
+        "w": 141,
+        "x": 762,
+        "y": 844
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 24,
+        "w": 141,
+        "x": 762,
+        "y": 851
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 39,
+        "w": 141,
+        "x": 762,
+        "y": 844
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 39,
+        "w": 132,
+        "x": 630,
+        "y": 844
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 25,
+        "w": 132,
+        "x": 630,
+        "y": 851
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 39,
+        "w": 132,
+        "x": 630,
+        "y": 844
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 39,
+        "w": 461,
+        "x": 630,
+        "y": 844
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 90,
+        "w": 515,
+        "x": 585,
+        "y": 841
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 90,
+        "w": 173,
+        "x": 412,
+        "y": 841
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 72,
+        "w": 155,
+        "x": 421,
+        "y": 850
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 10,
+      "frame": {
+        "h": 27,
+        "w": 80,
+        "x": 458,
+        "y": 872
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 72,
+        "w": 155,
+        "x": 421,
+        "y": 850
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 90,
+        "w": 173,
+        "x": 412,
+        "y": 841
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 91,
+        "w": 408,
+        "x": 1100,
+        "y": 750
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 42,
+        "w": 390,
+        "x": 1109,
+        "y": 797
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 10,
+      "frame": {
+        "h": 24,
+        "w": 270,
+        "x": 1169,
+        "y": 806
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 42,
+        "w": 390,
+        "x": 1109,
+        "y": 797
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 42,
+        "w": 390,
+        "x": 1109,
+        "y": 755
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 10,
+      "frame": {
+        "h": 25,
+        "w": 72,
+        "x": 1268,
+        "y": 763
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 42,
+        "w": 390,
+        "x": 1109,
+        "y": 755
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 91,
+        "w": 408,
+        "x": 1100,
+        "y": 750
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 91,
+        "w": 515,
+        "x": 585,
+        "y": 750
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 39,
+        "w": 461,
+        "x": 630,
+        "y": 799
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 39,
+        "w": 56,
+        "x": 889,
+        "y": 799
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 25,
+        "w": 56,
+        "x": 889,
+        "y": 806
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 39,
+        "w": 56,
+        "x": 889,
+        "y": 799
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 39,
+        "w": 141,
+        "x": 748,
+        "y": 799
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 24,
+        "w": 141,
+        "x": 748,
+        "y": 806
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 39,
+        "w": 141,
+        "x": 748,
+        "y": 799
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 39,
+        "w": 118,
+        "x": 630,
+        "y": 799
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 25,
+        "w": 118,
+        "x": 630,
+        "y": 806
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 39,
+        "w": 118,
+        "x": 630,
+        "y": 799
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 39,
+        "w": 461,
+        "x": 630,
+        "y": 799
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 40,
+        "w": 461,
+        "x": 630,
+        "y": 753
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 40,
+        "w": 56,
+        "x": 895,
+        "y": 753
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 25,
+        "w": 56,
+        "x": 895,
+        "y": 760
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 40,
+        "w": 56,
+        "x": 895,
+        "y": 753
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 40,
+        "w": 141,
+        "x": 754,
+        "y": 753
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 24,
+        "w": 141,
+        "x": 754,
+        "y": 761
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 40,
+        "w": 141,
+        "x": 754,
+        "y": 753
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 40,
+        "w": 124,
+        "x": 630,
+        "y": 753
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 25,
+        "w": 124,
+        "x": 630,
+        "y": 760
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 40,
+        "w": 124,
+        "x": 630,
+        "y": 753
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 40,
+        "w": 461,
+        "x": 630,
+        "y": 753
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 91,
+        "w": 515,
+        "x": 585,
+        "y": 750
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 91,
+        "w": 173,
+        "x": 412,
+        "y": 750
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 73,
+        "w": 155,
+        "x": 421,
+        "y": 759
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 10,
+      "frame": {
+        "h": 27,
+        "w": 80,
+        "x": 458,
+        "y": 782
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 73,
+        "w": 155,
+        "x": 421,
+        "y": 759
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 91,
+        "w": 173,
+        "x": 412,
+        "y": 750
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 139,
+        "w": 408,
+        "x": 1100,
+        "y": 611
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 42,
+        "w": 390,
+        "x": 1109,
+        "y": 682
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 10,
+      "frame": {
+        "h": 24,
+        "w": 324,
+        "x": 1142,
+        "y": 691
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 42,
+        "w": 390,
+        "x": 1109,
+        "y": 682
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 42,
+        "w": 390,
+        "x": 1109,
+        "y": 640
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 10,
+      "frame": {
+        "h": 25,
+        "w": 90,
+        "x": 1259,
+        "y": 648
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 42,
+        "w": 390,
+        "x": 1109,
+        "y": 640
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 139,
+        "w": 408,
+        "x": 1100,
+        "y": 611
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 139,
+        "w": 515,
+        "x": 585,
+        "y": 611
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 40,
+        "w": 461,
+        "x": 630,
+        "y": 707
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 40,
+        "w": 56,
+        "x": 973,
+        "y": 707
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 25,
+        "w": 56,
+        "x": 973,
+        "y": 714
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 40,
+        "w": 56,
+        "x": 973,
+        "y": 707
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 40,
+        "w": 141,
+        "x": 832,
+        "y": 707
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 24,
+        "w": 141,
+        "x": 832,
+        "y": 715
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 40,
+        "w": 141,
+        "x": 832,
+        "y": 707
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 40,
+        "w": 202,
+        "x": 630,
+        "y": 707
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 25,
+        "w": 202,
+        "x": 630,
+        "y": 714
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 40,
+        "w": 202,
+        "x": 630,
+        "y": 707
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 40,
+        "w": 461,
+        "x": 630,
+        "y": 707
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 40,
+        "w": 461,
+        "x": 630,
+        "y": 661
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 40,
+        "w": 56,
+        "x": 912,
+        "y": 661
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 25,
+        "w": 56,
+        "x": 912,
+        "y": 668
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 40,
+        "w": 56,
+        "x": 912,
+        "y": 661
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 40,
+        "w": 141,
+        "x": 771,
+        "y": 661
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 24,
+        "w": 141,
+        "x": 771,
+        "y": 669
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 40,
+        "w": 141,
+        "x": 771,
+        "y": 661
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 40,
+        "w": 141,
+        "x": 630,
+        "y": 661
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 25,
+        "w": 141,
+        "x": 630,
+        "y": 668
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 40,
+        "w": 141,
+        "x": 630,
+        "y": 661
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 40,
+        "w": 461,
+        "x": 630,
+        "y": 661
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 41,
+        "w": 461,
+        "x": 630,
+        "y": 614
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 41,
+        "w": 56,
+        "x": 903,
+        "y": 614
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 25,
+        "w": 56,
+        "x": 903,
+        "y": 622
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 41,
+        "w": 56,
+        "x": 903,
+        "y": 614
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 41,
+        "w": 141,
+        "x": 762,
+        "y": 614
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 24,
+        "w": 141,
+        "x": 762,
+        "y": 622
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 41,
+        "w": 141,
+        "x": 762,
+        "y": 614
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 41,
+        "w": 132,
+        "x": 630,
+        "y": 614
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 11,
+      "frame": {
+        "h": 25,
+        "w": 132,
+        "x": 630,
+        "y": 622
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 11,
+      "frame": {
+        "h": 41,
+        "w": 132,
+        "x": 630,
+        "y": 614
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 41,
+        "w": 461,
+        "x": 630,
+        "y": 614
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 139,
+        "w": 515,
+        "x": 585,
+        "y": 611
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 139,
+        "w": 173,
+        "x": 412,
+        "y": 611
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 121,
+        "w": 155,
+        "x": 421,
+        "y": 620
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 10,
+      "frame": {
+        "h": 27,
+        "w": 80,
+        "x": 458,
+        "y": 667
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 121,
+        "w": 155,
+        "x": 421,
+        "y": 620
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 139,
+        "w": 173,
+        "x": 412,
+        "y": 611
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 58,
+        "w": 408,
+        "x": 1100,
+        "y": 553
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 42,
+        "w": 390,
+        "x": 1109,
+        "y": 561
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 10,
+      "frame": {
+        "h": 25,
+        "w": 36,
+        "x": 1286,
+        "y": 569
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 42,
+        "w": 390,
+        "x": 1109,
+        "y": 561
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 58,
+        "w": 408,
+        "x": 1100,
+        "y": 553
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 58,
+        "w": 515,
+        "x": 585,
+        "y": 553
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 42,
+        "w": 497,
+        "x": 594,
+        "y": 561
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 10,
+      "frame": {
+        "h": 25,
+        "w": 216,
+        "x": 734,
+        "y": 569
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 42,
+        "w": 497,
+        "x": 594,
+        "y": 561
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 58,
+        "w": 515,
+        "x": 585,
+        "y": 553
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 58,
+        "w": 173,
+        "x": 412,
+        "y": 553
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 42,
+        "w": 155,
+        "x": 421,
+        "y": 561
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 10,
+      "frame": {
+        "h": 25,
+        "w": 108,
+        "x": 444,
+        "y": 569
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 42,
+        "w": 155,
+        "x": 421,
+        "y": 561
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 58,
+        "w": 173,
+        "x": 412,
+        "y": 553
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 393,
+        "w": 1096,
+        "x": 412,
+        "y": 538
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 7,
+      "frame": {
+        "h": 60,
+        "w": 1066,
+        "x": 427,
+        "y": 457
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 60,
+        "w": 397,
+        "x": 1096,
+        "y": 457
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 42,
+        "w": 107,
+        "x": 1182,
+        "y": 466
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 10,
+      "frame": {
+        "h": 21,
+        "w": 107,
+        "x": 1182,
+        "y": 476
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 42,
+        "w": 107,
+        "x": 1182,
+        "y": 466
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 36,
+        "w": 117,
+        "x": 1367,
+        "y": 469
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 10,
+      "frame": {
+        "h": 24,
+        "w": 66,
+        "x": 1392,
+        "y": 474
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 36,
+        "w": 117,
+        "x": 1367,
+        "y": 469
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 60,
+        "w": 397,
+        "x": 1096,
+        "y": 457
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 36,
+        "w": 150,
+        "x": 928,
+        "y": 469
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 9,
+      "frame": {
+        "h": 24,
+        "w": 72,
+        "x": 973,
+        "y": 475
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 36,
+        "w": 36,
+        "x": 928,
+        "y": 469
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 36,
+        "w": 150,
+        "x": 928,
+        "y": 469
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 48,
+        "w": 360,
+        "x": 550,
+        "y": 463
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 9,
+      "frame": {
+        "h": 26,
+        "w": 298,
+        "x": 559,
+        "y": 474
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 48,
+        "w": 360,
+        "x": 550,
+        "y": 463
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 42,
+        "w": 105,
+        "x": 427,
+        "y": 466
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 9,
+      "frame": {
+        "h": 28,
+        "w": 105,
+        "x": 427,
+        "y": 473
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 42,
+        "w": 105,
+        "x": 427,
+        "y": 466
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 60,
+        "w": 1066,
+        "x": 427,
+        "y": 457
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 7,
+      "frame": {
+        "h": 51,
+        "w": 1078,
+        "x": 421,
+        "y": 397
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 51,
+        "w": 348,
+        "x": 1145,
+        "y": 397
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 51,
+        "w": 168,
+        "x": 1322,
+        "y": 397
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 10,
+      "frame": {
+        "h": 27,
+        "w": 94,
+        "x": 1359,
+        "y": 408
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 51,
+        "w": 168,
+        "x": 1322,
+        "y": 397
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 51,
+        "w": 168,
+        "x": 1148,
+        "y": 397
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 10,
+      "frame": {
+        "h": 27,
+        "w": 105,
+        "x": 1179,
+        "y": 408
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 10,
+      "frame": {
+        "h": 51,
+        "w": 168,
+        "x": 1148,
+        "y": 397
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 51,
+        "w": 348,
+        "x": 1145,
+        "y": 397
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 51,
+        "w": 347,
+        "x": 786,
+        "y": 397
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 9,
+      "frame": {
+        "h": 27,
+        "w": 105,
+        "x": 907,
+        "y": 408
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 51,
+        "w": 347,
+        "x": 786,
+        "y": 397
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 51,
+        "w": 347,
+        "x": 427,
+        "y": 397
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 9,
+      "frame": {
+        "h": 27,
+        "w": 143,
+        "x": 529,
+        "y": 408
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 51,
+        "w": 347,
+        "x": 427,
+        "y": 397
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 51,
+        "w": 1078,
+        "x": 421,
+        "y": 397
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 7,
+      "frame": {
+        "h": 48,
+        "w": 1066,
+        "x": 427,
+        "y": 337
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 42,
+        "w": 97,
+        "x": 835,
+        "y": 340
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 9,
+      "frame": {
+        "h": 28,
+        "w": 97,
+        "x": 835,
+        "y": 347
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 42,
+        "w": 97,
+        "x": 835,
+        "y": 340
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 48,
+        "w": 510,
+        "x": 938,
+        "y": 337
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 40,
+        "w": 492,
+        "x": 947,
+        "y": 340
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 48,
+        "w": 510,
+        "x": 938,
+        "y": 337
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 42,
+        "w": 42,
+        "x": 1451,
+        "y": 340
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 9,
+      "frame": {
+        "h": 26,
+        "w": 23,
+        "x": 1460,
+        "y": 347
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 42,
+        "w": 42,
+        "x": 1451,
+        "y": 340
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 48,
+        "w": 225,
+        "x": 592,
+        "y": 337
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 9,
+      "frame": {
+        "h": 26,
+        "w": 163,
+        "x": 601,
+        "y": 348
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 48,
+        "w": 225,
+        "x": 592,
+        "y": 337
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 42,
+        "w": 147,
+        "x": 427,
+        "y": 340
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 9,
+      "frame": {
+        "h": 28,
+        "w": 147,
+        "x": 427,
+        "y": 347
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 9,
+      "frame": {
+        "h": 42,
+        "w": 147,
+        "x": 427,
+        "y": 340
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 8,
+      "frame": {
+        "h": 48,
+        "w": 1066,
+        "x": 427,
+        "y": 337
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 7,
+      "frame": {
+        "h": 627,
+        "w": 1126,
+        "x": 397,
+        "y": 313
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 6,
+      "frame": {
+        "h": 627,
+        "w": 1126,
+        "x": 397,
+        "y": 313
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 5,
+      "frame": {
+        "h": 654,
+        "w": 1142,
+        "x": 389,
+        "y": 301
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 4,
+      "frame": {
+        "h": 48,
+        "w": 597,
+        "x": 389,
+        "y": 239
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 5,
+      "frame": {
+        "h": 48,
+        "w": 124,
+        "x": 862,
+        "y": 239
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 6,
+      "frame": {
+        "h": 36,
+        "w": 106,
+        "x": 871,
+        "y": 245
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 6,
+      "frame": {
+        "h": 48,
+        "w": 124,
+        "x": 862,
+        "y": 239
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 5,
+      "frame": {
+        "h": 48,
+        "w": 124,
+        "x": 738,
+        "y": 239
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 6,
+      "frame": {
+        "h": 36,
+        "w": 106,
+        "x": 747,
+        "y": 245
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 6,
+      "frame": {
+        "h": 48,
+        "w": 124,
+        "x": 738,
+        "y": 239
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 5,
+      "frame": {
+        "h": 48,
+        "w": 124,
+        "x": 614,
+        "y": 239
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 6,
+      "frame": {
+        "h": 36,
+        "w": 106,
+        "x": 623,
+        "y": 245
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 6,
+      "frame": {
+        "h": 48,
+        "w": 124,
+        "x": 614,
+        "y": 239
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 5,
+      "frame": {
+        "h": 48,
+        "w": 124,
+        "x": 490,
+        "y": 239
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 6,
+      "frame": {
+        "h": 36,
+        "w": 106,
+        "x": 499,
+        "y": 245
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 6,
+      "frame": {
+        "h": 48,
+        "w": 124,
+        "x": 490,
+        "y": 239
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 5,
+      "frame": {
+        "h": 48,
+        "w": 101,
+        "x": 389,
+        "y": 239
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 6,
+      "frame": {
+        "h": 36,
+        "w": 83,
+        "x": 398,
+        "y": 245
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 6,
+      "frame": {
+        "h": 48,
+        "w": 101,
+        "x": 389,
+        "y": 239
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 5,
+      "frame": {
+        "h": 48,
+        "w": 597,
+        "x": 389,
+        "y": 239
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 4,
+      "frame": {
+        "h": 714,
+        "w": 1170,
+        "x": 375,
+        "y": 255
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 3,
+      "frame": {
+        "h": 735,
+        "w": 1170,
+        "x": 375,
+        "y": 234
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 2,
+      "frame": {
+        "h": 41,
+        "w": 1170,
+        "x": 375,
+        "y": 193
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 3,
+      "frame": {
+        "h": 36,
+        "w": 640,
+        "x": 640,
+        "y": 198
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "Static",
+      "depth": 4,
+      "frame": {
+        "h": 27,
+        "w": 604,
+        "x": 658,
+        "y": 202
+      },
+      "role": "Text"
+    },
+    {
+      "class": "TkChild",
+      "depth": 4,
+      "frame": {
+        "h": 36,
+        "w": 640,
+        "x": 640,
+        "y": 198
+      },
+      "role": "Pane"
+    },
+    {
+      "class": "TkChild",
+      "depth": 3,
+      "frame": {
+        "h": 41,
+        "w": 1170,
+        "x": 375,
+        "y": 193
+      },
+      "role": "Pane"
+    },
+    {
+      "depth": 1,
+      "frame": {
+        "h": 34,
+        "w": 1170,
+        "x": 375,
+        "y": 159
+      },
+      "identifier": "TitleBar",
+      "role": "TitleBar",
+      "title": "秒阅AI阅卷 V2.11"
+    },
+    {
+      "depth": 2,
+      "frame": {
+        "h": 33,
+        "w": 33,
+        "x": 375,
+        "y": 159
+      },
+      "identifier": "SystemMenuBar",
+      "role": "MenuBar",
+      "title": "系统菜单栏"
+    },
+    {
+      "depth": 3,
+      "frame": {
+        "h": 33,
+        "w": 33,
+        "x": 375,
+        "y": 159
+      },
+      "identifier": "Item 1",
+      "role": "MenuItem",
+      "title": "系统"
+    },
+    {
+      "depth": 2,
+      "frame": {
+        "h": 44,
+        "w": 71,
+        "x": 1334,
+        "y": 149
+      },
+      "identifier": "Minimize",
+      "role": "Button",
+      "title": "最小化"
+    },
+    {
+      "depth": 2,
+      "enabled": false,
+      "frame": {
+        "h": 44,
+        "w": 70,
+        "x": 1405,
+        "y": 149
+      },
+      "identifier": "Maximize",
+      "role": "Button",
+      "title": "最大化"
+    },
+    {
+      "depth": 2,
+      "frame": {
+        "h": 44,
+        "w": 71,
+        "x": 1475,
+        "y": 149
+      },
+      "identifier": "Close",
+      "role": "Button",
+      "title": "关闭"
+    }
+  ],
+  "truncated": false,
+  "windows": 1
+}

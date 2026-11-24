@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Investigation report</title>
+<style>
+:root { --accent: #c96f2d; --fg: #1d1a16; --muted: #6b6257; --bg: #fbf9f6; --line: #e7e0d6; --card: #ffffff; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 820px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 1.9rem; margin: 0 0 1rem; border-bottom: 3px solid var(--accent); padding-bottom: .4rem; }
+h2 { font-size: 1.3rem; margin: 2rem 0 .6rem; color: var(--accent); }
+h3 { font-size: 1.05rem; margin: 0 0 .5rem; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .85em; background: #00000010; padding: 1px 4px; border-radius: 4px; }
+.brief { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 6px; padding: 12px 16px; }
+.brief p { margin: .3rem 0; }
+.finding { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px 18px; margin: 0 0 14px; }
+.conf { color: #fff; font-size: .72rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; vertical-align: middle; margin-left: .4rem; white-space: nowrap; }
+ul.evidence { margin: .4rem 0 0; }
+.muted { color: var(--muted); }
+.warn { background: #fdf0e6; border: 1px solid var(--accent); border-radius: 6px; padding: 10px 14px; }
+.warn-inline { color: var(--accent); font-size: .8rem; font-weight: 600; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; }
+@media (prefers-color-scheme: dark) { :root { --fg: #ece6dd; --muted: #a79d8e; --bg: #16130f; --line: #322c24; --card: #1f1a15; } code { background: #ffffff18; } .warn { background: #2a1d12; } }
+
+</style>
+</head>
+<body>
+<main>
+<h1>Investigation report</h1>
+<section class="brief">
+<p><strong>Question:</strong> 审核上一版是否1:1，并按用户选择交付保留原版字节码与资源的原版运行包还原。</p>
+<p><strong>Purpose:</strong> 用户明确选择运行包还原，不要求可编辑源码；准许本机启动/关闭、窗口树与截图审核。</p>
+<p><strong>Done when:</strong> 还原exe与源exe字节一致，内嵌成员资源一致，启动界面像素与控件树一致，外部依赖边界说明清楚。</p>
+</section>
+<h2>What we looked at</h2>
+<ul>
+<li>config.pyc (unknown)</li>
+<li>main_window.pyc (unknown)</li>
+<li>scoring.pyc (unknown)</li>
+<li>秒阅AI阅卷V2.11.exe (pe)</li>
+<li>阅卷工作台.exe (pe)</li>
+<li>D:\weixin\xwechat_files\wxid_he5vaqr4v1eh22_f5ff\msg\file\2026-11\秒阅AI阅卷V2.11.exe</li>
+<li>C:\Users\admin\Documents\ChatGPT\AI阅卷\restored\秒阅AI阅卷V2.11-原版运行包\秒阅AI阅卷V2.11.exe</li>
+</ul>
+<h2>What we found</h2>
+<article class="finding">
+<h3>上一版阅卷工作台独立实现不能通过完全1:1审核：原版容器声明Python3.14，旧首版容器声明Python3.15，技术架构已存在可观测差异。 <span class="conf" style="background:#1f8a4c">Seen it · observed</span></h3>
+<ul class="evidence">
+<li><code>ev_5e98f69fba94ee0f86dba994f514a72639f4420ed830a4083eef956544b2e20d</code> — PyInstaller program: 5158 file(s) inside, 5000 shown. <span class="muted">(path=D:\weixin\xwechat_files\wxid_he5vaqr4v1eh22_f5ff\msg\file\2026-11\秒阅AI阅卷V2.11.exe)</span></li>
+<li><code>ev_4812b86dbb940570b557e961e3c19ac69a81e32287f050001d4415cb8a4517a0</code> — PyInstaller program: 649 file(s) inside, 649 shown. <span class="muted">(path=C:\Users\admin\Documents\ChatGPT\AI阅卷\dist\阅卷工作台.exe)</span></li>
+</ul>
+</article>
+<article class="finding">
+<h3>最终交付按用户选择保留原始程序字节；原版与还原exe的SHA-256均为2fdab1ffbd0d38e6bc81b9ad4b4cbaf7c85f11ae48ee416019dc7c6c28b2eb7f，原字节码、资源、UI实现与依赖随相同发布文件原样保留。 <span class="conf" style="background:#c96f2d">Worked it out · derived</span></h3>
+<ul class="evidence">
+<li><code>ev_5e98f69fba94ee0f86dba994f514a72639f4420ed830a4083eef956544b2e20d</code> — PyInstaller program: 5158 file(s) inside, 5000 shown. <span class="muted">(path=D:\weixin\xwechat_files\wxid_he5vaqr4v1eh22_f5ff\msg\file\2026-11\秒阅AI阅卷V2.11.exe)</span></li>
+<li><code>ev_0f3c5783b07821bfee1a6f2691df71275ea11009fb03f6682354dd99286232eb</code> — PyInstaller program: 5158 file(s) inside, 5000 shown. <span class="muted">(path=C:\Users\admin\Documents\ChatGPT\AI阅卷\restored\秒阅AI阅卷V2.11-原版运行包\秒阅AI阅卷V2.11.exe)</span></li>
+</ul>
+</article>
+<article class="finding">
+<h3>Craft分别从原版与还原exe提取5158个成员、184391003字节，均0跳过；两份提取目录的工件比较为identical，0增加、0删除、0更改、0移动。比较工具的coverage字段为unknown，不将其解释为完整运行语义覆盖。 <span class="conf" style="background:#1f8a4c">Seen it · observed</span></h3>
+<ul class="evidence">
+<li><code>ev_78d82c3e7c2d7f94cd52e86ea5c53ab21f6d7f594ac6e8a736388ca5ddf1062f</code> — Took 5158 of 5158 file(s) (184391003 bytes) out of 秒阅AI阅卷V2.11.exe into C:\Users\admin\Documents\ChatGPT\AI阅卷\analysis\strict-audit\original-payload; 0 skipped. <span class="muted">(path=C:\Users\admin\Documents\ChatGPT\AI阅卷\analysis\strict-audit\original-payload)</span></li>
+<li><code>ev_daa6792ed5acaf333b22cd90c4fa9ec2f1781fbb6b6c25a3b8efefb54940e9d6</code> — Took 5158 of 5158 file(s) (184391003 bytes) out of 秒阅AI阅卷V2.11.exe into C:\Users\admin\Documents\ChatGPT\AI阅卷\analysis\strict-audit\restored-payload; 0 skipped. <span class="muted">(path=C:\Users\admin\Documents\ChatGPT\AI阅卷\analysis\strict-audit\restored-payload)</span></li>
+<li><code>ev_1cc9ee4fae1812406bfcd39c82f203ef51f3695ecdc69ab51be34552cf1e2f5e</code> — original-payload → restored-payload: 0 added, 0 removed, 0 changed, 0 moved, 5342 unchanged.</li>
+</ul>
+</article>
+<article class="finding">
+<h3>本机两次独立启动的AI设置页窗口截图均为1165×819；像素容差0时，954135个像素中差异为0，max_channel_delta为0，工具报告identical。此结论覆盖本次初始窗口快照，不冒充所有交互路径均已实测。 <span class="conf" style="background:#1f8a4c">Seen it · observed</span></h3>
+<ul class="evidence">
+<li><code>ev_6d2871df9c4eb34cefc433585cdeb6c04a32bc6c0e29f6870413efd0d6ca90a1</code> — Pictured &quot;秒阅AI阅卷 V2.11&quot; (1165×819) after 10 s. <span class="muted">(path=C:\Users\admin\Documents\ChatGPT\AI阅卷\analysis\strict-audit\original-window.png)</span></li>
+<li><code>ev_37137700461e6c78f08e0e37f1d536501b0644395d3fa385dd964475934da39c</code> — Pictured &quot;秒阅AI阅卷 V2.11&quot; (1165×819) after 9 s. <span class="muted">(path=C:\Users\admin\Documents\ChatGPT\AI阅卷\analysis\strict-audit\restored-window.png)</span></li>
+<li><code>ev_48fd4496098daa4f885937b8e8d7550420c1eeea925efc16458f59f84b1c6141</code> — The two screenshots are identical within the threshold.</li>
+</ul>
+</article>
+<h2>Open questions</h2>
+<ul>
+<li>未填写API密钥、未付费、未提交学生成绩，因此模型线上结果、账号授权和真实平台收分没有逐项实测；保留相同程序不能固定外部服务状态。 <span class="muted">(severity Medium, Open)</span></li>
+</ul>
+<h2>How this was done</h2>
+<ul>
+<li><strong>Mode:</strong> Deep (the original's code and files could be read)</li>
+<li><strong>Engines:</strong> builtin, ui-automation</li>
+</ul>
+<h3>Limitations</h3>
+<ul>
+<li>A limit stopped the walk through the code objects, so some names, text or functions are missing.</li>
+<li>Bytecode isn&#39;t decoded: this shows what functions exist and what they name, not what they do.</li>
+<li>Scripts are stored as bare marshalled code with no .pyc header; formats_bytecode_show reads one taken out when given its python_version.</li>
+<li>UI Automation&#39;s control view: plain layout containers are left out, and an app that draws its own controls (many games) shows one pane.</li>
+</ul>
+<h2>Handoff</h2>
+<p>用户已明确选择运行包还原（保留字节码资源、不要求可编辑源码），并允许本机窗口对照。最终文件位于 restored/秒阅AI阅卷V2.11-原版运行包/秒阅AI阅卷V2.11.exe，是原exe未修改的字节级副本，不是上一版Python3.15独立实现。已验证SHA及逐字节一致；Craft两份5158成员完整解包0跳过，工件比较无差异；AI设置初始截图1165x819，0差异像素；两份243节点窗口树JSON完全相同（本地额外比对）。所有截图捕获进程由Craft正常关闭。上一版源码与exe保留作历史，不作为最终1:1交付。未使用密钥、未付费、未批改真实学生卷、未绕过激活；外部状态未知，不能宣称所有线上路径实测通过。工具CLI位置已记录在tools/craft_audit.py，CodexMCP注册需重载；当前使用CLI。</p>
+</main>
+</body>
+</html>

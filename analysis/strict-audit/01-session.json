@@ -1,0 +1,22 @@
+{
+  "result": {
+    "active_target": null,
+    "analysis_mode": "deep",
+    "clean_room": false,
+    "evidence_not_loaded": 0,
+    "evidence_records": 1,
+    "host": "windows-x86_64",
+    "open": false,
+    "project": {
+      "name": "original",
+      "path": "C:\\Users\\admin\\Documents\\ChatGPT\\AI阅卷\\analysis\\strict-audit\\original.cany",
+      "purpose": "own_or_authorized"
+    },
+    "server": {
+      "name": "craft-anything",
+      "version": "0.6.1"
+    },
+    "targets": [],
+    "unknowns": 0
+  }
+}

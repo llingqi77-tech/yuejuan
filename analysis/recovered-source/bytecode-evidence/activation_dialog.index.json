@@ -1,0 +1,620 @@
+[
+  {
+    "path": "activation_dialog/<module>",
+    "first_line": 1,
+    "arguments": [],
+    "names": [
+      "__doc__",
+      "os",
+      "customtkinter",
+      "ctk",
+      "tkinter",
+      "tk",
+      "webbrowser",
+      "PIL",
+      "Image",
+      "config",
+      "activation",
+      "title_bar",
+      "_window_scale_factor",
+      "adopt_native_titlebar",
+      "apply_native_title_style",
+      "center_on_screen",
+      "fit_window_to_workarea",
+      "place_relative_to_window",
+      "raise_in_topmost_band",
+      "size_window_to_content",
+      "style_and_place_window",
+      "TAOBAO_URL",
+      "WECHAT_QR_ASSET",
+      "WECHAT_ID",
+      "QR_SIZE",
+      "TUTORIAL_DOC_URL",
+      "TUTORIAL_VIDEO_URL",
+      "PRICE_TABLE",
+      "DISCOUNT_MIN",
+      "DISCOUNT_MAX",
+      "DISCOUNT_BADGE",
+      "join",
+      "PRICE_DETAIL",
+      "_step_words",
+      "_tutorial_link",
+      "ActivationDialog",
+      "show_activation_dialog"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/<genexpr>",
+    "first_line": 37,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "activation_dialog/<module>/_step_words",
+    "first_line": 42,
+    "arguments": [
+      "parent",
+      "text"
+    ],
+    "names": [
+      "ctk",
+      "CTkLabel",
+      "CTkFont",
+      "config",
+      "FONT_FAMILY",
+      "pack"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/_tutorial_link",
+    "first_line": 51,
+    "arguments": [
+      "parent",
+      "text",
+      "url"
+    ],
+    "names": [
+      "ctk",
+      "CTkLabel",
+      "CTkFont",
+      "config",
+      "FONT_FAMILY",
+      "bool",
+      "pack",
+      "configure",
+      "bind"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/_tutorial_link/<lambda>",
+    "first_line": 65,
+    "arguments": [
+      "e",
+      "u"
+    ],
+    "names": [
+      "webbrowser",
+      "open"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog",
+    "first_line": 69,
+    "arguments": [],
+    "names": [
+      "__name__",
+      "__module__",
+      "__qualname__",
+      "__firstlineno__",
+      "__doc__",
+      "__init__",
+      "_build_ui",
+      "_build_selfinstall_banner",
+      "_build_activation_column",
+      "_build_purchase_column",
+      "_load_qr_image",
+      "_open_taobao",
+      "_flash_button",
+      "_set_status",
+      "_copy_wechat_id",
+      "_paste_from_clipboard",
+      "_show_entry_context_menu",
+      "_copy_machine_code",
+      "_on_activate",
+      "_disable_parent",
+      "_enable_parent",
+      "_close",
+      "_restore_parent",
+      "__static_attributes__",
+      "__classdictcell__"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/__init__",
+    "first_line": 72,
+    "arguments": [
+      "self",
+      "parent",
+      "on_activated",
+      "upgrade_mode"
+    ],
+    "names": [
+      "result",
+      "_on_activated",
+      "_upgrade_mode",
+      "_temp_root",
+      "tk",
+      "Tk",
+      "withdraw",
+      "Exception",
+      "_parent",
+      "hasattr",
+      "list",
+      "mark_overlay",
+      "_visible_markers",
+      "_set_marker_below_parent",
+      "ctk",
+      "CTkToplevel",
+      "dialog",
+      "adopt_native_titlebar",
+      "title",
+      "configure",
+      "attributes",
+      "resizable",
+      "winfo_exists",
+      "transient",
+      "_build_ui",
+      "size_window_to_content",
+      "bind",
+      "protocol",
+      "_close",
+      "update_idletasks",
+      "apply_native_title_style",
+      "fit_window_to_workarea",
+      "winfo_ismapped",
+      "place_relative_to_window",
+      "center_on_screen",
+      "deiconify",
+      "style_and_place_window",
+      "_style_result",
+      "raise_in_topmost_band",
+      "_disable_parent",
+      "focus_set",
+      "_key_entry",
+      "wait_window",
+      "_restore_parent"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/__init__/<lambda>",
+    "first_line": 131,
+    "arguments": [
+      "e"
+    ],
+    "names": [
+      "_on_activate"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/__init__/<lambda>",
+    "first_line": 132,
+    "arguments": [
+      "e"
+    ],
+    "names": [
+      "_close"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_build_ui",
+    "first_line": 175,
+    "arguments": [
+      "self"
+    ],
+    "names": [
+      "tk",
+      "Frame",
+      "dialog",
+      "pack",
+      "ctk",
+      "CTkFrame",
+      "grid",
+      "_build_activation_column",
+      "_build_purchase_column",
+      "CTkLabel",
+      "CTkFont",
+      "config",
+      "FONT_FAMILY",
+      "_status_label",
+      "_status_shown",
+      "_build_selfinstall_banner"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_build_selfinstall_banner",
+    "first_line": 210,
+    "arguments": [
+      "self",
+      "parent"
+    ],
+    "names": [
+      "ctk",
+      "CTkFrame",
+      "grid",
+      "CTkLabel",
+      "CTkFont",
+      "config",
+      "FONT_FAMILY",
+      "pack",
+      "PRICE_DETAIL",
+      "_step_words",
+      "_tutorial_link",
+      "TUTORIAL_DOC_URL",
+      "TUTORIAL_VIDEO_URL"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_build_activation_column",
+    "first_line": 257,
+    "arguments": [
+      "self",
+      "parent"
+    ],
+    "names": [
+      "_upgrade_mode",
+      "activation",
+      "get_license_info",
+      "get",
+      "ctk",
+      "CTkLabel",
+      "CTkFont",
+      "config",
+      "FONT_FAMILY",
+      "pack",
+      "CTkFrame",
+      "get_machine_code",
+      "_machine_code",
+      "_machine_label",
+      "CTkButton",
+      "_copy_machine_code",
+      "_copy_btn",
+      "needs_rebind_hint",
+      "_rebind_hint",
+      "CTkEntry",
+      "_key_entry",
+      "bind",
+      "_show_entry_context_menu",
+      "_on_activate",
+      "_activate_btn"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_build_activation_column/<lambda>",
+    "first_line": 340,
+    "arguments": [
+      "e"
+    ],
+    "names": [
+      "_paste_from_clipboard"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_build_activation_column/<lambda>",
+    "first_line": 341,
+    "arguments": [
+      "e"
+    ],
+    "names": [
+      "_paste_from_clipboard"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_build_purchase_column",
+    "first_line": 352,
+    "arguments": [
+      "self",
+      "parent"
+    ],
+    "names": [
+      "ctk",
+      "CTkFrame",
+      "grid",
+      "CTkLabel",
+      "CTkFont",
+      "config",
+      "FONT_FAMILY",
+      "pack",
+      "bind",
+      "DISCOUNT_BADGE",
+      "_load_qr_image",
+      "_qr_image",
+      "CTkImage",
+      "QR_SIZE",
+      "WECHAT_QR_ASSET",
+      "WECHAT_ID",
+      "CTkButton",
+      "_copy_wechat_id",
+      "_copy_id_btn"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_build_purchase_column/<lambda>",
+    "first_line": 389,
+    "arguments": [
+      "e"
+    ],
+    "names": [
+      "_open_taobao"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_load_qr_image",
+    "first_line": 457,
+    "arguments": [
+      "self"
+    ],
+    "names": [
+      "config",
+      "get_asset_path",
+      "WECHAT_QR_ASSET",
+      "os",
+      "path",
+      "exists",
+      "Image",
+      "open",
+      "mode",
+      "convert",
+      "new",
+      "size",
+      "paste",
+      "Exception"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_open_taobao",
+    "first_line": 474,
+    "arguments": [
+      "self"
+    ],
+    "names": [
+      "webbrowser",
+      "open",
+      "TAOBAO_URL"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_flash_button",
+    "first_line": 477,
+    "arguments": [
+      "self",
+      "btn",
+      "done_text",
+      "orig_text",
+      "ms"
+    ],
+    "names": [
+      "configure",
+      "Exception",
+      "dialog",
+      "after"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_flash_button/_restore",
+    "first_line": 488,
+    "arguments": [],
+    "names": [
+      "winfo_exists",
+      "configure",
+      "Exception"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_set_status",
+    "first_line": 500,
+    "arguments": [
+      "self",
+      "text",
+      "color"
+    ],
+    "names": [
+      "int",
+      "_window_scale_factor",
+      "dialog",
+      "_status_label",
+      "configure",
+      "_status_shown",
+      "grid",
+      "size_window_to_content",
+      "Exception"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_copy_wechat_id",
+    "first_line": 523,
+    "arguments": [
+      "self"
+    ],
+    "names": [
+      "dialog",
+      "clipboard_clear",
+      "clipboard_append",
+      "WECHAT_ID",
+      "_flash_button",
+      "_copy_id_btn"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_paste_from_clipboard",
+    "first_line": 531,
+    "arguments": [
+      "self"
+    ],
+    "names": [
+      "dialog",
+      "clipboard_get",
+      "_key_entry",
+      "insert",
+      "ctk",
+      "INSERT",
+      "strip",
+      "Exception"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_show_entry_context_menu",
+    "first_line": 541,
+    "arguments": [
+      "self",
+      "event"
+    ],
+    "names": [
+      "tkinter",
+      "Menu",
+      "dialog",
+      "add_command",
+      "_paste_from_clipboard",
+      "tk_popup",
+      "x_root",
+      "y_root",
+      "grab_release"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_show_entry_context_menu/<lambda>",
+    "first_line": 548,
+    "arguments": [],
+    "names": [
+      "_key_entry",
+      "select_range"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_show_entry_context_menu/<lambda>",
+    "first_line": 552,
+    "arguments": [],
+    "names": [
+      "_key_entry",
+      "event_generate"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_show_entry_context_menu/<lambda>",
+    "first_line": 556,
+    "arguments": [],
+    "names": [
+      "_key_entry",
+      "event_generate"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_copy_machine_code",
+    "first_line": 563,
+    "arguments": [
+      "self"
+    ],
+    "names": [
+      "dialog",
+      "clipboard_clear",
+      "clipboard_append",
+      "_machine_code",
+      "_flash_button",
+      "_copy_btn"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_on_activate",
+    "first_line": 569,
+    "arguments": [
+      "self"
+    ],
+    "names": [
+      "_key_entry",
+      "get",
+      "strip",
+      "_set_status",
+      "focus_set",
+      "_activate_btn",
+      "configure",
+      "dialog",
+      "update",
+      "activation",
+      "activate",
+      "result",
+      "_on_activated",
+      "after",
+      "_close",
+      "_upgrade_mode"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_disable_parent",
+    "first_line": 597,
+    "arguments": [
+      "self"
+    ],
+    "names": [
+      "_parent",
+      "winfo_exists",
+      "attributes",
+      "Exception"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_enable_parent",
+    "first_line": 606,
+    "arguments": [
+      "self"
+    ],
+    "names": [
+      "_parent",
+      "winfo_exists",
+      "attributes",
+      "Exception"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_close",
+    "first_line": 615,
+    "arguments": [
+      "self"
+    ],
+    "names": [
+      "_enable_parent",
+      "dialog",
+      "destroy",
+      "Exception"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/ActivationDialog/_restore_parent",
+    "first_line": 622,
+    "arguments": [
+      "self"
+    ],
+    "names": [
+      "_parent",
+      "winfo_exists",
+      "_temp_root",
+      "lift",
+      "focus_force",
+      "Exception",
+      "destroy"
+    ]
+  },
+  {
+    "path": "activation_dialog/<module>/show_activation_dialog",
+    "first_line": 638,
+    "arguments": [
+      "parent",
+      "on_activated",
+      "upgrade_mode"
+    ],
+    "names": [
+      "ActivationDialog",
+      "result"
+    ]
+  }
+]

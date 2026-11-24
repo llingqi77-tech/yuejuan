@@ -1,0 +1,43 @@
+{
+  "authority": "original-files",
+  "confidence": "derived",
+  "coverage": {
+    "examined": 1,
+    "status": "complete",
+    "total": 1
+  },
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "id": "ev_48fd4496098daa4f885937b8e8d7550420c1eeea925efc16458f59f84b1c6141",
+  "limitations": [],
+  "links": [],
+  "locations": [],
+  "operation": "web_pixels_compare",
+  "params": {
+    "after_sha256": "93f2dba8029af6a99fa865d84e8dfc4662ea1a8e0b3870a94ddff1e77bb319da",
+    "before_sha256": "93f2dba8029af6a99fa865d84e8dfc4662ea1a8e0b3870a94ddff1e77bb319da",
+    "common_area": false,
+    "tolerance": 0
+  },
+  "result": {
+    "changed_bounding_box": null,
+    "comparable": true,
+    "difference_fraction": 0.0,
+    "differing_pixels": 0,
+    "height": 819,
+    "identical": true,
+    "max_channel_delta": 0,
+    "tolerance": 0,
+    "total_pixels": 954135,
+    "width": 1165
+  },
+  "subject": {
+    "kind": "comparison",
+    "name": "screenshots"
+  },
+  "summary": "The two screenshots are identical within the threshold."
+}

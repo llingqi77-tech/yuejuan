@@ -1,0 +1,5284 @@
+{
+  "authority": "original-files",
+  "confidence": "observed",
+  "coverage": {
+    "examined": 649,
+    "status": "complete",
+    "total": 649
+  },
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "id": "ev_4812b86dbb940570b557e961e3c19ac69a81e32287f050001d4415cb8a4517a0",
+  "limitations": [
+    {
+      "code": "reader_note",
+      "message": "Scripts are stored as bare marshalled code with no .pyc header; formats_bytecode_show reads one taken out when given its python_version."
+    }
+  ],
+  "links": [],
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\admin\\Documents\\ChatGPT\\AI阅卷\\dist\\阅卷工作台.exe"
+    }
+  ],
+  "operation": "core_packed_files_list",
+  "params": {
+    "contains": null,
+    "format": null,
+    "limit": 10000,
+    "offset": 0,
+    "path": "C:\\Users\\admin\\Documents\\ChatGPT\\AI阅卷\\dist\\阅卷工作台.exe"
+  },
+  "result": {
+    "entries": [
+      {
+        "compression": "zlib",
+        "kind": "module",
+        "offset": 369664,
+        "path": "struct",
+        "size": 292,
+        "stored_size": 233
+      },
+      {
+        "compression": "zlib",
+        "kind": "module",
+        "offset": 369897,
+        "path": "pyimod01_archive",
+        "size": 5095,
+        "stored_size": 2933
+      },
+      {
+        "compression": "zlib",
+        "kind": "module",
+        "offset": 372830,
+        "path": "pyimod02_importers",
+        "size": 32489,
+        "stored_size": 13804
+      },
+      {
+        "compression": "zlib",
+        "kind": "module",
+        "offset": 386634,
+        "path": "pyimod03_ctypes",
+        "size": 6678,
+        "stored_size": 2883
+      },
+      {
+        "compression": "zlib",
+        "kind": "module",
+        "offset": 389517,
+        "path": "pyimod04_pywin32",
+        "size": 1695,
+        "stored_size": 936
+      },
+      {
+        "compression": "zlib",
+        "kind": "script",
+        "offset": 390453,
+        "path": "pyiboot01_bootstrap",
+        "size": 2061,
+        "stored_size": 1167
+      },
+      {
+        "compression": "zlib",
+        "kind": "script",
+        "offset": 391620,
+        "path": "pyi_rth_inspect",
+        "size": 2927,
+        "stored_size": 1533
+      },
+      {
+        "compression": "zlib",
+        "kind": "script",
+        "offset": 393153,
+        "path": "pyi_rth__tkinter",
+        "size": 836,
+        "stored_size": 472
+      },
+      {
+        "compression": "zlib",
+        "kind": "script",
+        "offset": 393625,
+        "path": "pyi_rth_setuptools",
+        "size": 1030,
+        "stored_size": 664
+      },
+      {
+        "compression": "zlib",
+        "kind": "script",
+        "offset": 394289,
+        "path": "pyi_rth_pkgutil",
+        "size": 1594,
+        "stored_size": 972
+      },
+      {
+        "compression": "zlib",
+        "kind": "script",
+        "offset": 395261,
+        "path": "pyi_rth_multiprocessing",
+        "size": 2407,
+        "stored_size": 1336
+      },
+      {
+        "compression": "zlib",
+        "kind": "script",
+        "offset": 396597,
+        "path": "launch",
+        "size": 1150,
+        "stored_size": 777
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 397374,
+        "path": "PIL\\_avif.cp315-win_amd64.pyd",
+        "size": 7890944,
+        "stored_size": 4323782
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 4721156,
+        "path": "PIL\\_imaging.cp315-win_amd64.pyd",
+        "size": 2654208,
+        "stored_size": 1027719
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 5748875,
+        "path": "PIL\\_imagingcms.cp315-win_amd64.pyd",
+        "size": 272384,
+        "stored_size": 120634
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 5869509,
+        "path": "PIL\\_imagingtk.cp315-win_amd64.pyd",
+        "size": 14336,
+        "stored_size": 6418
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 5875927,
+        "path": "PIL\\_webp.cp315-win_amd64.pyd",
+        "size": 415744,
+        "stored_size": 210978
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 6086905,
+        "path": "VCRUNTIME140.dll",
+        "size": 178616,
+        "stored_size": 84654
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 6171559,
+        "path": "VCRUNTIME140_1.dll",
+        "size": 50112,
+        "stored_size": 26627
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 6198186,
+        "path": "_bz2.pyd",
+        "size": 86240,
+        "stored_size": 45268
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 6243454,
+        "path": "_ctypes.pyd",
+        "size": 143072,
+        "stored_size": 67226
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 6310680,
+        "path": "_decimal.pyd",
+        "size": 328416,
+        "stored_size": 145646
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 6456326,
+        "path": "_elementtree.pyd",
+        "size": 145632,
+        "stored_size": 63262
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 6519588,
+        "path": "_hashlib.pyd",
+        "size": 72928,
+        "stored_size": 32468
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 6552056,
+        "path": "_lzma.pyd",
+        "size": 171744,
+        "stored_size": 95984
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 6648040,
+        "path": "_multiprocessing.pyd",
+        "size": 38112,
+        "stored_size": 20519
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 6668559,
+        "path": "_queue.pyd",
+        "size": 36064,
+        "stored_size": 19772
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 6688331,
+        "path": "_socket.pyd",
+        "size": 88288,
+        "stored_size": 42087
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 6730418,
+        "path": "_ssl.pyd",
+        "size": 197344,
+        "stored_size": 77949
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 6808367,
+        "path": "_tkinter.pyd",
+        "size": 70880,
+        "stored_size": 35356
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 6843723,
+        "path": "_uuid.pyd",
+        "size": 27872,
+        "stored_size": 15833
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 6859556,
+        "path": "_wmi.pyd",
+        "size": 39648,
+        "stored_size": 21646
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 6881202,
+        "path": "_zstd.pyd",
+        "size": 506592,
+        "stored_size": 205406
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7086608,
+        "path": "api-ms-win-core-console-l1-1-0.dll",
+        "size": 22872,
+        "stored_size": 8699
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7095307,
+        "path": "api-ms-win-core-datetime-l1-1-0.dll",
+        "size": 22896,
+        "stored_size": 8540
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7103847,
+        "path": "api-ms-win-core-debug-l1-1-0.dll",
+        "size": 22872,
+        "stored_size": 8536
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7112383,
+        "path": "api-ms-win-core-errorhandling-l1-1-0.dll",
+        "size": 22872,
+        "stored_size": 8595
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7120978,
+        "path": "api-ms-win-core-fibers-l1-1-0.dll",
+        "size": 22872,
+        "stored_size": 8529
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7129507,
+        "path": "api-ms-win-core-fibers-l1-1-1.dll",
+        "size": 22872,
+        "stored_size": 8478
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7137985,
+        "path": "api-ms-win-core-file-l1-1-0.dll",
+        "size": 27008,
+        "stored_size": 9731
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7147716,
+        "path": "api-ms-win-core-file-l1-2-0.dll",
+        "size": 22888,
+        "stored_size": 8582
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7156298,
+        "path": "api-ms-win-core-file-l2-1-0.dll",
+        "size": 22912,
+        "stored_size": 8714
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7165012,
+        "path": "api-ms-win-core-handle-l1-1-0.dll",
+        "size": 22896,
+        "stored_size": 8575
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7173587,
+        "path": "api-ms-win-core-heap-l1-1-0.dll",
+        "size": 22872,
+        "stored_size": 8737
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7182324,
+        "path": "api-ms-win-core-interlocked-l1-1-0.dll",
+        "size": 22888,
+        "stored_size": 8604
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7190928,
+        "path": "api-ms-win-core-kernel32-legacy-l1-1-1.dll",
+        "size": 22888,
+        "stored_size": 8842
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7199770,
+        "path": "api-ms-win-core-libraryloader-l1-1-0.dll",
+        "size": 22872,
+        "stored_size": 8898
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7208668,
+        "path": "api-ms-win-core-localization-l1-2-0.dll",
+        "size": 22872,
+        "stored_size": 9436
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7218104,
+        "path": "api-ms-win-core-memory-l1-1-0.dll",
+        "size": 22896,
+        "stored_size": 8746
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7226850,
+        "path": "api-ms-win-core-namedpipe-l1-1-0.dll",
+        "size": 22888,
+        "stored_size": 8683
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7235533,
+        "path": "api-ms-win-core-processenvironment-l1-1-0.dll",
+        "size": 22872,
+        "stored_size": 8810
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7244343,
+        "path": "api-ms-win-core-processthreads-l1-1-0.dll",
+        "size": 22912,
+        "stored_size": 9340
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7253683,
+        "path": "api-ms-win-core-processthreads-l1-1-1.dll",
+        "size": 22872,
+        "stored_size": 8768
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7262451,
+        "path": "api-ms-win-core-profile-l1-1-0.dll",
+        "size": 22872,
+        "stored_size": 8511
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7270962,
+        "path": "api-ms-win-core-rtlsupport-l1-1-0.dll",
+        "size": 22888,
+        "stored_size": 8787
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7279749,
+        "path": "api-ms-win-core-string-l1-1-0.dll",
+        "size": 22896,
+        "stored_size": 8629
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7288378,
+        "path": "api-ms-win-core-synch-l1-1-0.dll",
+        "size": 22896,
+        "stored_size": 9160
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7297538,
+        "path": "api-ms-win-core-synch-l1-2-0.dll",
+        "size": 22888,
+        "stored_size": 8818
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7306356,
+        "path": "api-ms-win-core-sysinfo-l1-1-0.dll",
+        "size": 22896,
+        "stored_size": 8871
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7315227,
+        "path": "api-ms-win-core-sysinfo-l1-2-0.dll",
+        "size": 22912,
+        "stored_size": 8698
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7323925,
+        "path": "api-ms-win-core-timezone-l1-1-0.dll",
+        "size": 22896,
+        "stored_size": 8736
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7332661,
+        "path": "api-ms-win-core-util-l1-1-0.dll",
+        "size": 22896,
+        "stored_size": 8555
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7341216,
+        "path": "api-ms-win-crt-conio-l1-1-0.dll",
+        "size": 22872,
+        "stored_size": 8886
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7350102,
+        "path": "api-ms-win-crt-convert-l1-1-0.dll",
+        "size": 26992,
+        "stored_size": 10009
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7360111,
+        "path": "api-ms-win-crt-environment-l1-1-0.dll",
+        "size": 22912,
+        "stored_size": 8735
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7368846,
+        "path": "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "size": 22872,
+        "stored_size": 9345
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7378191,
+        "path": "api-ms-win-crt-heap-l1-1-0.dll",
+        "size": 22872,
+        "stored_size": 8870
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7387061,
+        "path": "api-ms-win-crt-locale-l1-1-0.dll",
+        "size": 22896,
+        "stored_size": 8840
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7395901,
+        "path": "api-ms-win-crt-math-l1-1-0.dll",
+        "size": 31064,
+        "stored_size": 11908
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7407809,
+        "path": "api-ms-win-crt-private-l1-1-0.dll",
+        "size": 76120,
+        "stored_size": 23576
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7431385,
+        "path": "api-ms-win-crt-process-l1-1-0.dll",
+        "size": 22896,
+        "stored_size": 8933
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7440318,
+        "path": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "size": 26968,
+        "stored_size": 10175
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7450493,
+        "path": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "size": 26968,
+        "stored_size": 10613
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7461106,
+        "path": "api-ms-win-crt-string-l1-1-0.dll",
+        "size": 26968,
+        "stored_size": 10783
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7471889,
+        "path": "api-ms-win-crt-time-l1-1-0.dll",
+        "size": 22912,
+        "stored_size": 9442
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7481331,
+        "path": "api-ms-win-crt-utility-l1-1-0.dll",
+        "size": 22912,
+        "stored_size": 8888
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7490219,
+        "path": "base_library.zip",
+        "size": 1426516,
+        "stored_size": 425357
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 7915576,
+        "path": "certifi\\cacert.pem",
+        "size": 223646,
+        "stored_size": 124598
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 8040174,
+        "path": "certifi\\py.typed",
+        "size": 0,
+        "stored_size": 8
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 8040182,
+        "path": "charset_normalizer\\cd.cp315-win_amd64.pyd",
+        "size": 121856,
+        "stored_size": 60444
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 8100626,
+        "path": "charset_normalizer\\md.cp315-win_amd64.pyd",
+        "size": 216576,
+        "stored_size": 84202
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 8184828,
+        "path": "libcrypto-3.dll",
+        "size": 6021880,
+        "stored_size": 2087419
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 10272247,
+        "path": "libffi-8.dll",
+        "size": 39696,
+        "stored_size": 23239
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 10295486,
+        "path": "libssl-3.dll",
+        "size": 1308920,
+        "stored_size": 482948
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 10778434,
+        "path": "libtommath.dll",
+        "size": 81408,
+        "stored_size": 41235
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 10819669,
+        "path": "pyexpat.pyd",
+        "size": 236256,
+        "stored_size": 108173
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 10927842,
+        "path": "python315.dll",
+        "size": 7843040,
+        "stored_size": 3082631
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 14010473,
+        "path": "select.pyd",
+        "size": 32992,
+        "stored_size": 18465
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 14028938,
+        "path": "setuptools\\_vendor\\jaraco\\text\\Lorem ipsum.txt",
+        "size": 1335,
+        "stored_size": 672
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 14029610,
+        "path": "tcl90.dll",
+        "size": 3369299,
+        "stored_size": 2063634
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 16093244,
+        "path": "tcl9tk90.dll",
+        "size": 2138360,
+        "stored_size": 1112580
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 17205824,
+        "path": "ucrtbase.dll",
+        "size": 1362264,
+        "stored_size": 649767
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 17855591,
+        "path": "unicodedata.pyd",
+        "size": 753376,
+        "stored_size": 336426
+      },
+      {
+        "compression": "zlib",
+        "kind": "binary",
+        "offset": 18192017,
+        "path": "zlib1.dll",
+        "size": 102912,
+        "stored_size": 56066
+      },
+      {
+        "compression": "none",
+        "kind": "runtime_option",
+        "offset": 18248083,
+        "path": "pyi-contents-directory _internal",
+        "size": 0,
+        "stored_size": 0
+      },
+      {
+        "compression": "none",
+        "kind": "pyz_archive",
+        "offset": 18248083,
+        "path": "PYZ.pyz",
+        "size": 5398747,
+        "stored_size": 5398747
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18248100,
+        "path": "PYZ.pyz.modules/PIL/__init__.pyc",
+        "size": null,
+        "stored_size": 1416
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18249516,
+        "path": "PYZ.pyz.modules/PIL/AvifImagePlugin.pyc",
+        "size": null,
+        "stored_size": 7152
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18256668,
+        "path": "PYZ.pyz.modules/PIL/BlpImagePlugin.pyc",
+        "size": null,
+        "stored_size": 10861
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18267529,
+        "path": "PYZ.pyz.modules/PIL/BmpImagePlugin.pyc",
+        "size": null,
+        "stored_size": 9912
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18277441,
+        "path": "PYZ.pyz.modules/PIL/BufrStubImagePlugin.pyc",
+        "size": null,
+        "stored_size": 1684
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18279125,
+        "path": "PYZ.pyz.modules/PIL/CurImagePlugin.pyc",
+        "size": null,
+        "stored_size": 2529
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18281654,
+        "path": "PYZ.pyz.modules/PIL/DcxImagePlugin.pyc",
+        "size": null,
+        "stored_size": 2009
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18283663,
+        "path": "PYZ.pyz.modules/PIL/DdsImagePlugin.pyc",
+        "size": null,
+        "stored_size": 11215
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18294878,
+        "path": "PYZ.pyz.modules/PIL/EpsImagePlugin.pyc",
+        "size": null,
+        "stored_size": 9433
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18304311,
+        "path": "PYZ.pyz.modules/PIL/ExifTags.pyc",
+        "size": null,
+        "stored_size": 5920
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18310231,
+        "path": "PYZ.pyz.modules/PIL/FitsImagePlugin.pyc",
+        "size": null,
+        "stored_size": 4310
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18314541,
+        "path": "PYZ.pyz.modules/PIL/FliImagePlugin.pyc",
+        "size": null,
+        "stored_size": 4212
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18318753,
+        "path": "PYZ.pyz.modules/PIL/FpxImagePlugin.pyc",
+        "size": null,
+        "stored_size": 4731
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18323484,
+        "path": "PYZ.pyz.modules/PIL/FtexImagePlugin.pyc",
+        "size": null,
+        "stored_size": 2915
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18326399,
+        "path": "PYZ.pyz.modules/PIL/GbrImagePlugin.pyc",
+        "size": null,
+        "stored_size": 2195
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18328594,
+        "path": "PYZ.pyz.modules/PIL/GifImagePlugin.pyc",
+        "size": null,
+        "stored_size": 21780
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18350374,
+        "path": "PYZ.pyz.modules/PIL/GimpGradientFile.pyc",
+        "size": null,
+        "stored_size": 3427
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18353801,
+        "path": "PYZ.pyz.modules/PIL/GimpPaletteFile.pyc",
+        "size": null,
+        "stored_size": 1957
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18355758,
+        "path": "PYZ.pyz.modules/PIL/GribStubImagePlugin.pyc",
+        "size": null,
+        "stored_size": 1755
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18357513,
+        "path": "PYZ.pyz.modules/PIL/Hdf5StubImagePlugin.pyc",
+        "size": null,
+        "stored_size": 1693
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18359206,
+        "path": "PYZ.pyz.modules/PIL/IcnsImagePlugin.pyc",
+        "size": null,
+        "stored_size": 9143
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18368349,
+        "path": "PYZ.pyz.modules/PIL/IcoImagePlugin.pyc",
+        "size": null,
+        "stored_size": 8583
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18376932,
+        "path": "PYZ.pyz.modules/PIL/ImImagePlugin.pyc",
+        "size": null,
+        "stored_size": 7426
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18384358,
+        "path": "PYZ.pyz.modules/PIL/Image.pyc",
+        "size": null,
+        "stored_size": 78864
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18463222,
+        "path": "PYZ.pyz.modules/PIL/ImageChops.pyc",
+        "size": null,
+        "stored_size": 3516
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18466738,
+        "path": "PYZ.pyz.modules/PIL/ImageCms.pyc",
+        "size": null,
+        "stored_size": 15108
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18481846,
+        "path": "PYZ.pyz.modules/PIL/ImageColor.pyc",
+        "size": null,
+        "stored_size": 6397
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18488243,
+        "path": "PYZ.pyz.modules/PIL/ImageEnhance.pyc",
+        "size": null,
+        "stored_size": 2456
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18490699,
+        "path": "PYZ.pyz.modules/PIL/ImageFile.pyc",
+        "size": null,
+        "stored_size": 18441
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18509140,
+        "path": "PYZ.pyz.modules/PIL/ImageFilter.pyc",
+        "size": null,
+        "stored_size": 11016
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18520156,
+        "path": "PYZ.pyz.modules/PIL/ImageGrab.pyc",
+        "size": null,
+        "stored_size": 4690
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18524846,
+        "path": "PYZ.pyz.modules/PIL/ImageMode.pyc",
+        "size": null,
+        "stored_size": 1689
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18526535,
+        "path": "PYZ.pyz.modules/PIL/ImageOps.pyc",
+        "size": null,
+        "stored_size": 14163
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18540698,
+        "path": "PYZ.pyz.modules/PIL/ImagePalette.pyc",
+        "size": null,
+        "stored_size": 7404
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18548102,
+        "path": "PYZ.pyz.modules/PIL/ImageQt.pyc",
+        "size": null,
+        "stored_size": 5244
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18553346,
+        "path": "PYZ.pyz.modules/PIL/ImageSequence.pyc",
+        "size": null,
+        "stored_size": 2270
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18555616,
+        "path": "PYZ.pyz.modules/PIL/ImageShow.pyc",
+        "size": null,
+        "stored_size": 7103
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18562719,
+        "path": "PYZ.pyz.modules/PIL/ImageStat.pyc",
+        "size": null,
+        "stored_size": 3923
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18566642,
+        "path": "PYZ.pyz.modules/PIL/ImageTk.pyc",
+        "size": null,
+        "stored_size": 4749
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18571391,
+        "path": "PYZ.pyz.modules/PIL/ImageWin.pyc",
+        "size": null,
+        "stored_size": 5591
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18576982,
+        "path": "PYZ.pyz.modules/PIL/ImtImagePlugin.pyc",
+        "size": null,
+        "stored_size": 1636
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18578618,
+        "path": "PYZ.pyz.modules/PIL/IptcImagePlugin.pyc",
+        "size": null,
+        "stored_size": 4893
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18583511,
+        "path": "PYZ.pyz.modules/PIL/Jpeg2KImagePlugin.pyc",
+        "size": null,
+        "stored_size": 10160
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18593671,
+        "path": "PYZ.pyz.modules/PIL/JpegImagePlugin.pyc",
+        "size": null,
+        "stored_size": 17899
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18611570,
+        "path": "PYZ.pyz.modules/PIL/JpegPresets.pyc",
+        "size": null,
+        "stored_size": 2703
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18614273,
+        "path": "PYZ.pyz.modules/PIL/McIdasImagePlugin.pyc",
+        "size": null,
+        "stored_size": 1538
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18615811,
+        "path": "PYZ.pyz.modules/PIL/MicImagePlugin.pyc",
+        "size": null,
+        "stored_size": 2394
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18618205,
+        "path": "PYZ.pyz.modules/PIL/MpegImagePlugin.pyc",
+        "size": null,
+        "stored_size": 2154
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18620359,
+        "path": "PYZ.pyz.modules/PIL/MpoImagePlugin.pyc",
+        "size": null,
+        "stored_size": 5125
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18625484,
+        "path": "PYZ.pyz.modules/PIL/MspImagePlugin.pyc",
+        "size": null,
+        "stored_size": 3663
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18629147,
+        "path": "PYZ.pyz.modules/PIL/PaletteFile.pyc",
+        "size": null,
+        "stored_size": 1493
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18630640,
+        "path": "PYZ.pyz.modules/PIL/PalmImagePlugin.pyc",
+        "size": null,
+        "stored_size": 3735
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18634375,
+        "path": "PYZ.pyz.modules/PIL/PcdImagePlugin.pyc",
+        "size": null,
+        "stored_size": 1588
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18635963,
+        "path": "PYZ.pyz.modules/PIL/PcxImagePlugin.pyc",
+        "size": null,
+        "stored_size": 4336
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18640299,
+        "path": "PYZ.pyz.modules/PIL/PdfImagePlugin.pyc",
+        "size": null,
+        "stored_size": 5316
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18645615,
+        "path": "PYZ.pyz.modules/PIL/PdfParser.pyc",
+        "size": null,
+        "stored_size": 25565
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18671180,
+        "path": "PYZ.pyz.modules/PIL/PixarImagePlugin.pyc",
+        "size": null,
+        "stored_size": 1382
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18672562,
+        "path": "PYZ.pyz.modules/PIL/PngImagePlugin.pyc",
+        "size": null,
+        "stored_size": 29954
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18702516,
+        "path": "PYZ.pyz.modules/PIL/PpmImagePlugin.pyc",
+        "size": null,
+        "stored_size": 7595
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18710111,
+        "path": "PYZ.pyz.modules/PIL/PsdImagePlugin.pyc",
+        "size": null,
+        "stored_size": 6126
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18716237,
+        "path": "PYZ.pyz.modules/PIL/QoiImagePlugin.pyc",
+        "size": null,
+        "stored_size": 6224
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18722461,
+        "path": "PYZ.pyz.modules/PIL/SgiImagePlugin.pyc",
+        "size": null,
+        "stored_size": 4173
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18726634,
+        "path": "PYZ.pyz.modules/PIL/SpiderImagePlugin.pyc",
+        "size": null,
+        "stored_size": 7138
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18733772,
+        "path": "PYZ.pyz.modules/PIL/SunImagePlugin.pyc",
+        "size": null,
+        "stored_size": 2097
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18735869,
+        "path": "PYZ.pyz.modules/PIL/TgaImagePlugin.pyc",
+        "size": null,
+        "stored_size": 5044
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18740913,
+        "path": "PYZ.pyz.modules/PIL/TiffImagePlugin.pyc",
+        "size": null,
+        "stored_size": 49647
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18790560,
+        "path": "PYZ.pyz.modules/PIL/TiffTags.pyc",
+        "size": null,
+        "stored_size": 10392
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18800952,
+        "path": "PYZ.pyz.modules/PIL/WebPImagePlugin.pyc",
+        "size": null,
+        "stored_size": 7959
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18808911,
+        "path": "PYZ.pyz.modules/PIL/WmfImagePlugin.pyc",
+        "size": null,
+        "stored_size": 4064
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18812975,
+        "path": "PYZ.pyz.modules/PIL/XVThumbImagePlugin.pyc",
+        "size": null,
+        "stored_size": 1748
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18814723,
+        "path": "PYZ.pyz.modules/PIL/XbmImagePlugin.pyc",
+        "size": null,
+        "stored_size": 2718
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18817441,
+        "path": "PYZ.pyz.modules/PIL/XpmImagePlugin.pyc",
+        "size": null,
+        "stored_size": 3999
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18821440,
+        "path": "PYZ.pyz.modules/PIL/_binary.pyc",
+        "size": null,
+        "stored_size": 1421
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18822861,
+        "path": "PYZ.pyz.modules/PIL/_deprecate.pyc",
+        "size": null,
+        "stored_size": 1516
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18824377,
+        "path": "PYZ.pyz.modules/PIL/_typing.pyc",
+        "size": null,
+        "stored_size": 1271
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18825648,
+        "path": "PYZ.pyz.modules/PIL/_util.pyc",
+        "size": null,
+        "stored_size": 1152
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18826800,
+        "path": "PYZ.pyz.modules/PIL/_version.pyc",
+        "size": null,
+        "stored_size": 162
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18826962,
+        "path": "PYZ.pyz.modules/PIL/features.pyc",
+        "size": null,
+        "stored_size": 6778
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18833740,
+        "path": "PYZ.pyz.modules/__future__.pyc",
+        "size": null,
+        "stored_size": 2348
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18836088,
+        "path": "PYZ.pyz.modules/_aix_support.pyc",
+        "size": null,
+        "stored_size": 2850
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18838938,
+        "path": "PYZ.pyz.modules/_ast_unparse.pyc",
+        "size": null,
+        "stored_size": 23783
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18862721,
+        "path": "PYZ.pyz.modules/_colorize.pyc",
+        "size": null,
+        "stored_size": 13887
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18876608,
+        "path": "PYZ.pyz.modules/_compat_pickle.pyc",
+        "size": null,
+        "stored_size": 4053
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18880661,
+        "path": "PYZ.pyz.modules/_distutils_hack/__init__.pyc",
+        "size": null,
+        "stored_size": 5415
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18886076,
+        "path": "PYZ.pyz.modules/_distutils_hack/override.pyc",
+        "size": null,
+        "stored_size": 159
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18886235,
+        "path": "PYZ.pyz.modules/_opcode_metadata.pyc",
+        "size": null,
+        "stored_size": 5014
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18891249,
+        "path": "PYZ.pyz.modules/_osx_support.pyc",
+        "size": null,
+        "stored_size": 9441
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18900690,
+        "path": "PYZ.pyz.modules/_py_abc.pyc",
+        "size": null,
+        "stored_size": 3799
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18904489,
+        "path": "PYZ.pyz.modules/_py_warnings.pyc",
+        "size": null,
+        "stored_size": 18213
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18922702,
+        "path": "PYZ.pyz.modules/_pydatetime.pyc",
+        "size": null,
+        "stored_size": 39034
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 18961736,
+        "path": "PYZ.pyz.modules/_pydecimal.pyc",
+        "size": null,
+        "stored_size": 75153
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19036889,
+        "path": "PYZ.pyz.modules/_pyrepl/__init__.pyc",
+        "size": null,
+        "stored_size": 86
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19036975,
+        "path": "PYZ.pyz.modules/_pyrepl/_module_completer.pyc",
+        "size": null,
+        "stored_size": 14386
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19051361,
+        "path": "PYZ.pyz.modules/_pyrepl/_threading_handler.pyc",
+        "size": null,
+        "stored_size": 2777
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19054138,
+        "path": "PYZ.pyz.modules/_pyrepl/base_eventqueue.pyc",
+        "size": null,
+        "stored_size": 2685
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19056823,
+        "path": "PYZ.pyz.modules/_pyrepl/commands.pyc",
+        "size": null,
+        "stored_size": 9862
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19066685,
+        "path": "PYZ.pyz.modules/_pyrepl/completing_reader.pyc",
+        "size": null,
+        "stored_size": 6984
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19073669,
+        "path": "PYZ.pyz.modules/_pyrepl/console.pyc",
+        "size": null,
+        "stored_size": 6683
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19080352,
+        "path": "PYZ.pyz.modules/_pyrepl/content.pyc",
+        "size": null,
+        "stored_size": 3069
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19083421,
+        "path": "PYZ.pyz.modules/_pyrepl/fancy_termios.pyc",
+        "size": null,
+        "stored_size": 2186
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19085607,
+        "path": "PYZ.pyz.modules/_pyrepl/fancycompleter.pyc",
+        "size": null,
+        "stored_size": 4698
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19090305,
+        "path": "PYZ.pyz.modules/_pyrepl/historical_reader.pyc",
+        "size": null,
+        "stored_size": 9625
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19099930,
+        "path": "PYZ.pyz.modules/_pyrepl/input.pyc",
+        "size": null,
+        "stored_size": 2239
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19102169,
+        "path": "PYZ.pyz.modules/_pyrepl/keymap.pyc",
+        "size": null,
+        "stored_size": 3759
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19105928,
+        "path": "PYZ.pyz.modules/_pyrepl/layout.pyc",
+        "size": null,
+        "stored_size": 5493
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19111421,
+        "path": "PYZ.pyz.modules/_pyrepl/main.pyc",
+        "size": null,
+        "stored_size": 1881
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19113302,
+        "path": "PYZ.pyz.modules/_pyrepl/pager.pyc",
+        "size": null,
+        "stored_size": 5270
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19118572,
+        "path": "PYZ.pyz.modules/_pyrepl/reader.pyc",
+        "size": null,
+        "stored_size": 23645
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19142217,
+        "path": "PYZ.pyz.modules/_pyrepl/readline.pyc",
+        "size": null,
+        "stored_size": 15247
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19157464,
+        "path": "PYZ.pyz.modules/_pyrepl/render.pyc",
+        "size": null,
+        "stored_size": 9609
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19167073,
+        "path": "PYZ.pyz.modules/_pyrepl/simple_interact.pyc",
+        "size": null,
+        "stored_size": 4743
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19171816,
+        "path": "PYZ.pyz.modules/_pyrepl/terminfo.pyc",
+        "size": null,
+        "stored_size": 9328
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19181144,
+        "path": "PYZ.pyz.modules/_pyrepl/trace.pyc",
+        "size": null,
+        "stored_size": 1193
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19182337,
+        "path": "PYZ.pyz.modules/_pyrepl/types.pyc",
+        "size": null,
+        "stored_size": 1129
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19183466,
+        "path": "PYZ.pyz.modules/_pyrepl/unix_console.pyc",
+        "size": null,
+        "stored_size": 21395
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19204861,
+        "path": "PYZ.pyz.modules/_pyrepl/unix_eventqueue.pyc",
+        "size": null,
+        "stored_size": 1846
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19206707,
+        "path": "PYZ.pyz.modules/_pyrepl/utils.pyc",
+        "size": null,
+        "stored_size": 11910
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19218617,
+        "path": "PYZ.pyz.modules/_pyrepl/windows_console.pyc",
+        "size": null,
+        "stored_size": 17220
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19235837,
+        "path": "PYZ.pyz.modules/_pyrepl/windows_eventqueue.pyc",
+        "size": null,
+        "stored_size": 1233
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19237070,
+        "path": "PYZ.pyz.modules/_sitebuiltins.pyc",
+        "size": null,
+        "stored_size": 2809
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19239879,
+        "path": "PYZ.pyz.modules/_strptime.pyc",
+        "size": null,
+        "stored_size": 17231
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19257110,
+        "path": "PYZ.pyz.modules/_threading_local.pyc",
+        "size": null,
+        "stored_size": 2875
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19259985,
+        "path": "PYZ.pyz.modules/annotationlib.pyc",
+        "size": null,
+        "stored_size": 21595
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19281580,
+        "path": "PYZ.pyz.modules/argparse.pyc",
+        "size": null,
+        "stored_size": 50404
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19331984,
+        "path": "PYZ.pyz.modules/ast.pyc",
+        "size": null,
+        "stored_size": 15656
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19347640,
+        "path": "PYZ.pyz.modules/base64.pyc",
+        "size": null,
+        "stored_size": 8691
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19356331,
+        "path": "PYZ.pyz.modules/bisect.pyc",
+        "size": null,
+        "stored_size": 1371
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19357702,
+        "path": "PYZ.pyz.modules/bz2.pyc",
+        "size": null,
+        "stored_size": 6540
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19364242,
+        "path": "PYZ.pyz.modules/calendar.pyc",
+        "size": null,
+        "stored_size": 19897
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19384139,
+        "path": "PYZ.pyz.modules/certifi/__init__.pyc",
+        "size": null,
+        "stored_size": 210
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19384349,
+        "path": "PYZ.pyz.modules/certifi/core.pyc",
+        "size": null,
+        "stored_size": 1232
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19385581,
+        "path": "PYZ.pyz.modules/charset_normalizer/__init__.pyc",
+        "size": null,
+        "stored_size": 1035
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19386616,
+        "path": "PYZ.pyz.modules/charset_normalizer/api.pyc",
+        "size": null,
+        "stored_size": 10825
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19397441,
+        "path": "PYZ.pyz.modules/charset_normalizer/constant.pyc",
+        "size": null,
+        "stored_size": 29187
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19426628,
+        "path": "PYZ.pyz.modules/charset_normalizer/legacy.pyc",
+        "size": null,
+        "stored_size": 2010
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19428638,
+        "path": "PYZ.pyz.modules/charset_normalizer/models.pyc",
+        "size": null,
+        "stored_size": 9149
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19437787,
+        "path": "PYZ.pyz.modules/charset_normalizer/utils.pyc",
+        "size": null,
+        "stored_size": 9144
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19446931,
+        "path": "PYZ.pyz.modules/charset_normalizer/version.pyc",
+        "size": null,
+        "stored_size": 253
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19447184,
+        "path": "PYZ.pyz.modules/code.pyc",
+        "size": null,
+        "stored_size": 7599
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19454783,
+        "path": "PYZ.pyz.modules/codeop.pyc",
+        "size": null,
+        "stored_size": 3162
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19457945,
+        "path": "PYZ.pyz.modules/colorsys.pyc",
+        "size": null,
+        "stored_size": 2376
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19460321,
+        "path": "PYZ.pyz.modules/compression/__init__.pyc",
+        "size": null,
+        "stored_size": 90
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19460411,
+        "path": "PYZ.pyz.modules/compression/_common/__init__.pyc",
+        "size": null,
+        "stored_size": 96
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19460507,
+        "path": "PYZ.pyz.modules/compression/_common/_streams.pyc",
+        "size": null,
+        "stored_size": 3600
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19464107,
+        "path": "PYZ.pyz.modules/compression/zstd/__init__.pyc",
+        "size": null,
+        "stored_size": 5180
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19469287,
+        "path": "PYZ.pyz.modules/compression/zstd/_zstdfile.pyc",
+        "size": null,
+        "stored_size": 6873
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19476160,
+        "path": "PYZ.pyz.modules/concurrent/__init__.pyc",
+        "size": null,
+        "stored_size": 89
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19476249,
+        "path": "PYZ.pyz.modules/concurrent/futures/__init__.pyc",
+        "size": null,
+        "stored_size": 784
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19477033,
+        "path": "PYZ.pyz.modules/concurrent/futures/_base.pyc",
+        "size": null,
+        "stored_size": 13759
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19490792,
+        "path": "PYZ.pyz.modules/concurrent/futures/interpreter.pyc",
+        "size": null,
+        "stored_size": 3217
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19494009,
+        "path": "PYZ.pyz.modules/concurrent/futures/process.pyc",
+        "size": null,
+        "stored_size": 18253
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19512262,
+        "path": "PYZ.pyz.modules/concurrent/futures/thread.pyc",
+        "size": null,
+        "stored_size": 6351
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19518613,
+        "path": "PYZ.pyz.modules/concurrent/interpreters/__init__.pyc",
+        "size": null,
+        "stored_size": 5302
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19523915,
+        "path": "PYZ.pyz.modules/concurrent/interpreters/_crossinterp.pyc",
+        "size": null,
+        "stored_size": 2612
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19526527,
+        "path": "PYZ.pyz.modules/concurrent/interpreters/_queues.pyc",
+        "size": null,
+        "stored_size": 5712
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19532239,
+        "path": "PYZ.pyz.modules/configparser.pyc",
+        "size": null,
+        "stored_size": 29105
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19561344,
+        "path": "PYZ.pyz.modules/contextlib.pyc",
+        "size": null,
+        "stored_size": 13118
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19574462,
+        "path": "PYZ.pyz.modules/contextvars.pyc",
+        "size": null,
+        "stored_size": 266
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19574728,
+        "path": "PYZ.pyz.modules/copy.pyc",
+        "size": null,
+        "stored_size": 5446
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19580174,
+        "path": "PYZ.pyz.modules/csv.pyc",
+        "size": null,
+        "stored_size": 10903
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19591077,
+        "path": "PYZ.pyz.modules/ctypes/__init__.pyc",
+        "size": null,
+        "stored_size": 13224
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19604301,
+        "path": "PYZ.pyz.modules/ctypes/_endian.pyc",
+        "size": null,
+        "stored_size": 1860
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19606161,
+        "path": "PYZ.pyz.modules/ctypes/_layout.pyc",
+        "size": null,
+        "stored_size": 4872
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19611033,
+        "path": "PYZ.pyz.modules/ctypes/wintypes.pyc",
+        "size": null,
+        "stored_size": 3866
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19614899,
+        "path": "PYZ.pyz.modules/dataclasses.pyc",
+        "size": null,
+        "stored_size": 25298
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19640197,
+        "path": "PYZ.pyz.modules/datetime.pyc",
+        "size": null,
+        "stored_size": 380
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19640577,
+        "path": "PYZ.pyz.modules/decimal.pyc",
+        "size": null,
+        "stored_size": 1319
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19641896,
+        "path": "PYZ.pyz.modules/difflib.pyc",
+        "size": null,
+        "stored_size": 32149
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19674045,
+        "path": "PYZ.pyz.modules/dis.pyc",
+        "size": null,
+        "stored_size": 24941
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19698986,
+        "path": "PYZ.pyz.modules/email/__init__.pyc",
+        "size": null,
+        "stored_size": 756
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19699742,
+        "path": "PYZ.pyz.modules/email/_encoded_words.pyc",
+        "size": null,
+        "stored_size": 4541
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19704283,
+        "path": "PYZ.pyz.modules/email/_header_value_parser.pyc",
+        "size": null,
+        "stored_size": 50034
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19754317,
+        "path": "PYZ.pyz.modules/email/_parseaddr.pyc",
+        "size": null,
+        "stored_size": 9228
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19763545,
+        "path": "PYZ.pyz.modules/email/_policybase.pyc",
+        "size": null,
+        "stored_size": 8014
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19771559,
+        "path": "PYZ.pyz.modules/email/base64mime.pyc",
+        "size": null,
+        "stored_size": 2077
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19773636,
+        "path": "PYZ.pyz.modules/email/charset.pyc",
+        "size": null,
+        "stored_size": 7312
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19780948,
+        "path": "PYZ.pyz.modules/email/contentmanager.pyc",
+        "size": null,
+        "stored_size": 5909
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19786857,
+        "path": "PYZ.pyz.modules/email/encoders.pyc",
+        "size": null,
+        "stored_size": 1089
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19787946,
+        "path": "PYZ.pyz.modules/email/errors.pyc",
+        "size": null,
+        "stored_size": 2837
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19790783,
+        "path": "PYZ.pyz.modules/email/feedparser.pyc",
+        "size": null,
+        "stored_size": 8923
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19799706,
+        "path": "PYZ.pyz.modules/email/generator.pyc",
+        "size": null,
+        "stored_size": 9588
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19809294,
+        "path": "PYZ.pyz.modules/email/header.pyc",
+        "size": null,
+        "stored_size": 11739
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19821033,
+        "path": "PYZ.pyz.modules/email/headerregistry.pyc",
+        "size": null,
+        "stored_size": 12877
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19833910,
+        "path": "PYZ.pyz.modules/email/iterators.pyc",
+        "size": null,
+        "stored_size": 1667
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19835577,
+        "path": "PYZ.pyz.modules/email/message.pyc",
+        "size": null,
+        "stored_size": 22535
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19858112,
+        "path": "PYZ.pyz.modules/email/parser.pyc",
+        "size": null,
+        "stored_size": 2535
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19860647,
+        "path": "PYZ.pyz.modules/email/policy.pyc",
+        "size": null,
+        "stored_size": 5399
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19866046,
+        "path": "PYZ.pyz.modules/email/quoprimime.pyc",
+        "size": null,
+        "stored_size": 5225
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19871271,
+        "path": "PYZ.pyz.modules/email/utils.pyc",
+        "size": null,
+        "stored_size": 9177
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19880448,
+        "path": "PYZ.pyz.modules/fnmatch.pyc",
+        "size": null,
+        "stored_size": 4019
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19884467,
+        "path": "PYZ.pyz.modules/fractions.pyc",
+        "size": null,
+        "stored_size": 17108
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19901575,
+        "path": "PYZ.pyz.modules/ftplib.pyc",
+        "size": null,
+        "stored_size": 18339
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19919914,
+        "path": "PYZ.pyz.modules/getopt.pyc",
+        "size": null,
+        "stored_size": 4749
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19924663,
+        "path": "PYZ.pyz.modules/gettext.pyc",
+        "size": null,
+        "stored_size": 11174
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19935837,
+        "path": "PYZ.pyz.modules/glob.pyc",
+        "size": null,
+        "stored_size": 11434
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19947271,
+        "path": "PYZ.pyz.modules/gzip.pyc",
+        "size": null,
+        "stored_size": 15145
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19962416,
+        "path": "PYZ.pyz.modules/hashlib.pyc",
+        "size": null,
+        "stored_size": 5085
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19967501,
+        "path": "PYZ.pyz.modules/hmac.pyc",
+        "size": null,
+        "stored_size": 5767
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19973268,
+        "path": "PYZ.pyz.modules/html/__init__.pyc",
+        "size": null,
+        "stored_size": 3094
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 19976362,
+        "path": "PYZ.pyz.modules/html/entities.pyc",
+        "size": null,
+        "stored_size": 41070
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20017432,
+        "path": "PYZ.pyz.modules/http/__init__.pyc",
+        "size": null,
+        "stored_size": 5378
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20022810,
+        "path": "PYZ.pyz.modules/http/client.pyc",
+        "size": null,
+        "stored_size": 26415
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20049225,
+        "path": "PYZ.pyz.modules/http/cookiejar.pyc",
+        "size": null,
+        "stored_size": 35811
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20085036,
+        "path": "PYZ.pyz.modules/http/cookies.pyc",
+        "size": null,
+        "stored_size": 11246
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20096282,
+        "path": "PYZ.pyz.modules/http/server.pyc",
+        "size": null,
+        "stored_size": 23912
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20120194,
+        "path": "PYZ.pyz.modules/idna/__init__.pyc",
+        "size": null,
+        "stored_size": 503
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20120697,
+        "path": "PYZ.pyz.modules/idna/core.pyc",
+        "size": null,
+        "stored_size": 15849
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20136546,
+        "path": "PYZ.pyz.modules/idna/idnadata.pyc",
+        "size": null,
+        "stored_size": 10070
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20146616,
+        "path": "PYZ.pyz.modules/idna/intranges.pyc",
+        "size": null,
+        "stored_size": 1785
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20148401,
+        "path": "PYZ.pyz.modules/idna/package_data.pyc",
+        "size": null,
+        "stored_size": 116
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20148517,
+        "path": "PYZ.pyz.modules/idna/uts46data.pyc",
+        "size": null,
+        "stored_size": 31414
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20179931,
+        "path": "PYZ.pyz.modules/importlib/__init__.pyc",
+        "size": null,
+        "stored_size": 2682
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20182613,
+        "path": "PYZ.pyz.modules/importlib/_abc.pyc",
+        "size": null,
+        "stored_size": 628
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20183241,
+        "path": "PYZ.pyz.modules/importlib/_bootstrap.pyc",
+        "size": null,
+        "stored_size": 25665
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20208906,
+        "path": "PYZ.pyz.modules/importlib/_bootstrap_external.pyc",
+        "size": null,
+        "stored_size": 30487
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20239393,
+        "path": "PYZ.pyz.modules/importlib/abc.pyc",
+        "size": null,
+        "stored_size": 4652
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20244045,
+        "path": "PYZ.pyz.modules/importlib/machinery.pyc",
+        "size": null,
+        "stored_size": 1131
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20245176,
+        "path": "PYZ.pyz.modules/importlib/metadata/__init__.pyc",
+        "size": null,
+        "stored_size": 24633
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20269809,
+        "path": "PYZ.pyz.modules/importlib/metadata/_adapters.pyc",
+        "size": null,
+        "stored_size": 3247
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20273056,
+        "path": "PYZ.pyz.modules/importlib/metadata/_collections.pyc",
+        "size": null,
+        "stored_size": 1262
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20274318,
+        "path": "PYZ.pyz.modules/importlib/metadata/_context.pyc",
+        "size": null,
+        "stored_size": 1878
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20276196,
+        "path": "PYZ.pyz.modules/importlib/metadata/_functools.pyc",
+        "size": null,
+        "stored_size": 2296
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20278492,
+        "path": "PYZ.pyz.modules/importlib/metadata/_itertools.pyc",
+        "size": null,
+        "stored_size": 3308
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20281800,
+        "path": "PYZ.pyz.modules/importlib/metadata/_meta.pyc",
+        "size": null,
+        "stored_size": 2003
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20283803,
+        "path": "PYZ.pyz.modules/importlib/metadata/_text.pyc",
+        "size": null,
+        "stored_size": 1705
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20285508,
+        "path": "PYZ.pyz.modules/importlib/metadata/_typing.pyc",
+        "size": null,
+        "stored_size": 252
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20285760,
+        "path": "PYZ.pyz.modules/importlib/readers.pyc",
+        "size": null,
+        "stored_size": 323
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20286083,
+        "path": "PYZ.pyz.modules/importlib/resources/__init__.pyc",
+        "size": null,
+        "stored_size": 517
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20286600,
+        "path": "PYZ.pyz.modules/importlib/resources/_adapters.pyc",
+        "size": null,
+        "stored_size": 3954
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20290554,
+        "path": "PYZ.pyz.modules/importlib/resources/_common.pyc",
+        "size": null,
+        "stored_size": 4547
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20295101,
+        "path": "PYZ.pyz.modules/importlib/resources/_functional.pyc",
+        "size": null,
+        "stored_size": 1864
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20296965,
+        "path": "PYZ.pyz.modules/importlib/resources/_itertools.pyc",
+        "size": null,
+        "stored_size": 871
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20297836,
+        "path": "PYZ.pyz.modules/importlib/resources/abc.pyc",
+        "size": null,
+        "stored_size": 4838
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20302674,
+        "path": "PYZ.pyz.modules/importlib/resources/readers.pyc",
+        "size": null,
+        "stored_size": 6117
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20308791,
+        "path": "PYZ.pyz.modules/importlib/util.pyc",
+        "size": null,
+        "stored_size": 6036
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20314827,
+        "path": "PYZ.pyz.modules/inspect.pyc",
+        "size": null,
+        "stored_size": 60868
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20375695,
+        "path": "PYZ.pyz.modules/ipaddress.pyc",
+        "size": null,
+        "stored_size": 32652
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20408347,
+        "path": "PYZ.pyz.modules/json/__init__.pyc",
+        "size": null,
+        "stored_size": 5736
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20414083,
+        "path": "PYZ.pyz.modules/json/decoder.pyc",
+        "size": null,
+        "stored_size": 7379
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20421462,
+        "path": "PYZ.pyz.modules/json/encoder.pyc",
+        "size": null,
+        "stored_size": 8572
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20430034,
+        "path": "PYZ.pyz.modules/json/scanner.pyc",
+        "size": null,
+        "stored_size": 1956
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20431990,
+        "path": "PYZ.pyz.modules/logging/__init__.pyc",
+        "size": null,
+        "stored_size": 39484
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20471474,
+        "path": "PYZ.pyz.modules/lzma.pyc",
+        "size": null,
+        "stored_size": 7371
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20478845,
+        "path": "PYZ.pyz.modules/mimetypes.pyc",
+        "size": null,
+        "stored_size": 13205
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20492050,
+        "path": "PYZ.pyz.modules/multiprocessing/__init__.pyc",
+        "size": null,
+        "stored_size": 670
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20492720,
+        "path": "PYZ.pyz.modules/multiprocessing/connection.pyc",
+        "size": null,
+        "stored_size": 23387
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20516107,
+        "path": "PYZ.pyz.modules/multiprocessing/context.pyc",
+        "size": null,
+        "stored_size": 7259
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20523366,
+        "path": "PYZ.pyz.modules/multiprocessing/dummy/__init__.pyc",
+        "size": null,
+        "stored_size": 2970
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20526336,
+        "path": "PYZ.pyz.modules/multiprocessing/dummy/connection.pyc",
+        "size": null,
+        "stored_size": 1780
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20528116,
+        "path": "PYZ.pyz.modules/multiprocessing/forkserver.pyc",
+        "size": null,
+        "stored_size": 10501
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20538617,
+        "path": "PYZ.pyz.modules/multiprocessing/heap.pyc",
+        "size": null,
+        "stored_size": 6554
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20545171,
+        "path": "PYZ.pyz.modules/multiprocessing/managers.pyc",
+        "size": null,
+        "stored_size": 29459
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20574630,
+        "path": "PYZ.pyz.modules/multiprocessing/pool.pyc",
+        "size": null,
+        "stored_size": 18565
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20593195,
+        "path": "PYZ.pyz.modules/multiprocessing/popen_fork.pyc",
+        "size": null,
+        "stored_size": 2354
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20595549,
+        "path": "PYZ.pyz.modules/multiprocessing/popen_forkserver.pyc",
+        "size": null,
+        "stored_size": 2342
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20597891,
+        "path": "PYZ.pyz.modules/multiprocessing/popen_spawn_posix.pyc",
+        "size": null,
+        "stored_size": 2209
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20600100,
+        "path": "PYZ.pyz.modules/multiprocessing/popen_spawn_win32.pyc",
+        "size": null,
+        "stored_size": 3607
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20603707,
+        "path": "PYZ.pyz.modules/multiprocessing/process.pyc",
+        "size": null,
+        "stored_size": 7933
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20611640,
+        "path": "PYZ.pyz.modules/multiprocessing/queues.pyc",
+        "size": null,
+        "stored_size": 8002
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20619642,
+        "path": "PYZ.pyz.modules/multiprocessing/reduction.pyc",
+        "size": null,
+        "stored_size": 6816
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20626458,
+        "path": "PYZ.pyz.modules/multiprocessing/resource_sharer.pyc",
+        "size": null,
+        "stored_size": 4416
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20630874,
+        "path": "PYZ.pyz.modules/multiprocessing/resource_tracker.pyc",
+        "size": null,
+        "stored_size": 9447
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20640321,
+        "path": "PYZ.pyz.modules/multiprocessing/shared_memory.pyc",
+        "size": null,
+        "stored_size": 10939
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20651260,
+        "path": "PYZ.pyz.modules/multiprocessing/sharedctypes.pyc",
+        "size": null,
+        "stored_size": 5273
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20656533,
+        "path": "PYZ.pyz.modules/multiprocessing/spawn.pyc",
+        "size": null,
+        "stored_size": 6002
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20662535,
+        "path": "PYZ.pyz.modules/multiprocessing/synchronize.pyc",
+        "size": null,
+        "stored_size": 8596
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20671131,
+        "path": "PYZ.pyz.modules/multiprocessing/util.pyc",
+        "size": null,
+        "stored_size": 9980
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20681111,
+        "path": "PYZ.pyz.modules/netrc.pyc",
+        "size": null,
+        "stored_size": 4959
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20686070,
+        "path": "PYZ.pyz.modules/numbers.pyc",
+        "size": null,
+        "stored_size": 4673
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20690743,
+        "path": "PYZ.pyz.modules/opcode.pyc",
+        "size": null,
+        "stored_size": 2379
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20693122,
+        "path": "PYZ.pyz.modules/packaging/__init__.pyc",
+        "size": null,
+        "stored_size": 395
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20693517,
+        "path": "PYZ.pyz.modules/packaging/_elffile.pyc",
+        "size": null,
+        "stored_size": 2933
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20696450,
+        "path": "PYZ.pyz.modules/packaging/_manylinux.pyc",
+        "size": null,
+        "stored_size": 6218
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20702668,
+        "path": "PYZ.pyz.modules/packaging/_musllinux.pyc",
+        "size": null,
+        "stored_size": 3051
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20705719,
+        "path": "PYZ.pyz.modules/packaging/_parser.pyc",
+        "size": null,
+        "stored_size": 7969
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20713688,
+        "path": "PYZ.pyz.modules/packaging/_ranges.pyc",
+        "size": null,
+        "stored_size": 14599
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20728287,
+        "path": "PYZ.pyz.modules/packaging/_tokenizer.pyc",
+        "size": null,
+        "stored_size": 4897
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20733184,
+        "path": "PYZ.pyz.modules/packaging/licenses/__init__.pyc",
+        "size": null,
+        "stored_size": 3186
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20736370,
+        "path": "PYZ.pyz.modules/packaging/licenses/_spdx.pyc",
+        "size": null,
+        "stored_size": 19373
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20755743,
+        "path": "PYZ.pyz.modules/packaging/markers.pyc",
+        "size": null,
+        "stored_size": 10820
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20766563,
+        "path": "PYZ.pyz.modules/packaging/ranges.pyc",
+        "size": null,
+        "stored_size": 33203
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20799766,
+        "path": "PYZ.pyz.modules/packaging/requirements.pyc",
+        "size": null,
+        "stored_size": 4666
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20804432,
+        "path": "PYZ.pyz.modules/packaging/specifiers.pyc",
+        "size": null,
+        "stored_size": 21553
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20825985,
+        "path": "PYZ.pyz.modules/packaging/tags.pyc",
+        "size": null,
+        "stored_size": 19856
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20845841,
+        "path": "PYZ.pyz.modules/packaging/utils.pyc",
+        "size": null,
+        "stored_size": 5812
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20851653,
+        "path": "PYZ.pyz.modules/packaging/version.pyc",
+        "size": null,
+        "stored_size": 17415
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20869068,
+        "path": "PYZ.pyz.modules/pathlib/__init__.pyc",
+        "size": null,
+        "stored_size": 27760
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20896828,
+        "path": "PYZ.pyz.modules/pathlib/_os.pyc",
+        "size": null,
+        "stored_size": 5431
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20902259,
+        "path": "PYZ.pyz.modules/pickle.pyc",
+        "size": null,
+        "stored_size": 33218
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20935477,
+        "path": "PYZ.pyz.modules/pkgutil.pyc",
+        "size": null,
+        "stored_size": 9649
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20945126,
+        "path": "PYZ.pyz.modules/platform.pyc",
+        "size": null,
+        "stored_size": 22644
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20967770,
+        "path": "PYZ.pyz.modules/plistlib.pyc",
+        "size": null,
+        "stored_size": 17513
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 20985283,
+        "path": "PYZ.pyz.modules/pprint.pyc",
+        "size": null,
+        "stored_size": 16543
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21001826,
+        "path": "PYZ.pyz.modules/py_compile.pyc",
+        "size": null,
+        "stored_size": 5214
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21007040,
+        "path": "PYZ.pyz.modules/pydoc.pyc",
+        "size": null,
+        "stored_size": 64048
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21071088,
+        "path": "PYZ.pyz.modules/pydoc_data/__init__.pyc",
+        "size": null,
+        "stored_size": 89
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21071177,
+        "path": "PYZ.pyz.modules/pydoc_data/module_docs.pyc",
+        "size": null,
+        "stored_size": 8055
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21079232,
+        "path": "PYZ.pyz.modules/pydoc_data/topics.pyc",
+        "size": null,
+        "stored_size": 179025
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21258257,
+        "path": "PYZ.pyz.modules/queue.pyc",
+        "size": null,
+        "stored_size": 6687
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21264944,
+        "path": "PYZ.pyz.modules/quopri.pyc",
+        "size": null,
+        "stored_size": 4984
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21269928,
+        "path": "PYZ.pyz.modules/random.pyc",
+        "size": null,
+        "stored_size": 17814
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21287742,
+        "path": "PYZ.pyz.modules/replica/__init__.pyc",
+        "size": null,
+        "stored_size": 199
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21287941,
+        "path": "PYZ.pyz.modules/replica/app.pyc",
+        "size": null,
+        "stored_size": 39348
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21327289,
+        "path": "PYZ.pyz.modules/replica/core.pyc",
+        "size": null,
+        "stored_size": 26716
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21354005,
+        "path": "PYZ.pyz.modules/replica/platform.pyc",
+        "size": null,
+        "stored_size": 6202
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21360207,
+        "path": "PYZ.pyz.modules/replica/workflow.pyc",
+        "size": null,
+        "stored_size": 2112
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21362319,
+        "path": "PYZ.pyz.modules/requests/__init__.pyc",
+        "size": null,
+        "stored_size": 3503
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21365822,
+        "path": "PYZ.pyz.modules/requests/__version__.pyc",
+        "size": null,
+        "stored_size": 401
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21366223,
+        "path": "PYZ.pyz.modules/requests/_internal_utils.pyc",
+        "size": null,
+        "stored_size": 1389
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21367612,
+        "path": "PYZ.pyz.modules/requests/_types.pyc",
+        "size": null,
+        "stored_size": 4286
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21371898,
+        "path": "PYZ.pyz.modules/requests/adapters.pyc",
+        "size": null,
+        "stored_size": 13200
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21385098,
+        "path": "PYZ.pyz.modules/requests/api.pyc",
+        "size": null,
+        "stored_size": 3066
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21388164,
+        "path": "PYZ.pyz.modules/requests/auth.pyc",
+        "size": null,
+        "stored_size": 7887
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21396051,
+        "path": "PYZ.pyz.modules/requests/certs.pyc",
+        "size": null,
+        "stored_size": 422
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21396473,
+        "path": "PYZ.pyz.modules/requests/compat.pyc",
+        "size": null,
+        "stored_size": 1751
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21398224,
+        "path": "PYZ.pyz.modules/requests/cookies.pyc",
+        "size": null,
+        "stored_size": 13428
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21411652,
+        "path": "PYZ.pyz.modules/requests/exceptions.pyc",
+        "size": null,
+        "stored_size": 3651
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21415303,
+        "path": "PYZ.pyz.modules/requests/hooks.pyc",
+        "size": null,
+        "stored_size": 1261
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21416564,
+        "path": "PYZ.pyz.modules/requests/models.pyc",
+        "size": null,
+        "stored_size": 20992
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21437556,
+        "path": "PYZ.pyz.modules/requests/packages.pyc",
+        "size": null,
+        "stored_size": 636
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21438192,
+        "path": "PYZ.pyz.modules/requests/sessions.pyc",
+        "size": null,
+        "stored_size": 15521
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21453713,
+        "path": "PYZ.pyz.modules/requests/status_codes.pyc",
+        "size": null,
+        "stored_size": 3513
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21457226,
+        "path": "PYZ.pyz.modules/requests/structures.pyc",
+        "size": null,
+        "stored_size": 4026
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21461252,
+        "path": "PYZ.pyz.modules/requests/utils.pyc",
+        "size": null,
+        "stored_size": 21430
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21482682,
+        "path": "PYZ.pyz.modules/rlcompleter.pyc",
+        "size": null,
+        "stored_size": 5086
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21487768,
+        "path": "PYZ.pyz.modules/runpy.pyc",
+        "size": null,
+        "stored_size": 7512
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21495280,
+        "path": "PYZ.pyz.modules/secrets.pyc",
+        "size": null,
+        "stored_size": 1377
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21496657,
+        "path": "PYZ.pyz.modules/selectors.pyc",
+        "size": null,
+        "stored_size": 10733
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21507390,
+        "path": "PYZ.pyz.modules/setuptools/__init__.pyc",
+        "size": null,
+        "stored_size": 6384
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21513774,
+        "path": "PYZ.pyz.modules/setuptools/_core_metadata.pyc",
+        "size": null,
+        "stored_size": 7887
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21521661,
+        "path": "PYZ.pyz.modules/setuptools/_discovery.pyc",
+        "size": null,
+        "stored_size": 893
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21522554,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/__init__.pyc",
+        "size": null,
+        "stored_size": 342
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21522896,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/_dataclass.pyc",
+        "size": null,
+        "stored_size": 1972
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21524868,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/_log.pyc",
+        "size": null,
+        "stored_size": 166
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21525034,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/_modified.pyc",
+        "size": null,
+        "stored_size": 2726
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21527760,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/_msvccompiler.pyc",
+        "size": null,
+        "stored_size": 464
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21528224,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/archive_util.pyc",
+        "size": null,
+        "stored_size": 5678
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21533902,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/ccompiler.pyc",
+        "size": null,
+        "stored_size": 981
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21534883,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/cmd.pyc",
+        "size": null,
+        "stored_size": 10544
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21545427,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/command/__init__.pyc",
+        "size": null,
+        "stored_size": 299
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21545726,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/command/bdist.pyc",
+        "size": null,
+        "stored_size": 3947
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21549673,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/command/build.pyc",
+        "size": null,
+        "stored_size": 3488
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21553161,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/command/build_ext.pyc",
+        "size": null,
+        "stored_size": 14600
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21567761,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/command/sdist.pyc",
+        "size": null,
+        "stored_size": 10584
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21578345,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/compat/__init__.pyc",
+        "size": null,
+        "stored_size": 155
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21578500,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/compat/numpy.pyc",
+        "size": null,
+        "stored_size": 453
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21578953,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/compat/py310.pyc",
+        "size": null,
+        "stored_size": 928
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21579881,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/compilers/C/base.pyc",
+        "size": null,
+        "stored_size": 23458
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21603339,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/compilers/C/cygwin.pyc",
+        "size": null,
+        "stored_size": 6765
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21610104,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/compilers/C/errors.pyc",
+        "size": null,
+        "stored_size": 597
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21610701,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/compilers/C/msvc.pyc",
+        "size": null,
+        "stored_size": 14021
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21624722,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/compilers/C/unix.pyc",
+        "size": null,
+        "stored_size": 10734
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21635456,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/compilers/C/zos.pyc",
+        "size": null,
+        "stored_size": 3801
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21639257,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/compilers/_modified.pyc",
+        "size": null,
+        "stored_size": 2093
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21641350,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/compilers/_util.pyc",
+        "size": null,
+        "stored_size": 1664
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21643014,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/compilers/errors.pyc",
+        "size": null,
+        "stored_size": 491
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21643505,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/compilers/logging.pyc",
+        "size": null,
+        "stored_size": 684
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21644189,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/compilers/platform/detect.pyc",
+        "size": null,
+        "stored_size": 1216
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21645405,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/compilers/platform/macos.pyc",
+        "size": null,
+        "stored_size": 2443
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21647848,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/core.pyc",
+        "size": null,
+        "stored_size": 4647
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21652495,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/debug.pyc",
+        "size": null,
+        "stored_size": 193
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21652688,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/dir_util.pyc",
+        "size": null,
+        "stored_size": 5405
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21658093,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/dist.pyc",
+        "size": null,
+        "stored_size": 26678
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21684771,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/errors.pyc",
+        "size": null,
+        "stored_size": 1998
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21686769,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/extension.pyc",
+        "size": null,
+        "stored_size": 3706
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21690475,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/fancy_getopt.pyc",
+        "size": null,
+        "stored_size": 8355
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21698830,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/file_util.pyc",
+        "size": null,
+        "stored_size": 4866
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21703696,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/filelist.pyc",
+        "size": null,
+        "stored_size": 8353
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21712049,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/log.pyc",
+        "size": null,
+        "stored_size": 1441
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21713490,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/spawn.pyc",
+        "size": null,
+        "stored_size": 2512
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21716002,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/sysconfig.pyc",
+        "size": null,
+        "stored_size": 9994
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21725996,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/text_file.pyc",
+        "size": null,
+        "stored_size": 5430
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21731426,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/util.pyc",
+        "size": null,
+        "stored_size": 9246
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21740672,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/version.pyc",
+        "size": null,
+        "stored_size": 4957
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21745629,
+        "path": "PYZ.pyz.modules/setuptools/_distutils/versionpredicate.pyc",
+        "size": null,
+        "stored_size": 3551
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21749180,
+        "path": "PYZ.pyz.modules/setuptools/_entry_points.pyc",
+        "size": null,
+        "stored_size": 2672
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21751852,
+        "path": "PYZ.pyz.modules/setuptools/_imp.pyc",
+        "size": null,
+        "stored_size": 1819
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21753671,
+        "path": "PYZ.pyz.modules/setuptools/_importlib.pyc",
+        "size": null,
+        "stored_size": 155
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21753826,
+        "path": "PYZ.pyz.modules/setuptools/_itertools.pyc",
+        "size": null,
+        "stored_size": 651
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21754477,
+        "path": "PYZ.pyz.modules/setuptools/_normalization.pyc",
+        "size": null,
+        "stored_size": 3772
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21758249,
+        "path": "PYZ.pyz.modules/setuptools/_path.pyc",
+        "size": null,
+        "stored_size": 2488
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21760737,
+        "path": "PYZ.pyz.modules/setuptools/_reqs.pyc",
+        "size": null,
+        "stored_size": 1348
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21762085,
+        "path": "PYZ.pyz.modules/setuptools/_shutil.pyc",
+        "size": null,
+        "stored_size": 1730
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21763815,
+        "path": "PYZ.pyz.modules/setuptools/_static.pyc",
+        "size": null,
+        "stored_size": 3413
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21767228,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/backports/__init__.pyc",
+        "size": null,
+        "stored_size": 207
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21767435,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/backports/tarfile/__init__.pyc",
+        "size": null,
+        "stored_size": 51873
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21819308,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/backports/tarfile/compat/__init__.pyc",
+        "size": null,
+        "stored_size": 122
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21819430,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/backports/tarfile/compat/py38.pyc",
+        "size": null,
+        "stored_size": 576
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21820006,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/jaraco/context/__init__.pyc",
+        "size": null,
+        "stored_size": 7137
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21827143,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/jaraco/functools/__init__.pyc",
+        "size": null,
+        "stored_size": 10962
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21838105,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/jaraco/text/__init__.pyc",
+        "size": null,
+        "stored_size": 11222
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21849327,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/more_itertools/__init__.pyc",
+        "size": null,
+        "stored_size": 236
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21849563,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/more_itertools/more.pyc",
+        "size": null,
+        "stored_size": 78039
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21927602,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/more_itertools/recipes.pyc",
+        "size": null,
+        "stored_size": 22778
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21950380,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/packaging/__init__.pyc",
+        "size": null,
+        "stored_size": 409
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21950789,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/packaging/_elffile.pyc",
+        "size": null,
+        "stored_size": 2948
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21953737,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/packaging/_manylinux.pyc",
+        "size": null,
+        "stored_size": 6236
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21959973,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/packaging/_musllinux.pyc",
+        "size": null,
+        "stored_size": 3065
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21963038,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/packaging/_parser.pyc",
+        "size": null,
+        "stored_size": 7986
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21971024,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/packaging/_ranges.pyc",
+        "size": null,
+        "stored_size": 14616
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21985640,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/packaging/_tokenizer.pyc",
+        "size": null,
+        "stored_size": 4913
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 21990553,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/packaging/markers.pyc",
+        "size": null,
+        "stored_size": 10835
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22001388,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/packaging/ranges.pyc",
+        "size": null,
+        "stored_size": 33217
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22034605,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/packaging/requirements.pyc",
+        "size": null,
+        "stored_size": 4682
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22039287,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/packaging/specifiers.pyc",
+        "size": null,
+        "stored_size": 21568
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22060855,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/packaging/tags.pyc",
+        "size": null,
+        "stored_size": 19873
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22080728,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/packaging/utils.pyc",
+        "size": null,
+        "stored_size": 5828
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22086556,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/packaging/version.pyc",
+        "size": null,
+        "stored_size": 17427
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22103983,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/tomli/__init__.pyc",
+        "size": null,
+        "stored_size": 232
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22104215,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/tomli/_parser.pyc",
+        "size": null,
+        "stored_size": 15439
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22119654,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/tomli/_re.pyc",
+        "size": null,
+        "stored_size": 2591
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22122245,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/tomli/_types.pyc",
+        "size": null,
+        "stored_size": 270
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22122515,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/wheel/__init__.pyc",
+        "size": null,
+        "stored_size": 182
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22122697,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/wheel/macosx_libfile.pyc",
+        "size": null,
+        "stored_size": 8202
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22130899,
+        "path": "PYZ.pyz.modules/setuptools/_vendor/wheel/wheelfile.pyc",
+        "size": null,
+        "stored_size": 7019
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22137918,
+        "path": "PYZ.pyz.modules/setuptools/archive_util.pyc",
+        "size": null,
+        "stored_size": 5849
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22143767,
+        "path": "PYZ.pyz.modules/setuptools/command/__init__.pyc",
+        "size": null,
+        "stored_size": 427
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22144194,
+        "path": "PYZ.pyz.modules/setuptools/command/_requirestxt.pyc",
+        "size": null,
+        "stored_size": 3450
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22147644,
+        "path": "PYZ.pyz.modules/setuptools/command/bdist_egg.pyc",
+        "size": null,
+        "stored_size": 12473
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22160117,
+        "path": "PYZ.pyz.modules/setuptools/command/bdist_wheel.pyc",
+        "size": null,
+        "stored_size": 15592
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22175709,
+        "path": "PYZ.pyz.modules/setuptools/command/build.pyc",
+        "size": null,
+        "stored_size": 2569
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22178278,
+        "path": "PYZ.pyz.modules/setuptools/command/egg_info.pyc",
+        "size": null,
+        "stored_size": 17103
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22195381,
+        "path": "PYZ.pyz.modules/setuptools/command/sdist.pyc",
+        "size": null,
+        "stored_size": 6567
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22201948,
+        "path": "PYZ.pyz.modules/setuptools/command/setopt.pyc",
+        "size": null,
+        "stored_size": 4158
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22206106,
+        "path": "PYZ.pyz.modules/setuptools/compat/__init__.pyc",
+        "size": null,
+        "stored_size": 96
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22206202,
+        "path": "PYZ.pyz.modules/setuptools/compat/py310.pyc",
+        "size": null,
+        "stored_size": 455
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22206657,
+        "path": "PYZ.pyz.modules/setuptools/compat/py311.pyc",
+        "size": null,
+        "stored_size": 1143
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22207800,
+        "path": "PYZ.pyz.modules/setuptools/compat/py39.pyc",
+        "size": null,
+        "stored_size": 217
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22208017,
+        "path": "PYZ.pyz.modules/setuptools/config/__init__.pyc",
+        "size": null,
+        "stored_size": 1297
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22209314,
+        "path": "PYZ.pyz.modules/setuptools/config/_apply_pyprojecttoml.pyc",
+        "size": null,
+        "stored_size": 13826
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22223140,
+        "path": "PYZ.pyz.modules/setuptools/config/_validate_pyproject/__init__.pyc",
+        "size": null,
+        "stored_size": 1416
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22224556,
+        "path": "PYZ.pyz.modules/setuptools/config/_validate_pyproject/error_reporting.pyc",
+        "size": null,
+        "stored_size": 10489
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22235045,
+        "path": "PYZ.pyz.modules/setuptools/config/_validate_pyproject/extra_validations.pyc",
+        "size": null,
+        "stored_size": 3474
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22238519,
+        "path": "PYZ.pyz.modules/setuptools/config/_validate_pyproject/fastjsonschema_exceptions.pyc",
+        "size": null,
+        "stored_size": 1589
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22240108,
+        "path": "PYZ.pyz.modules/setuptools/config/_validate_pyproject/fastjsonschema_validations.pyc",
+        "size": null,
+        "stored_size": 113291
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22353399,
+        "path": "PYZ.pyz.modules/setuptools/config/_validate_pyproject/formats.pyc",
+        "size": null,
+        "stored_size": 10229
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22363628,
+        "path": "PYZ.pyz.modules/setuptools/config/expand.pyc",
+        "size": null,
+        "stored_size": 12998
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22376626,
+        "path": "PYZ.pyz.modules/setuptools/config/pyprojecttoml.pyc",
+        "size": null,
+        "stored_size": 12439
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22389065,
+        "path": "PYZ.pyz.modules/setuptools/config/setupcfg.pyc",
+        "size": null,
+        "stored_size": 16027
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22405092,
+        "path": "PYZ.pyz.modules/setuptools/depends.pyc",
+        "size": null,
+        "stored_size": 4389
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22409481,
+        "path": "PYZ.pyz.modules/setuptools/discovery.pyc",
+        "size": null,
+        "stored_size": 13986
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22423467,
+        "path": "PYZ.pyz.modules/setuptools/dist.pyc",
+        "size": null,
+        "stored_size": 25344
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22448811,
+        "path": "PYZ.pyz.modules/setuptools/errors.pyc",
+        "size": null,
+        "stored_size": 1646
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22450457,
+        "path": "PYZ.pyz.modules/setuptools/extension.pyc",
+        "size": null,
+        "stored_size": 3689
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22454146,
+        "path": "PYZ.pyz.modules/setuptools/glob.pyc",
+        "size": null,
+        "stored_size": 4116
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22458262,
+        "path": "PYZ.pyz.modules/setuptools/installer.pyc",
+        "size": null,
+        "stored_size": 4749
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22463011,
+        "path": "PYZ.pyz.modules/setuptools/logging.pyc",
+        "size": null,
+        "stored_size": 1237
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22464248,
+        "path": "PYZ.pyz.modules/setuptools/monkey.pyc",
+        "size": null,
+        "stored_size": 3035
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22467283,
+        "path": "PYZ.pyz.modules/setuptools/msvc.pyc",
+        "size": null,
+        "stored_size": 21690
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22488973,
+        "path": "PYZ.pyz.modules/setuptools/unicode_utils.pyc",
+        "size": null,
+        "stored_size": 3024
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22491997,
+        "path": "PYZ.pyz.modules/setuptools/version.pyc",
+        "size": null,
+        "stored_size": 303
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22492300,
+        "path": "PYZ.pyz.modules/setuptools/warnings.pyc",
+        "size": null,
+        "stored_size": 3224
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22495524,
+        "path": "PYZ.pyz.modules/setuptools/wheel.pyc",
+        "size": null,
+        "stored_size": 8535
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22504059,
+        "path": "PYZ.pyz.modules/setuptools/windows_support.pyc",
+        "size": null,
+        "stored_size": 949
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22505008,
+        "path": "PYZ.pyz.modules/shlex.pyc",
+        "size": null,
+        "stored_size": 6739
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22511747,
+        "path": "PYZ.pyz.modules/shutil.pyc",
+        "size": null,
+        "stored_size": 31961
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22543708,
+        "path": "PYZ.pyz.modules/signal.pyc",
+        "size": null,
+        "stored_size": 2210
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22545918,
+        "path": "PYZ.pyz.modules/site.pyc",
+        "size": null,
+        "stored_size": 20263
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22566181,
+        "path": "PYZ.pyz.modules/socket.pyc",
+        "size": null,
+        "stored_size": 20005
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22586186,
+        "path": "PYZ.pyz.modules/socketserver.pyc",
+        "size": null,
+        "stored_size": 13779
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22599965,
+        "path": "PYZ.pyz.modules/ssl.pyc",
+        "size": null,
+        "stored_size": 27276
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22627241,
+        "path": "PYZ.pyz.modules/statistics.pyc",
+        "size": null,
+        "stored_size": 31212
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22658453,
+        "path": "PYZ.pyz.modules/string/__init__.pyc",
+        "size": null,
+        "stored_size": 6371
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22664824,
+        "path": "PYZ.pyz.modules/stringprep.pyc",
+        "size": null,
+        "stored_size": 20207
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22685031,
+        "path": "PYZ.pyz.modules/subprocess.pyc",
+        "size": null,
+        "stored_size": 39921
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22724952,
+        "path": "PYZ.pyz.modules/sysconfig/__init__.pyc",
+        "size": null,
+        "stored_size": 13395
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22738347,
+        "path": "PYZ.pyz.modules/tarfile.pyc",
+        "size": null,
+        "stored_size": 56414
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22794761,
+        "path": "PYZ.pyz.modules/tempfile.pyc",
+        "size": null,
+        "stored_size": 18484
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22813245,
+        "path": "PYZ.pyz.modules/textwrap.pyc",
+        "size": null,
+        "stored_size": 8529
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22821774,
+        "path": "PYZ.pyz.modules/threading.pyc",
+        "size": null,
+        "stored_size": 27260
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22849034,
+        "path": "PYZ.pyz.modules/tkinter/__init__.pyc",
+        "size": null,
+        "stored_size": 88310
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22937344,
+        "path": "PYZ.pyz.modules/tkinter/commondialog.pyc",
+        "size": null,
+        "stored_size": 1170
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22938514,
+        "path": "PYZ.pyz.modules/tkinter/constants.pyc",
+        "size": null,
+        "stored_size": 1325
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22939839,
+        "path": "PYZ.pyz.modules/tkinter/dialog.pyc",
+        "size": null,
+        "stored_size": 1567
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22941406,
+        "path": "PYZ.pyz.modules/tkinter/filedialog.pyc",
+        "size": null,
+        "stored_size": 9385
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22950791,
+        "path": "PYZ.pyz.modules/tkinter/messagebox.pyc",
+        "size": null,
+        "stored_size": 2087
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22952878,
+        "path": "PYZ.pyz.modules/tkinter/scrolledtext.pyc",
+        "size": null,
+        "stored_size": 1916
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22954794,
+        "path": "PYZ.pyz.modules/tkinter/simpledialog.pyc",
+        "size": null,
+        "stored_size": 7668
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22962462,
+        "path": "PYZ.pyz.modules/tkinter/ttk.pyc",
+        "size": null,
+        "stored_size": 26508
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22988970,
+        "path": "PYZ.pyz.modules/token.pyc",
+        "size": null,
+        "stored_size": 2258
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 22991228,
+        "path": "PYZ.pyz.modules/tokenize.pyc",
+        "size": null,
+        "stored_size": 15075
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23006303,
+        "path": "PYZ.pyz.modules/tomllib/__init__.pyc",
+        "size": null,
+        "stored_size": 225
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23006528,
+        "path": "PYZ.pyz.modules/tomllib/_parser.pyc",
+        "size": null,
+        "stored_size": 15379
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23021907,
+        "path": "PYZ.pyz.modules/tomllib/_re.pyc",
+        "size": null,
+        "stored_size": 2578
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23024485,
+        "path": "PYZ.pyz.modules/tomllib/_types.pyc",
+        "size": null,
+        "stored_size": 257
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23024742,
+        "path": "PYZ.pyz.modules/tracemalloc.pyc",
+        "size": null,
+        "stored_size": 10958
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23035700,
+        "path": "PYZ.pyz.modules/tty.pyc",
+        "size": null,
+        "stored_size": 1264
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23036964,
+        "path": "PYZ.pyz.modules/typing.pyc",
+        "size": null,
+        "stored_size": 70033
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23106997,
+        "path": "PYZ.pyz.modules/urllib/__init__.pyc",
+        "size": null,
+        "stored_size": 85
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23107082,
+        "path": "PYZ.pyz.modules/urllib/error.pyc",
+        "size": null,
+        "stored_size": 1933
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23109015,
+        "path": "PYZ.pyz.modules/urllib/parse.pyc",
+        "size": null,
+        "stored_size": 23939
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23132954,
+        "path": "PYZ.pyz.modules/urllib/request.pyc",
+        "size": null,
+        "stored_size": 40568
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23173522,
+        "path": "PYZ.pyz.modules/urllib/response.pyc",
+        "size": null,
+        "stored_size": 2152
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23175674,
+        "path": "PYZ.pyz.modules/urllib3/__init__.pyc",
+        "size": null,
+        "stored_size": 4051
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23179725,
+        "path": "PYZ.pyz.modules/urllib3/_base_connection.pyc",
+        "size": null,
+        "stored_size": 3711
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23183436,
+        "path": "PYZ.pyz.modules/urllib3/_collections.pyc",
+        "size": null,
+        "stored_size": 11240
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23194676,
+        "path": "PYZ.pyz.modules/urllib3/_request_methods.pyc",
+        "size": null,
+        "stored_size": 4648
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23199324,
+        "path": "PYZ.pyz.modules/urllib3/_version.pyc",
+        "size": null,
+        "stored_size": 431
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23199755,
+        "path": "PYZ.pyz.modules/urllib3/connection.pyc",
+        "size": null,
+        "stored_size": 21779
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23221534,
+        "path": "PYZ.pyz.modules/urllib3/connectionpool.pyc",
+        "size": null,
+        "stored_size": 18851
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23240385,
+        "path": "PYZ.pyz.modules/urllib3/contrib/__init__.pyc",
+        "size": null,
+        "stored_size": 94
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23240479,
+        "path": "PYZ.pyz.modules/urllib3/contrib/emscripten/__init__.pyc",
+        "size": null,
+        "stored_size": 568
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23241047,
+        "path": "PYZ.pyz.modules/urllib3/contrib/emscripten/connection.pyc",
+        "size": null,
+        "stored_size": 5817
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23246864,
+        "path": "PYZ.pyz.modules/urllib3/contrib/emscripten/fetch.pyc",
+        "size": null,
+        "stored_size": 14202
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23261066,
+        "path": "PYZ.pyz.modules/urllib3/contrib/emscripten/request.pyc",
+        "size": null,
+        "stored_size": 1040
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23262106,
+        "path": "PYZ.pyz.modules/urllib3/contrib/emscripten/response.pyc",
+        "size": null,
+        "stored_size": 6467
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23268573,
+        "path": "PYZ.pyz.modules/urllib3/contrib/pyopenssl.pyc",
+        "size": null,
+        "stored_size": 14499
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23283072,
+        "path": "PYZ.pyz.modules/urllib3/contrib/socks.pyc",
+        "size": null,
+        "stored_size": 4384
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23287456,
+        "path": "PYZ.pyz.modules/urllib3/exceptions.pyc",
+        "size": null,
+        "stored_size": 7390
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23294846,
+        "path": "PYZ.pyz.modules/urllib3/fields.pyc",
+        "size": null,
+        "stored_size": 5884
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23300730,
+        "path": "PYZ.pyz.modules/urllib3/filepost.pyc",
+        "size": null,
+        "stored_size": 2135
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23302865,
+        "path": "PYZ.pyz.modules/urllib3/http2/__init__.pyc",
+        "size": null,
+        "stored_size": 1216
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23304081,
+        "path": "PYZ.pyz.modules/urllib3/http2/connection.pyc",
+        "size": null,
+        "stored_size": 8995
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23313076,
+        "path": "PYZ.pyz.modules/urllib3/http2/probe.pyc",
+        "size": null,
+        "stored_size": 2356
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23315432,
+        "path": "PYZ.pyz.modules/urllib3/poolmanager.pyc",
+        "size": null,
+        "stored_size": 12466
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23327898,
+        "path": "PYZ.pyz.modules/urllib3/response.pyc",
+        "size": null,
+        "stored_size": 27294
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23355192,
+        "path": "PYZ.pyz.modules/urllib3/util/__init__.pyc",
+        "size": null,
+        "stored_size": 632
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23355824,
+        "path": "PYZ.pyz.modules/urllib3/util/connection.pyc",
+        "size": null,
+        "stored_size": 3037
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23358861,
+        "path": "PYZ.pyz.modules/urllib3/util/proxy.pyc",
+        "size": null,
+        "stored_size": 814
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23359675,
+        "path": "PYZ.pyz.modules/urllib3/util/request.pyc",
+        "size": null,
+        "stored_size": 5513
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23365188,
+        "path": "PYZ.pyz.modules/urllib3/util/response.pyc",
+        "size": null,
+        "stored_size": 1841
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23367029,
+        "path": "PYZ.pyz.modules/urllib3/util/retry.pyc",
+        "size": null,
+        "stored_size": 10596
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23377625,
+        "path": "PYZ.pyz.modules/urllib3/util/ssl_.pyc",
+        "size": null,
+        "stored_size": 8556
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23386181,
+        "path": "PYZ.pyz.modules/urllib3/util/ssl_match_hostname.pyc",
+        "size": null,
+        "stored_size": 3295
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23389476,
+        "path": "PYZ.pyz.modules/urllib3/util/ssltransport.pyc",
+        "size": null,
+        "stored_size": 6979
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23396455,
+        "path": "PYZ.pyz.modules/urllib3/util/timeout.pyc",
+        "size": null,
+        "stored_size": 5426
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23401881,
+        "path": "PYZ.pyz.modules/urllib3/util/url.pyc",
+        "size": null,
+        "stored_size": 11089
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23412970,
+        "path": "PYZ.pyz.modules/urllib3/util/util.pyc",
+        "size": null,
+        "stored_size": 1165
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23414135,
+        "path": "PYZ.pyz.modules/urllib3/util/wait.pyc",
+        "size": null,
+        "stored_size": 2102
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23416237,
+        "path": "PYZ.pyz.modules/uuid.pyc",
+        "size": null,
+        "stored_size": 17625
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23433862,
+        "path": "PYZ.pyz.modules/webbrowser.pyc",
+        "size": null,
+        "stored_size": 15274
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23449136,
+        "path": "PYZ.pyz.modules/xml/__init__.pyc",
+        "size": null,
+        "stored_size": 488
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23449624,
+        "path": "PYZ.pyz.modules/xml/etree/__init__.pyc",
+        "size": null,
+        "stored_size": 88
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23449712,
+        "path": "PYZ.pyz.modules/xml/etree/ElementInclude.pyc",
+        "size": null,
+        "stored_size": 2393
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23452105,
+        "path": "PYZ.pyz.modules/xml/etree/ElementPath.pyc",
+        "size": null,
+        "stored_size": 7498
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23459603,
+        "path": "PYZ.pyz.modules/xml/etree/ElementTree.pyc",
+        "size": null,
+        "stored_size": 35011
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23494614,
+        "path": "PYZ.pyz.modules/xml/etree/cElementTree.pyc",
+        "size": null,
+        "stored_size": 130
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23494744,
+        "path": "PYZ.pyz.modules/xml/parsers/__init__.pyc",
+        "size": null,
+        "stored_size": 228
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23494972,
+        "path": "PYZ.pyz.modules/xml/parsers/expat.pyc",
+        "size": null,
+        "stored_size": 278
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23495250,
+        "path": "PYZ.pyz.modules/xml/sax/__init__.pyc",
+        "size": null,
+        "stored_size": 2101
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23497351,
+        "path": "PYZ.pyz.modules/xml/sax/_exceptions.pyc",
+        "size": null,
+        "stored_size": 2711
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23500062,
+        "path": "PYZ.pyz.modules/xml/sax/expatreader.pyc",
+        "size": null,
+        "stored_size": 9011
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23509073,
+        "path": "PYZ.pyz.modules/xml/sax/handler.pyc",
+        "size": null,
+        "stored_size": 5412
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23514485,
+        "path": "PYZ.pyz.modules/xml/sax/saxutils.pyc",
+        "size": null,
+        "stored_size": 7476
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23521961,
+        "path": "PYZ.pyz.modules/xml/sax/xmlreader.pyc",
+        "size": null,
+        "stored_size": 6695
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23528656,
+        "path": "PYZ.pyz.modules/xml/utils.pyc",
+        "size": null,
+        "stored_size": 615
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23529271,
+        "path": "PYZ.pyz.modules/xmlrpc/__init__.pyc",
+        "size": null,
+        "stored_size": 85
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23529356,
+        "path": "PYZ.pyz.modules/xmlrpc/client.pyc",
+        "size": null,
+        "stored_size": 21771
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23551127,
+        "path": "PYZ.pyz.modules/zipfile/__init__.pyc",
+        "size": null,
+        "stored_size": 46972
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23598099,
+        "path": "PYZ.pyz.modules/zipfile/_path/__init__.pyc",
+        "size": null,
+        "stored_size": 8933
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23607032,
+        "path": "PYZ.pyz.modules/zipfile/_path/_functools.pyc",
+        "size": null,
+        "stored_size": 640
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23607672,
+        "path": "PYZ.pyz.modules/zipfile/_path/glob.pyc",
+        "size": null,
+        "stored_size": 2922
+      },
+      {
+        "compression": "zlib",
+        "kind": "pyz_module magic=0e52",
+        "offset": 23610594,
+        "path": "PYZ.pyz.modules/zipimport.pyc",
+        "size": null,
+        "stored_size": 13840
+      }
+    ],
+    "facts": {
+      "archive_offset": 369664,
+      "cookie_bytes": 88,
+      "encrypted_modules": false,
+      "entry_scripts": [
+        "launch"
+      ],
+      "members": 96,
+      "python": "3.15",
+      "python_library": "python315.dll",
+      "python_number": 315,
+      "pyz_archives": [
+        {
+          "encrypted": false,
+          "magic": 3666,
+          "modules": 558,
+          "namespace_packages": [
+            "setuptools._distutils.compilers",
+            "setuptools._distutils.compilers.C",
+            "setuptools._distutils.compilers.platform",
+            "setuptools._vendor",
+            "setuptools._vendor.jaraco"
+          ],
+          "path": "PYZ.pyz",
+          "python": null
+        }
+      ],
+      "runtime_options": [
+        "pyi-contents-directory _internal"
+      ],
+      "scripts": [
+        "pyiboot01_bootstrap",
+        "pyi_rth_inspect",
+        "pyi_rth__tkinter",
+        "pyi_rth_setuptools",
+        "pyi_rth_pkgutil",
+        "pyi_rth_multiprocessing",
+        "launch"
+      ]
+    },
+    "format": "pyinstaller",
+    "matching": 649,
+    "path": "C:\\Users\\admin\\Documents\\ChatGPT\\AI阅卷\\dist\\阅卷工作台.exe",
+    "title": "PyInstaller program",
+    "total": 649
+  },
+  "subject": {
+    "kind": "pe",
+    "name": "阅卷工作台.exe",
+    "sha256": "0830d80c2cd870e5cc5d9895d82902134771415c675e70b8aa5e6fef3b7a04a8"
+  },
+  "summary": "PyInstaller program: 649 file(s) inside, 649 shown."
+}

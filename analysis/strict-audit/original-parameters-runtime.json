@@ -1,0 +1,12 @@
+{
+  "error": {
+    "category": "missing",
+    "code": "consent_required",
+    "details": {
+      "tool": "runtime_ui_read"
+    },
+    "message": "Read an app's screen runs code or changes a device, so it needs your OK first.",
+    "remediation": "Approve it when asked, or allow it for this project in Settings.",
+    "retryable": false
+  }
+}

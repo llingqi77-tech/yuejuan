@@ -1,0 +1,16 @@
+{
+  "result": {
+    "domain": "external-state",
+    "evidence_against": [],
+    "evidence_for": [],
+    "id": "unk_66444ef4f93dd6da",
+    "probes": [
+      "用户自行配置原有可用授权和API，在演练数据上比较",
+      "用指定的非正式阅卷平台验证一次填分和回执"
+    ],
+    "question": "未填写API密钥、未付费、未提交学生成绩，因此模型线上结果、账号授权和真实平台收分没有逐项实测；保留相同程序不能固定外部服务状态。",
+    "revision": 1,
+    "severity": "medium",
+    "status": "open"
+  }
+}

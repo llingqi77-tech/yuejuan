@@ -1,0 +1,667 @@
+[
+  {
+    "path": "config/<module>",
+    "first_line": 1,
+    "arguments": [],
+    "names": [
+      "__doc__",
+      "datetime",
+      "json",
+      "os",
+      "sys",
+      "APP_NAME",
+      "APP_VERSION",
+      "TUTORIAL_DOC_URL",
+      "TUTORIAL_VIDEO_URL",
+      "PRICE_TABLE",
+      "min",
+      "DISCOUNT_MIN",
+      "max",
+      "DISCOUNT_MAX",
+      "DISCOUNT_RANGE_TEXT",
+      "ONBOARDING_FLAG_KEY",
+      "get_window_title",
+      "get_asset_path",
+      "get_user_data_dir",
+      "MAIN_WINDOW_SIZE",
+      "MAIN_WINDOW_MIN_SIZE",
+      "APPEARANCE_MODE",
+      "COLOR_THEME",
+      "FONT_FAMILY",
+      "GRADE_OPTIONS",
+      "SUBJECT_OPTIONS",
+      "QUESTION_TYPE_OPTIONS",
+      "SUBJECT_COMMON_QUESTION_TYPES",
+      "NO_ANSWER_SUBJECTS",
+      "NO_ANSWER_TYPE_KEYWORDS",
+      "LEVEL_GRADING_ENABLED",
+      "LEVEL_GRADING_SUBJECTS",
+      "LEVEL_GRADING_TYPE_KEYWORDS",
+      "LEVEL_GRADING_DEFAULT_RATIOS",
+      "ESSAY_ANCHOR_MARKER",
+      "ESSAY_ANCHOR_FINGERPRINTS",
+      "ESSAY_RUBRIC_MARKERS",
+      "STD_DRAFT_ESSAY_SUFFIX",
+      "STD_DRAFT_FIELDS",
+      "std_draft_empty",
+      "QUESTION_TYPE_HISTORY_MAX",
+      "SCORE_STEP_OPTIONS",
+      "SCORING_MODE_OPTIONS",
+      "SCORING_MODE_DEFAULT_LABEL",
+      "SCORING_MODE_LABEL_TO_CODE",
+      "items",
+      "SCORING_MODE_CODE_TO_LABEL",
+      "SCORING_MODE_DROPDOWN_TIPS",
+      "SCORE_BUTTON_SIZE",
+      "SCORE_BUTTON_MAX_PER_ROW",
+      "SCORE_BUTTON_SPACING",
+      "MARKER_DOCK_GAP",
+      "MARKER_DOCK_TOP",
+      "MARKER_DOCK_ROW_GAP",
+      "MARKER_DOCK_EDGE",
+      "MARKER_DOCK_BOX_W",
+      "MARKER_DOCK_BOX_H",
+      "DEFAULT_MAX_SCORE",
+      "DEFAULT_SCORE_STEP",
+      "DEFAULT_IGNORE_CROSSOUT",
+      "SCORING_FREEFORM_ENABLED",
+      "SCORING_PROMPT_VERBOSE",
+      "SCORING_MEMORY_INJECT",
+      "DEFAULT_READ_DELAY",
+      "DEFAULT_SCORE_DELAY",
+      "DEFAULT_SMART_SPEED",
+      "DEFAULT_SUBMIT_METHOD",
+      "DEFAULT_TOTAL_COUNT",
+      "DEFAULT_AUTO_REPORT",
+      "LLM_PROVIDER_DEFAULT",
+      "AI_PROVIDERS",
+      "MODEL_PRICING",
+      "USER_PRICING_KEY",
+      "_pricing_table_cache",
+      "_clean_price_entry",
+      "load_user_pricing",
+      "save_user_pricing",
+      "get_user_price",
+      "set_model_price",
+      "get_pricing_table",
+      "is_banded_pricing",
+      "get_price_band",
+      "get_effective_prices",
+      "calc_model_cost",
+      "DEFAULT_SHORTCUTS",
+      "SHORTCUT_ACTION_LABELS",
+      "TITLE_BAR_BG",
+      "TITLE_BAR_HEIGHT",
+      "TITLE_BAR_FG",
+      "TITLE_BAR_CLOSE_HOVER",
+      "LICENSE_PILL_HEIGHT",
+      "LICENSE_STRIP_PAD_TOP",
+      "LICENSE_STRIP_HEIGHT",
+      "LICENSE_PILL_BG",
+      "LICENSE_PILL_BORDER",
+      "LICENSE_PILL_HOVER",
+      "LICENSE_PILL_FG",
+      "THEME_PRESETS",
+      "ENABLE_LLM_FEATURES_DEFAULT",
+      "DEEP_THINKING_DEFAULT",
+      "IMAGE_PREPROCESSING_DEFAULT",
+      "ConfigManager"
+    ]
+  },
+  {
+    "path": "config/<module>/<genexpr>",
+    "first_line": 30,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "config/<module>/<genexpr>",
+    "first_line": 31,
+    "arguments": [
+      ".0"
+    ],
+    "names": []
+  },
+  {
+    "path": "config/<module>/__annotate__",
+    "first_line": 40,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "config/<module>/get_window_title",
+    "first_line": 40,
+    "arguments": [],
+    "names": [
+      "APP_NAME",
+      "APP_VERSION"
+    ]
+  },
+  {
+    "path": "config/<module>/__annotate__",
+    "first_line": 58,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "config/<module>/get_asset_path",
+    "first_line": 58,
+    "arguments": [
+      "filename"
+    ],
+    "names": [
+      "getattr",
+      "sys",
+      "os",
+      "path",
+      "join",
+      "dirname",
+      "abspath",
+      "__file__"
+    ]
+  },
+  {
+    "path": "config/<module>/__annotate__",
+    "first_line": 70,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "config/<module>/get_user_data_dir",
+    "first_line": 70,
+    "arguments": [],
+    "names": [
+      "getattr",
+      "sys",
+      "os",
+      "environ",
+      "get",
+      "path",
+      "expanduser",
+      "join",
+      "dirname",
+      "abspath",
+      "__file__",
+      "makedirs"
+    ]
+  },
+  {
+    "path": "config/<module>/__annotate__",
+    "first_line": 175,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict"
+    ]
+  },
+  {
+    "path": "config/<module>/std_draft_empty",
+    "first_line": 175,
+    "arguments": [],
+    "names": []
+  },
+  {
+    "path": "config/<module>/__annotate__",
+    "first_line": 372,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict"
+    ]
+  },
+  {
+    "path": "config/<module>/_clean_price_entry",
+    "first_line": 372,
+    "arguments": [
+      "raw"
+    ],
+    "names": [
+      "isinstance",
+      "dict",
+      "float",
+      "str",
+      "strip",
+      "TypeError",
+      "ValueError"
+    ]
+  },
+  {
+    "path": "config/<module>/__annotate__",
+    "first_line": 398,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict"
+    ]
+  },
+  {
+    "path": "config/<module>/load_user_pricing",
+    "first_line": 398,
+    "arguments": [],
+    "names": [
+      "ConfigManager",
+      "load_settings",
+      "get",
+      "USER_PRICING_KEY",
+      "isinstance",
+      "dict",
+      "items",
+      "str",
+      "strip",
+      "_clean_price_entry"
+    ]
+  },
+  {
+    "path": "config/<module>/__annotate__",
+    "first_line": 412,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict"
+    ]
+  },
+  {
+    "path": "config/<module>/save_user_pricing",
+    "first_line": 412,
+    "arguments": [
+      "prices"
+    ],
+    "names": [
+      "items",
+      "str",
+      "strip",
+      "_clean_price_entry",
+      "ConfigManager",
+      "load_settings",
+      "USER_PRICING_KEY",
+      "pop",
+      "save_settings",
+      "_pricing_table_cache"
+    ]
+  },
+  {
+    "path": "config/<module>/__annotate__",
+    "first_line": 430,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "dict"
+    ]
+  },
+  {
+    "path": "config/<module>/get_user_price",
+    "first_line": 430,
+    "arguments": [
+      "model_name"
+    ],
+    "names": [
+      "load_user_pricing",
+      "get",
+      "str",
+      "strip"
+    ]
+  },
+  {
+    "path": "config/<module>/__annotate__",
+    "first_line": 435,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "dict"
+    ]
+  },
+  {
+    "path": "config/<module>/set_model_price",
+    "first_line": 435,
+    "arguments": [
+      "model_name",
+      "entry"
+    ],
+    "names": [
+      "str",
+      "strip",
+      "load_user_pricing",
+      "_clean_price_entry",
+      "pop",
+      "save_user_pricing"
+    ]
+  },
+  {
+    "path": "config/<module>/__annotate__",
+    "first_line": 449,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict"
+    ]
+  },
+  {
+    "path": "config/<module>/get_pricing_table",
+    "first_line": 449,
+    "arguments": [],
+    "names": [
+      "_pricing_table_cache",
+      "MODEL_PRICING",
+      "items",
+      "isinstance",
+      "dict",
+      "update",
+      "load_user_pricing"
+    ]
+  },
+  {
+    "path": "config/<module>/__annotate__",
+    "first_line": 468,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "dict",
+      "bool"
+    ]
+  },
+  {
+    "path": "config/<module>/is_banded_pricing",
+    "first_line": 468,
+    "arguments": [
+      "model_name",
+      "pricing"
+    ],
+    "names": [
+      "get_pricing_table",
+      "get",
+      "isinstance",
+      "dict"
+    ]
+  },
+  {
+    "path": "config/<module>/__annotate__",
+    "first_line": 474,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str"
+    ]
+  },
+  {
+    "path": "config/<module>/get_price_band",
+    "first_line": 474,
+    "arguments": [
+      "now"
+    ],
+    "names": [
+      "datetime",
+      "now",
+      "timezone",
+      "utc",
+      "tzinfo",
+      "replace",
+      "astimezone",
+      "timedelta",
+      "weekday",
+      "hour",
+      "minute"
+    ]
+  },
+  {
+    "path": "config/<module>/__annotate__",
+    "first_line": 495,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "dict"
+    ]
+  },
+  {
+    "path": "config/<module>/get_effective_prices",
+    "first_line": 495,
+    "arguments": [
+      "model_name",
+      "band",
+      "pricing"
+    ],
+    "names": [
+      "get_pricing_table",
+      "get",
+      "is_banded_pricing",
+      "get_price_band"
+    ]
+  },
+  {
+    "path": "config/<module>/__annotate__",
+    "first_line": 509,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "str",
+      "int",
+      "dict",
+      "float"
+    ]
+  },
+  {
+    "path": "config/<module>/calc_model_cost",
+    "first_line": 509,
+    "arguments": [
+      "model_name",
+      "prompt_tokens",
+      "completion_tokens",
+      "cached_tokens",
+      "pricing",
+      "band"
+    ],
+    "names": [
+      "get_effective_prices",
+      "get",
+      "max",
+      "int",
+      "min"
+    ]
+  },
+  {
+    "path": "config/<module>/ConfigManager",
+    "first_line": 613,
+    "arguments": [],
+    "names": [
+      "__name__",
+      "__module__",
+      "__qualname__",
+      "__firstlineno__",
+      "__doc__",
+      "_cache",
+      "staticmethod",
+      "save_settings",
+      "load_settings",
+      "flush_cache",
+      "is_llm_enabled",
+      "set_llm_enabled",
+      "load_shortcuts",
+      "save_shortcuts",
+      "__static_attributes__",
+      "__classdictcell__"
+    ]
+  },
+  {
+    "path": "config/<module>/ConfigManager/__annotate__",
+    "first_line": 625,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict"
+    ]
+  },
+  {
+    "path": "config/<module>/ConfigManager/save_settings",
+    "first_line": 624,
+    "arguments": [
+      "settings"
+    ],
+    "names": [
+      "ConfigManager",
+      "_cache",
+      "os",
+      "path",
+      "join",
+      "get_user_data_dir",
+      "open",
+      "json",
+      "dump",
+      "Exception",
+      "print"
+    ]
+  },
+  {
+    "path": "config/<module>/ConfigManager/__annotate__",
+    "first_line": 636,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict"
+    ]
+  },
+  {
+    "path": "config/<module>/ConfigManager/load_settings",
+    "first_line": 635,
+    "arguments": [],
+    "names": [
+      "ConfigManager",
+      "_cache",
+      "os",
+      "path",
+      "join",
+      "get_user_data_dir",
+      "exists",
+      "open",
+      "json",
+      "load",
+      "Exception",
+      "print"
+    ]
+  },
+  {
+    "path": "config/<module>/ConfigManager/flush_cache",
+    "first_line": 653,
+    "arguments": [],
+    "names": [
+      "ConfigManager",
+      "_cache"
+    ]
+  },
+  {
+    "path": "config/<module>/ConfigManager/__annotate__",
+    "first_line": 659,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "bool"
+    ]
+  },
+  {
+    "path": "config/<module>/ConfigManager/is_llm_enabled",
+    "first_line": 658,
+    "arguments": [],
+    "names": [
+      "ConfigManager",
+      "load_settings",
+      "get",
+      "ENABLE_LLM_FEATURES_DEFAULT"
+    ]
+  },
+  {
+    "path": "config/<module>/ConfigManager/__annotate__",
+    "first_line": 665,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "bool"
+    ]
+  },
+  {
+    "path": "config/<module>/ConfigManager/set_llm_enabled",
+    "first_line": 664,
+    "arguments": [
+      "enabled"
+    ],
+    "names": [
+      "ConfigManager",
+      "load_settings",
+      "save_settings"
+    ]
+  },
+  {
+    "path": "config/<module>/ConfigManager/__annotate__",
+    "first_line": 672,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict"
+    ]
+  },
+  {
+    "path": "config/<module>/ConfigManager/load_shortcuts",
+    "first_line": 671,
+    "arguments": [],
+    "names": [
+      "ConfigManager",
+      "load_settings",
+      "get",
+      "DEFAULT_SHORTCUTS",
+      "items"
+    ]
+  },
+  {
+    "path": "config/<module>/ConfigManager/__annotate__",
+    "first_line": 686,
+    "arguments": [
+      "format"
+    ],
+    "names": [
+      "dict"
+    ]
+  },
+  {
+    "path": "config/<module>/ConfigManager/save_shortcuts",
+    "first_line": 685,
+    "arguments": [
+      "shortcuts"
+    ],
+    "names": [
+      "ConfigManager",
+      "load_settings",
+      "save_settings"
+    ]
+  }
+]

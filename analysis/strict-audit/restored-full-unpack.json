@@ -1,0 +1,48 @@
+{
+  "authority": "original-files",
+  "confidence": "observed",
+  "coverage": {
+    "examined": 5158,
+    "status": "complete",
+    "total": 5158
+  },
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "id": "ev_daa6792ed5acaf333b22cd90c4fa9ec2f1781fbb6b6c25a3b8efefb54940e9d6",
+  "limitations": [],
+  "links": [],
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\admin\\Documents\\ChatGPT\\AI阅卷\\analysis\\strict-audit\\restored-payload"
+    }
+  ],
+  "operation": "core_packed_files_unpack",
+  "params": {
+    "contains": null,
+    "format": null,
+    "max_output_bytes": 2147483648,
+    "max_output_files": 50000,
+    "output_directory": "C:\\Users\\admin\\Documents\\ChatGPT\\AI阅卷\\analysis\\strict-audit\\restored-payload",
+    "path": "C:\\Users\\admin\\Documents\\ChatGPT\\AI阅卷\\restored\\秒阅AI阅卷V2.11-原版运行包\\秒阅AI阅卷V2.11.exe",
+    "paths": null
+  },
+  "result": {
+    "bytes": 184391003,
+    "format": "pyinstaller",
+    "manifest": "C:\\Users\\admin\\Documents\\ChatGPT\\AI阅卷\\analysis\\strict-audit\\restored-payload\\manifest.json",
+    "output_directory": "C:\\Users\\admin\\Documents\\ChatGPT\\AI阅卷\\analysis\\strict-audit\\restored-payload",
+    "skipped": [],
+    "written": 5158
+  },
+  "subject": {
+    "kind": "pe",
+    "name": "秒阅AI阅卷V2.11.exe",
+    "sha256": "2fdab1ffbd0d38e6bc81b9ad4b4cbaf7c85f11ae48ee416019dc7c6c28b2eb7f"
+  },
+  "summary": "Took 5158 of 5158 file(s) (184391003 bytes) out of 秒阅AI阅卷V2.11.exe into C:\\Users\\admin\\Documents\\ChatGPT\\AI阅卷\\analysis\\strict-audit\\restored-payload; 0 skipped."
+}
