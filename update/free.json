@@ -1,0 +1,14 @@
+{
+  "payload": {
+    "product": "ai-grading-master",
+    "schema": 1,
+    "channel": "free",
+    "version": "2.11.2",
+    "published_at": "2026-12-16T11:13:13Z",
+    "size": 68759656,
+    "sha256": "116337255be9ef9247e61b9f5d840aeb9f3f3d12f9c1524c1845a2358d9df81f",
+    "download_url": "https://github.com/llingqi77-tech/yuejuan/releases/download/v2.11.2/YXH-2.11.2-free.exe",
+    "notes": "填空题逐空核验，判分引用与识别冲突时提示待复核。\n修复多框小计被误判为空数不足的问题。\n正式版与免费试用版分开更新，保留原激活信息和本机设置。"
+  },
+  "signature": "hIuIMUqNyS_98TFNZm-cp_Jaxh97KWANmmnHrWS6ad2xEPYkhyKvxLuyzMb6LCHm4UBK5BJ9J7IOzlKcGFZtAQ"
+}
