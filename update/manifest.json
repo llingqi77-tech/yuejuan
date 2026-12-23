@@ -3,12 +3,12 @@
     "product": "ai-grading-master",
     "schema": 1,
     "channel": "stable",
-    "version": "2.11.2",
-    "published_at": "2026-12-16T11:13:13Z",
-    "size": 69494784,
-    "sha256": "c3b97c3377158ee81d7b613c26e2f6c2f39999776ed4e0d5a9e649db5f5b0e60",
-    "download_url": "https://github.com/llingqi77-tech/yuejuan/releases/download/v2.11.2/YXH-2.11.2-stable.exe",
-    "notes": "填空题逐空核验，判分引用与识别冲突时提示待复核。\n修复多框小计被误判为空数不足的问题。\n正式版与免费试用版分开更新，保留原激活信息和本机设置。"
+    "version": "2.13.7",
+    "published_at": "2026-12-23T10:34:15Z",
+    "size": 67011880,
+    "sha256": "e1ff3297baa984bf26f477b49f10e7a418cdc78853eb8e0530e9a9b7d5d91cb6",
+    "notes": "批量阅卷结束后自动生成总报告、学生练习版和教师答案版，默认导出Word；每个对应知识点生成3道例题。\n截图选区支持继续调整大小，优化报告排版和打印。\n新增智谱GLM-4.6V、FlashX、Flash三个视觉型号，补充模型对比及费用信息；移除Kimi。\n优化品牌标识、设置入口、字体和自定义厂商提示，删除首页多余说明。\n正式版与免费试用版独立更新，保留原有激活信息和本机设置。",
+    "download_url": "https://github.com/llingqi77-tech/yuejuan/releases/download/v2.13.7/YXH-2.13.7-formal.exe"
   },
-  "signature": "m-RtbJ5imp_CvRraUKXRbyjJfRIVcoPnN5mOAtmfhQbRxPkiXpxxqeVJd0Mx20gyTY_yamO1vqnAer36ggIsDg"
+  "signature": "iug1DeL5JEyozY98T6A8WUHVxU7pH3Z4EZZnSg93o3kTgEjCFVMFIUpBscY1_BvY_T6suHV6R8rXZPyoVuBVBg"
 }
