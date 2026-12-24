@@ -3,12 +3,12 @@
     "product": "ai-grading-master",
     "schema": 1,
     "channel": "free",
-    "version": "2.13.7",
-    "published_at": "2026-12-23T10:34:15Z",
-    "size": 67012803,
-    "sha256": "c8129db0d7e89187395b648d2a2ddb7f0f82314f44857ce00663be430affa313",
-    "notes": "批量阅卷结束后自动生成总报告、学生练习版和教师答案版，默认导出Word；每个对应知识点生成3道例题。\n截图选区支持继续调整大小，优化报告排版和打印。\n新增智谱GLM-4.6V、FlashX、Flash三个视觉型号，补充模型对比及费用信息；移除Kimi。\n优化品牌标识、设置入口、字体和自定义厂商提示，删除首页多余说明。\n正式版与免费试用版独立更新，保留原有激活信息和本机设置。",
-    "download_url": "https://github.com/llingqi77-tech/yuejuan/releases/download/v2.13.7/YXH-2.13.7-free.exe"
+    "version": "2.13.8",
+    "published_at": "2026-12-24T03:30:55Z",
+    "size": 67018304,
+    "sha256": "0ee15c4aebdf094e8f4e97cd09e9a6120520ff1aa5565a3b89ed5ff2d528fbad",
+    "notes": "修复下载更新失败：阿里云主线路、备用线路自动切换、断点续传、下载进度和错误诊断。\n批量阅卷结束后自动生成总报告、学生练习版和教师答案版，默认导出Word；每个对应知识点生成3道例题。\n截图选区支持继续调整大小，优化报告排版和打印。\n新增智谱GLM-4.6V、FlashX、Flash三个视觉型号，补充模型对比及费用信息；移除Kimi。\n正式版与免费试用版独立更新，保留原有激活信息和本机设置。",
+    "download_url": "https://trial.groupinterview.online/updates/v2.13.8/YXH-2.13.8-free.exe"
   },
-  "signature": "5FDgxc4k6-jhjRy839yFgHYm-PD4deXojYz9hy6UP9F9izTkv5TOzKKMEIjuzDOet9GIMg-H_0ulLzjWVevFDw"
+  "signature": "uPh7dGOFdD_lajqyu8BpMg5IRuUG34zb0s9j78TPYa8PWvLrhfpRCjESZAZTHcGqQUICiEUWaHRI8GwoSZ4EAg"
 }

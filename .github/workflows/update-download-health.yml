@@ -1,0 +1,25 @@
+name: Check public update downloads
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'update/**'
+      - '.github/workflows/update-download-health.yml'
+  schedule:
+    - cron: '19 */6 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: public-update-health
+  cancel-in-progress: true
+jobs:
+  check-downloads:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify signatures, both channels and real range downloads
+        run: node update/check_public_updates.mjs update/public-key.txt
